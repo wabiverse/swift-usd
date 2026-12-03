@@ -85,6 +85,9 @@ _GetOpTypeEnum(const TfToken& opTypeToken)
     return UsdGeomXformOp::GetOpTypeEnum(opTypeToken);
 }
 
+// swift-usd's GetName also has an rvalue overload, python takes the other one
+static const TfToken &_GetName(const UsdGeomXformOp &self) { return self.GetName(); }
+
 } // anonymous namespace 
 
 
@@ -150,7 +153,7 @@ void wrapUsdGeomXformOp()
 
         .def("IsInverseOp", &XformOp::IsInverseOp)
         .def("IsDefined", &XformOp::IsDefined)
-        .def("GetName", &XformOp::GetName,
+        .def("GetName", &_GetName,
              return_value_policy<return_by_value>())
         .def("GetBaseName", &XformOp::GetBaseName)
         .def("GetNamespace", &XformOp::GetNamespace)

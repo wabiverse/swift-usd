@@ -135,6 +135,9 @@ __getattribute__(object selfObj, const char *name) {
     return object();
 }
 
+// swift-usd's GetAttr also has an rvalue overload, python takes the other one
+static const UsdAttribute &_GetAttr(const UsdGeomPrimvar &self) { return self.GetAttr(); }
+
 } // anonymous namespace 
 
 void wrapUsdGeomPrimvar()
@@ -174,7 +177,7 @@ void wrapUsdGeomPrimvar()
         .staticmethod("IsValidInterpolation")
 
         .def("GetDeclarationInfo", _GetDeclarationInfo)
-        .def("GetAttr", &Primvar::GetAttr,
+        .def("GetAttr", &_GetAttr,
              return_value_policy<return_by_value>())
         .def("IsDefined", &Primvar::IsDefined)
         .def("HasValue", &Primvar::HasValue)

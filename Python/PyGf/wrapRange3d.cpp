@@ -59,14 +59,18 @@ static GfRange3d& __itruediv__(GfRange3d &self, double value)
 
 static size_t __hash__(GfRange3d const &r) { return TfHash{}(r); }
 
+// swift-usd's GetMin and GetMax also have an rvalue overload, python takes the other one
+static const GfVec3d &_GetMin(GfRange3d const &r) { return r.GetMin(); }
+static const GfVec3d &_GetMax(GfRange3d const &r) { return r.GetMax(); }
+
 } // anonymous namespace 
 
 void wrapRange3d()
 {    
-    object getMin = make_function(&GfRange3d::GetMin,
+    object getMin = make_function(&_GetMin,
                                   return_value_policy<return_by_value>());
 
-    object getMax = make_function(&GfRange3d::GetMax,
+    object getMax = make_function(&_GetMax,
                                   return_value_policy<return_by_value>());
 
     class_<GfRange3d> cls("Range3d", init<>());

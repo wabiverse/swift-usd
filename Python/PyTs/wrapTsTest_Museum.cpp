@@ -6,14 +6,12 @@
 //
 
 #include "pxr/pxrns.h"
-#include "Ts/tsTest_Museum.h"
+#include "PyTs/tsTest_Museum.h"
 
 #include "Tf/pyEnum.h"
 #include "Tf/pyResultConversions.h"
 
-#if PXR_PYTHON_SUPPORT_ENABLED
 #include "pxr/external/boost/python/class.hpp"
-#endif // PXR_PYTHON_SUPPORT_ENABLED
 
 PXR_NAMESPACE_USING_DIRECTIVE
 

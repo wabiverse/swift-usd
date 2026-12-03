@@ -170,21 +170,21 @@ let package = Package(
     usd("usd_vt"),
     usd("usd_work"),
     .package(url: "https://github.com/moreSwift/swift-cross-ui.git", from: "0.11.0"),
-    .package(url: "https://github.com/wabiverse/MetaTBB.git", from: "1.1.1"),
+    .package(url: "https://github.com/wabiverse/MetaTBB.git", from: "1.1.2"),
     .package(url: "https://github.com/wabiverse/MetaAlembic.git", from: "1.0.1"),
     .package(url: "https://github.com/wabiverse/MetaDraco.git", from: "1.0.1"),
     .package(url: "https://github.com/wabiverse/MetaPMC.git", from: "1.0.1"),
-    .package(url: "https://github.com/wabiverse/MetaMaterialX.git", from: "1.39.7"),
-    .package(url: "https://github.com/wabiverse/MetaOpenSubdiv.git", from: "2.0.4"),
-    .package(url: "https://github.com/wabiverse/MetaOpenImageIO.git", from: "1.1.1"),
-    .package(url: "https://github.com/wabiverse/MetaOpenVDB.git", from: "1.1.2"),
+    .package(url: "https://github.com/wabiverse/MetaMaterialX.git", from: "1.39.8"),
+    .package(url: "https://github.com/wabiverse/MetaOpenSubdiv.git", from: "2.0.5"),
+    .package(url: "https://github.com/wabiverse/MetaOpenImageIO.git", from: "1.1.2"),
+    .package(url: "https://github.com/wabiverse/MetaOpenVDB.git", from: "1.1.3"),
     .package(url: "https://github.com/wabiverse/MetaPtex.git", from: "1.0.0"),
     .package(url: "https://github.com/wabiverse/MetaOpenColorIO.git", from: "1.0.1"),
     .package(url: "https://github.com/wabiverse/MetaOpenEXR.git", from: "1.0.1"),
     .package(url: "https://github.com/wabiverse/MetaImath.git", from: "1.0.1"),
-    .package(url: "https://github.com/wabiverse/MetaOneTBB.git", from: "2.0.2"),
+    .package(url: "https://github.com/wabiverse/MetaOneTBB.git", from: "2.0.3"),
     .package(url: "https://github.com/wabiverse/MetaHDF5.git", from: "1.0.0"),
-    .package(url: "https://github.com/wabiverse/MetaversePythonFramework.git", from: "3.11.9"),
+    .package(url: "https://github.com/wabiverse/MetaversePythonFramework.git", from: "3.11.10"),
     .package(url: "https://github.com/swiftlang/swift-syntax", "601.0.0"..<"604.0.0"),
     .package(url: "https://github.com/swiftlang/swift-docc-plugin", from: "1.5.0"),
     .package(url: "https://github.com/apple/swift-log.git", from: "1.17.2"),
@@ -220,7 +220,6 @@ let package = Package(
         .define("_ALLOW_KEYWORD_MACROS", to: "1", .when(platforms: [.windows])),
         .define("static_assert(_conditional, ...)", to: "", .when(platforms: [.windows])),
         .define("NOMINMAX", .when(platforms: [.windows])),
-        .define("WIN32_LEAN_AND_MEAN", .when(platforms: [.windows])),
         .define("_LIBCPP_ABI_NO_COMPRESSED_PAIR_PADDING"),
       ],
       swiftSettings: [
@@ -238,7 +237,6 @@ let package = Package(
         .define("_ALLOW_KEYWORD_MACROS", to: "1", .when(platforms: [.windows])),
         .define("static_assert(_conditional, ...)", to: "", .when(platforms: [.windows])),
         .define("NOMINMAX", .when(platforms: [.windows])),
-        .define("WIN32_LEAN_AND_MEAN", .when(platforms: [.windows])),
         .define("_LIBCPP_ABI_NO_COMPRESSED_PAIR_PADDING"),
       ],
       swiftSettings: [
@@ -258,7 +256,6 @@ let package = Package(
         .define("_ALLOW_KEYWORD_MACROS", to: "1", .when(platforms: [.windows])),
         .define("static_assert(_conditional, ...)", to: "", .when(platforms: [.windows])),
         .define("NOMINMAX", .when(platforms: [.windows])),
-        .define("WIN32_LEAN_AND_MEAN", .when(platforms: [.windows])),
         .define("_LIBCPP_ABI_NO_COMPRESSED_PAIR_PADDING"),
       ],
       swiftSettings: [
@@ -287,7 +284,6 @@ let package = Package(
          .define("_ALLOW_KEYWORD_MACROS", to: "1", .when(platforms: [.windows])),
          .define("static_assert(_conditional, ...)", to: "", .when(platforms: [.windows])),
          .define("NOMINMAX", .when(platforms: [.windows])),
-         .define("WIN32_LEAN_AND_MEAN", .when(platforms: [.windows])),
        ],
        swiftSettings: [
          // already enabled in Swift 6+.
@@ -414,7 +410,6 @@ let package = Package(
         .define("_ALLOW_KEYWORD_MACROS", to: "1", .when(platforms: [.windows])),
         .define("static_assert(_conditional, ...)", to: "", .when(platforms: [.windows])),
         .define("NOMINMAX", .when(platforms: [.windows])),
-        .define("WIN32_LEAN_AND_MEAN", .when(platforms: [.windows])),
         .define("_LIBCPP_ABI_NO_COMPRESSED_PAIR_PADDING"),
       ],
       swiftSettings: [
@@ -433,7 +428,6 @@ let package = Package(
         .define("_ALLOW_KEYWORD_MACROS", to: "1", .when(platforms: [.windows])),
         .define("static_assert(_conditional, ...)", to: "", .when(platforms: [.windows])),
         .define("NOMINMAX", .when(platforms: [.windows])),
-        .define("WIN32_LEAN_AND_MEAN", .when(platforms: [.windows])),
         .define("_LIBCPP_ABI_NO_COMPRESSED_PAIR_PADDING"),
       ],
       swiftSettings: [
@@ -451,7 +445,6 @@ let package = Package(
         .define("_ALLOW_KEYWORD_MACROS", to: "1", .when(platforms: [.windows])),
         .define("static_assert(_conditional, ...)", to: "", .when(platforms: [.windows])),
         .define("NOMINMAX", .when(platforms: [.windows])),
-        .define("WIN32_LEAN_AND_MEAN", .when(platforms: [.windows])),
         .define("_LIBCPP_ABI_NO_COMPRESSED_PAIR_PADDING"),
       ],
       swiftSettings: [
@@ -739,6 +732,101 @@ enum Arch
   }
 }
 
+/// one pxr python module, the wrappers of an openusd library linked into whatever embeds python
+struct PythonModule
+{
+  /// wrappers more than one module has, they all end up in one executable
+  static let shared = ["Types", "Tokens", "Notice", "Registry", "Metrics", "Diagnostic", "Camera"]
+
+  let target: Target
+
+  init(_ library: String, name: String? = nil, dependency: Target.Dependency? = nil)
+  {
+    let name = name ?? library.prefix(1).lowercased() + library.dropFirst()
+    let module = name.prefix(1).uppercased() + name.dropFirst()
+
+    target = .target(
+      name: "Py\(library)",
+      dependencies: [
+        dependency ?? .product(name: "usd_\(name)", package: "usd_\(name)"),
+        .product(name: "CPython", package: "MetaversePythonFramework"),
+      ],
+      path: "Python/Py\(library)",
+      cxxSettings: [
+        .define("PXR_PYTHON_SUPPORT_ENABLED", to: "1"),
+        .define("MFB_PACKAGE_NAME", to: name),
+        .define("MFB_ALT_PACKAGE_NAME", to: name),
+        .define("MFB_PACKAGE_MODULE", to: module),
+      ] + Self.shared.map { .define("wrap\($0)", to: "wrap\(library)\($0)") }
+    )
+  }
+
+  static var all: [PythonModule]
+  {
+    [
+      "Tf", "Gf", "Trace", "Work", "Plug", "Vt", "Ts", "Ar", "Kind", "Sdf", "Sdr", "Pcp", "Usd", "UsdGeom", "UsdVol",
+      "UsdMedia", "UsdShade", "UsdLod", "UsdLux", "UsdProc", "UsdProfiles", "UsdRender", "UsdHydra", "UsdRi",
+      "UsdSemantics", "UsdSkel", "UsdUI", "UsdUtils", "UsdPhysics", "UsdMtlx", "ExecIr", "UsdValidation", "CameraUtil",
+      "PxOsd", "GeomUtil", "Glf", "UsdImagingGL", "UsdAppUtils", "UsdBakeMtlx",
+    ].map { PythonModule($0) } + [
+      PythonModule("UsdAbc", dependency: .product(name: "usdAbc", package: "usd_usdAbc")),
+      PythonModule("UsdDraco", dependency: .product(name: "usdDraco", package: "usd_usdDraco")),
+      PythonModule("UsdPmc", dependency: .product(name: "usdPmc", package: "usd_usdPmc")),
+      PythonModule("UsdViewQ", name: "usdviewq", dependency: .target(name: "UsdViewQ")),
+    ]
+  }
+}
+
+// the pxr python modules, for a mac app that embeds python and builds openusd from source
+#if os(macOS)
+  if !Arch.OS.usesPrecompiledOpenUSD
+  {
+    package.products.append(.library(name: "UsdPython", targets: ["UsdPython"]))
+    package.dependencies.append(usd("usd_python"))
+
+    package.targets += PythonModule.all.map(\.target) + [
+      .target(
+        name: "UsdViewQ",
+        dependencies: [
+          .product(name: "usd_hd", package: "usd_hd"),
+          .product(name: "usd_usdGeom", package: "usd_usdGeom"),
+          .product(name: "usd_usdUI", package: "usd_usdUI"),
+          .product(name: "usd_usdImagingGL", package: "usd_usdImagingGL"),
+        ],
+        cxxSettings: [
+          .define("PXR_PYTHON_SUPPORT_ENABLED", to: "1"),
+          .define("MFB_PACKAGE_NAME", to: "usdviewq"),
+          .define("MFB_ALT_PACKAGE_NAME", to: "usdviewq"),
+          .define("MFB_PACKAGE_MODULE", to: "Usdviewq"),
+          .define("USDVIEWQ_EXPORTS", to: "1"),
+        ]
+      ),
+
+      .target(
+        name: "PyModules",
+        dependencies: PythonModule.all.map { .target(name: $0.target.name) } + [
+          // what the wrappers call besides the library they wrap
+          .product(name: "usd_arch", package: "usd_arch"),
+          .product(name: "usd_js", package: "usd_js"),
+          .product(name: "usd_python", package: "usd_python"),
+          .product(name: tbbLibrary, package: "MetaOneTBB"),
+          .product(name: "CPython", package: "MetaversePythonFramework"),
+        ],
+        path: "Python/PyModules"
+      ),
+
+      .target(
+        name: "UsdPython",
+        dependencies: ["PyModules"],
+        path: "Python/UsdPython",
+        resources: [
+          .copy("Resources/pxr")
+        ]
+      ),
+    ]
+  }
+#endif
+
 // apple's precompiled openusd, fetched only where it's used
 if Arch.OS.usesPrecompiledOpenUSD
 {
@@ -751,5 +839,5 @@ func usd(_ name: String) -> Package.Dependency
   if let root = ProcessInfo.processInfo.environment["SWIFTUSD_PACKAGES"] {
     return .package(path: "\(root)/\(name)")
   }
-  return .package(url: "https://github.com/wabiverse/\(name).git", exact: "26.11.7")
+  return .package(url: "https://github.com/wabiverse/\(name).git", exact: "26.11.8")
 }

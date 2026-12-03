@@ -6,20 +6,14 @@
 //
 
 #include "pxr/pxrns.h"
-#include "Ts/tsTest_Types.h"
+#include "PyTs/tsTest_Types.h"
 #include "Ts/spline.h"
 #include "Tf/pyContainerConversions.h"
 #include "Vt/value.h"
 
-#if PXR_PYTHON_SUPPORT_ENABLED
 #include "pxr/external/boost/python/class.hpp"
-#endif // PXR_PYTHON_SUPPORT_ENABLED
-#if PXR_PYTHON_SUPPORT_ENABLED
 #include "pxr/external/boost/python/def.hpp"
-#endif // PXR_PYTHON_SUPPORT_ENABLED
-#if PXR_PYTHON_SUPPORT_ENABLED
 #include "pxr/external/boost/python/extract.hpp"
-#endif // PXR_PYTHON_SUPPORT_ENABLED
 #include <sstream>
 #include <string>
 #include <cstdio>

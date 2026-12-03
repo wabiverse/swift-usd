@@ -7,24 +7,16 @@
 
 #include "pxr/pxrns.h"
 #include "Ts/spline.h"
-#include "Ts/tsTest_SampleTimes.h"
+#include "PyTs/tsTest_SampleTimes.h"
 #include "Tf/pyContainerConversions.h"
 #include "Tf/pyResultConversions.h"
 #include "Tf/stringUtils.h"
 #include "Tf/diagnostic.h"
 
-#if PXR_PYTHON_SUPPORT_ENABLED
 #include "pxr/external/boost/python/class.hpp"
-#endif // PXR_PYTHON_SUPPORT_ENABLED
-#if PXR_PYTHON_SUPPORT_ENABLED
 #include "pxr/external/boost/python/scope.hpp"
-#endif // PXR_PYTHON_SUPPORT_ENABLED
-#if PXR_PYTHON_SUPPORT_ENABLED
 #include "pxr/external/boost/python/make_constructor.hpp"
-#endif // PXR_PYTHON_SUPPORT_ENABLED
-#if PXR_PYTHON_SUPPORT_ENABLED
 #include "pxr/external/boost/python/operators.hpp"
-#endif // PXR_PYTHON_SUPPORT_ENABLED
 #include <sstream>
 #include <string>
 #include <cstdio>

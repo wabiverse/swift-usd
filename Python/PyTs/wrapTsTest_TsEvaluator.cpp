@@ -6,15 +6,13 @@
 //
 
 #include "pxr/pxrns.h"
-#include "Ts/tsTest_TsEvaluator.h"
+#include "PyTs/tsTest_TsEvaluator.h"
 #include "Ts/spline.h"
-#include "Ts/tsTest_SampleTimes.h"
+#include "PyTs/tsTest_SampleTimes.h"
 
 #include "Tf/pyResultConversions.h"
 
-#if PXR_PYTHON_SUPPORT_ENABLED
 #include "pxr/external/boost/python/class.hpp"
-#endif // PXR_PYTHON_SUPPORT_ENABLED
 
 PXR_NAMESPACE_USING_DIRECTIVE
 

@@ -88,6 +88,10 @@ _GetValueProducingAttribute(const UsdShadeInput &self)
     return pxr_boost::python::make_tuple(attr, attrType);
 }
 
+// swift-usd's GetFullName and GetAttr also have rvalue overloads, python takes the others
+static const TfToken &_GetFullName(const UsdShadeInput &self) { return self.GetFullName(); }
+static const UsdAttribute &_GetAttr(const UsdShadeInput &self) { return self.GetAttr(); }
+
 } // anonymous namespace 
 
 void wrapUsdShadeInput()
@@ -122,7 +126,7 @@ void wrapUsdShadeInput()
         .def(self!=self)
         .def(!self)
 
-        .def("GetFullName", &Input::GetFullName,
+        .def("GetFullName", &_GetFullName,
                 return_value_policy<return_by_value>())
         .def("GetBaseName", &Input::GetBaseName)
         .def("GetPrim", &Input::GetPrim)
@@ -165,7 +169,7 @@ void wrapUsdShadeInput()
             (arg("shaderOutputsOnly")=false))
         .def("GetValueProducingAttribute", _GetValueProducingAttribute)
 
-        .def("GetAttr", &Input::GetAttr,
+        .def("GetAttr", &_GetAttr,
              return_value_policy<return_by_value>())
 
         .def("CanConnect", CanConnect_1,

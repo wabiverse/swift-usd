@@ -15,7 +15,7 @@ set -euo pipefail
 ulimit -Sn 10240 2>/dev/null || true
 
 WABI="${WABI:-$HOME/wabi}"
-USD_VERSION="26.11.7"
+USD_VERSION="26.11.8"
 ORG="wabiverse"
 
 dry=0
@@ -32,32 +32,18 @@ done
 
 # repo, tag, commit message, tag message, an empty tag only commits
 # in dependency order, each one asks for every tag released before it
-# everything that reaches onetbb moves together, its library is now named tbb.12 like onetbb's own build
+# a package whose dependency moves gets a new tag too, so every one asks for the latest
 RELEASES=(
-  "imgui|v1.92.3|Name the Windows libraries glfw calls|Fix Windows builds"
-  "MetaversePythonFramework|v3.11.9|Fix the Python product on Linux and Windows|Fix Linux and Windows"
-  "MetaMicrosoftSTL|v1.0.1|Link statically on Windows|Fix Windows builds"
-  "MetaDEFLATE|v1.0.1|Link statically on Windows|Fix Windows builds"
-  "MetaLZ4|v1.0.1|Link statically on Windows|Fix Windows builds"
-  "MetaLZMA2|v1.0.1|Link statically on Windows|Fix Windows builds"
-  "MetaZStandard|v1.0.1|Link statically on Windows|Fix Windows builds"
-  "MetaDraco|v1.0.1|Link statically on Windows|Fix Windows builds"
-  "MetaPMC|v1.0.1|Link statically on Windows|Fix Windows builds"
-  "MetaImath|v1.0.1|Link statically on Windows|Fix Windows builds"
-  "MetaOneTBB|v2.0.2|Export oneTBB's API from tbb12.dll|Fix Windows builds"
-  "MetaTBB|v1.1.1|Link statically on Windows|Fix Windows builds"
-  "MetaBlosc|v1.0.1|Link statically on Windows|Fix Windows builds"
-  "MetaTIFF|v1.0.2|Configure for Windows|Fix Windows builds"
-  "MetaOpenEXR|v1.0.1|Export OpenEXR's API on Windows|Fix Windows builds"
-  "MetaMiniZip|v1.0.1|Use zlib from a package on Windows|Fix Windows builds"
-  "MetaOpenTimelineIO|v1.0.1|Link statically on Windows|Fix Windows builds"
-  "MetaOpenImageIO_Util|v1.0.2|Link statically on Windows|Fix Windows builds"
-  "MetaAlembic|v1.0.1|Link statically on Windows|Fix Windows builds"
-  "MetaOpenVDB|v1.1.2|Export the assert function on Windows|Fix Windows builds"
-  "MetaOpenColorIO|v1.0.1|Name the Windows libraries it calls|Fix Windows builds"
-  "MetaOpenImageIO|v1.1.1|Name the Windows libraries it calls|Fix Windows builds"
-  "MetaMaterialX|v1.39.7|Link statically on Windows|Fix Windows builds"
-  "MetaOpenSubdiv|v2.0.4|Keep windows.h from defining min and max|Fix Windows builds"
+  "MetaOneTBB|v2.0.3|Add oneTBB's own include paths|tbb/tbb.h and oneapi/tbb.h work as they do in an oneTBB install"
+  "MetaTBB|v1.1.2|Ask for MetaOneTBB 2.0.3|Ask for MetaOneTBB 2.0.3"
+  "MetaOpenVDB|v1.1.3|Ask for MetaOneTBB 2.0.3|Ask for MetaOneTBB 2.0.3"
+  "MetaOpenImageIO|v1.1.2|Ask for MetaOneTBB 2.0.3|Ask for MetaOneTBB 2.0.3"
+  "MetaOpenImageIO_Util|v1.0.3|Ask for MetaOpenImageIO 1.1.2|Ask for MetaOpenImageIO 1.1.2"
+  "MetaMaterialX|v1.39.8|Ask for MetaOpenImageIO 1.1.2|Ask for MetaOpenImageIO 1.1.2"
+  "MetaOpenSubdiv|v2.0.5|Ask for MetaOneTBB 2.0.3|Ask for MetaOneTBB 2.0.3"
+  "MetaversePythonFramework|v3.11.10|Find the standard library inside a swift-bundler app|Find the standard library inside a swift-bundler app"
+  "MetaEmbree|v4.3.3|Embree 4.3.3|Embree 4.3.3"
+  "MetaPySide|v6.10.3|PySide 6.10.3|PySide 6.10.3"
 )
 
 # each repo=version released so far, what every manifest after it is raised to
@@ -74,11 +60,34 @@ recased() {
     | while IFS= read -r file; do if [ -f "$file" ]; then printf '%s\n' "$file"; fi; done
 }
 
+# a package that is not on github yet gets a repo there, its own history starts with this release
+create() {
+  local repo="$1" name
+  name="$(basename "$repo")"
+  cd "$WABI/$repo"
+  [ ! -d .git ] || return 0
+
+  say "$name is new"
+  if [ "$dry" = 1 ]; then
+    echo "  creates github.com/$ORG/$name"
+    return
+  fi
+  gh repo view "$ORG/$name" >/dev/null 2>&1 \
+    || gh repo create "$ORG/$name" --public --description "$name as a swift package"
+  git init --quiet --initial-branch=main
+  git remote add origin "git@github.com:$ORG/$name.git"
+}
+
 release() {
   local repo="$1" tag="$2" message="$3" tag_message="$4"
+  create "$repo"
   cd "$WABI/$repo"
+  if [ ! -d .git ]; then
+    echo "  everything in it, tag $tag"
+    return
+  fi
   local branch
-  branch="$(git rev-parse --abbrev-ref HEAD)"
+  branch="$(git symbolic-ref --short HEAD)"
   say "$repo ($branch)"
   [ ! -f Package.swift ] || require Package.swift
   [ ! -f Package.swift ] || pin Package.swift
@@ -143,7 +152,7 @@ pin() {
 command -v gh >/dev/null || { echo "gh is needed, brew install gh" >&2; exit 1; }
 gh auth status >/dev/null 2>&1 || { echo "sign in to github first, gh auth login" >&2; exit 1; }
 for entry in "${RELEASES[@]}"; do
-  [ -d "$WABI/${entry%%|*}/.git" ] || { echo "$WABI/${entry%%|*} is not a git checkout" >&2; exit 1; }
+  [ -f "$WABI/${entry%%|*}/Package.swift" ] || { echo "$WABI/${entry%%|*} has no package" >&2; exit 1; }
 done
 
 say "this will commit, tag and push"
@@ -193,18 +202,14 @@ else
   say "publishing the usd_* packages and swift-usd v$USD_VERSION"
   if [ "$dry" = 1 ]; then echo "  ${publish[*]} --push --apply-root"; else "${publish[@]}" --push --apply-root; fi
 fi
-released+=("swift-usd=$USD_VERSION")
+released+=("swift-usd=$USD_VERSION" "usd_hdStorm=$USD_VERSION" "usd_hdEmbree=$USD_VERSION")
 
 # akari follows, only its local manifest changes and it is never committed or pushed
-# its temporary python dependency goes now that swift-usd declares it
 say "akari (local only)"
 cd "$WABI/Akari"
-if [ "$dry" = 0 ]; then
-  sed -i '' -e "/swift-usd's python comes from here/d" -e '/MetaversePythonFramework.git", from:/d' Package.swift
-fi
 require Package.swift
 if [ "$dry" = 1 ]; then
-  echo "  drops the temporary MetaversePythonFramework line, rebuilds kraken"
+  echo "  rebuilds kraken"
 else
   pkill -x Kraken || true
   make bundle
