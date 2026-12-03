@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_VDF_SCHEDULEINVALIDATOR_H
+#define PXR_VANILLA_PXR_EXEC_VDF_SCHEDULEINVALIDATOR_H
+
+#include "Vdf/scheduleInvalidator.h"
+
+#endif

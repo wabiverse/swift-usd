@@ -34,8 +34,8 @@
 #include "Tf/weakBase.h"
 #include "Tf/weakPtr.h"
 
-#include <boost/python/handle.hpp>
-#include <boost/python/object.hpp>
+#include <pxr/external/boost/python/handle.hpp>
+#include <pxr/external/boost/python/object.hpp>
 
 #include "Tf/hashmap.h"
 

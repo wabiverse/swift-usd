@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HDST_EXTCOMPUTATION_H
+#define PXR_VANILLA_PXR_IMAGING_HDST_EXTCOMPUTATION_H
+
+#include "HdSt/extComputation.h"
+
+#endif

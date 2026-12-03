@@ -11,7 +11,8 @@
  * ---------------------------------------------------------------- */
 
 import Foundation
-import OpenUSDKit
+// the hydra api is made of openusd types, so every client of it needs them in scope
+@_exported import OpenUSDKit
 
 #if canImport(Metal)
   import Metal
@@ -65,8 +66,8 @@ public enum Hydra
     /// runtime, takes effect on the next frame while something is selected.
     /// Defaults to an orange color `(1.0, 0.6, 0.0, 1.0)`.
     public var selectionOutlineColor: Pixar.GfVec4f
-    /// The width of the selection outline, in pixels. Settable at runtime.
-    /// Defaults to a width value of `4` pixels.
+    /// The width of the selection outline, in drawable pixels. Settable at runtime.
+    /// Defaults to `8` pixels, four points on a retina display.
     public var selectionOutlineWidth: Int32
     /// Set to `false` when the renderer draws the selection outline itself,
     /// picking and the selection state still work the same.
@@ -93,8 +94,12 @@ public enum Hydra
     
     private var populateTask: Task<Void, Never>?
 
-    /// Builds an imaging engine over the pseudo root, the same way for each stage the view shows.
-    private var makeEngine: (() -> UsdImagingGL.Engine)!
+    /// Builds an imaging engine over the pseudo root with a render delegate plugin id, the same
+    /// way for each stage the view shows, an empty id lets hydra pick its default delegate.
+    private var makeEngine: ((Tf.Token) -> UsdImagingGL.Engine)!
+
+    /// The plugin id of the render delegate drawing the view, see ``setRenderer(_:)``.
+    public private(set) var rendererId: String = ""
 
     /// Picking/selection state.
     var pickState = PickState()
@@ -145,7 +150,7 @@ public enum Hydra
     public required init(stage: UsdStage,
                          camera: Hydra.Camera? = nil,
                          selectionColor: Pixar.GfVec4f = Pixar.GfVec4f(1.0, 0.6, 0.0, 1.0),
-                         selectionOutlineWidth: Int = 4,
+                         selectionOutlineWidth: Int = 8,
                          colorCorrectionMode: Tf.Token = .sRGB,
                          rendererPluginId: Tf.Token = Tf.Token(),
                          excludedPaths: Sdf.PathVector = Sdf.PathVector(),
@@ -176,8 +181,8 @@ public enum Hydra
       
       let driver = HdDriver(name: .renderDriver, driver: hgi.value)
 
-      let make: () -> UsdImagingGL.Engine =
-      {
+      let make: (Tf.Token) -> UsdImagingGL.Engine =
+      { rendererPluginId in
         func create() -> UsdImagingGL.Engine
         {
           UsdImagingGL.Engine.createEngine(
@@ -210,16 +215,18 @@ public enum Hydra
           engine.setRendererAovs([.color, .primId, .instanceId, .depth])
           engine.setViewportRenderOutput(.color)
         #else
-          // apple/SwiftUsd's engine has no viewport output control and no
-          // render-buffer texture accessor, so the outline is unavailable
-          // there, just render color.
+          // apple/SwiftUsd's engine has no viewport output control, so only
+          // color is asked for, a render delegate other than storm renders
+          // the depth and id aovs the outline reads alongside it anyway,
+          // with storm they come back nil and the outline is skipped.
           engine.setRendererAov(.color)
         #endif // canImport(UsdImagingGL)
         engine.setSelectionColor(selectionColor)
         return engine
       }
       makeEngine = make
-      engine = make()
+      engine = make(rendererPluginId)
+      rendererId = engine.currentRendererId.string
 
       // support for a user provided camera, the default
       // camera is automatically framed to the stage.
@@ -247,11 +254,35 @@ public enum Hydra
         engine = nil
       #endif // canImport(UsdImagingGL)
       stage = newStage
-      engine = makeEngine()
+      engine = makeEngine(Tf.Token(rendererId))
       pickState = PickState()
       viewCamera = Hydra.Camera(isZUp: UsdGeom.getUpAxis(for: newStage) == .z)
       setupCamera()
       currentTimeCode = newStage.getStartTimeCode()
+    }
+
+    /// The render delegates hydra can draw the view with, by plugin id and display name.
+    public static var rendererPlugins: [(id: String, name: String)]
+    {
+      UsdImagingGL.Engine.rendererPlugins().map { ($0.id.string, $0.name) }
+    }
+
+    /// Draws the view with the render delegate plugin `id` from now on, the imaging engine is
+    /// rebuilt around it and the stage populates again, the camera stays where it is. Safe to
+    /// call from any thread.
+    public func setRenderer(_ id: String)
+    {
+      performOnFrameQueue
+      {
+        guard id != self.rendererId else { return }
+
+        #if canImport(UsdImagingGL)
+          self.engine = nil
+        #endif // canImport(UsdImagingGL)
+        self.engine = self.makeEngine(Tf.Token(id))
+        self.rendererId = self.engine.currentRendererId.string
+        self.pickState = PickState()
+      }
     }
 
     #if canImport(Hgi)
@@ -310,12 +341,7 @@ public enum Hydra
     /// viewport (color) AOV there, so the id AOVs would come back nil.
     public func aovTexture(_ aov: Hd.AovTokens) -> AovTexture
     {
-      #if canImport(UsdImagingGL)
-        return engine.aovRenderBuffer(aov)
-      #else
-        // todo(furbytm): (no-op) expose GetAovRenderBuffer(_:) in apple/SwiftUsd.
-        return nil
-      #endif
+      engine.aovRenderBuffer(aov)
     }
 
     public func setupCamera()
@@ -386,9 +412,12 @@ public enum Hydra
       {
         // tan(vFOV/2) = (verticalAperture/2) / focalLength,
         // so the world height visible at the focus distance is
-        // verticalAperture * distance / focalLength.
-        let worldPerPixel = (Double(self.viewCamera.gfCamera.verticalAperture) * self.viewCamera.distance
-                             / max(Double(self.viewCamera.gfCamera.focalLength), 0.001)) / viewHeight
+        // verticalAperture * distance / focalLength. an orthographic
+        // view shows its framed height at any depth.
+        let visibleHeight = self.viewCamera.orthographicFraming.map { $0 * self.viewCamera.distance }
+          ?? Double(self.viewCamera.gfCamera.verticalAperture) * self.viewCamera.distance
+          / max(Double(self.viewCamera.gfCamera.focalLength), 0.001)
+        let worldPerPixel = visibleHeight / viewHeight
         
         let (right, up) = self.viewCamera.screenAxes()
         
@@ -833,20 +862,42 @@ public enum Hydra
       gfCamera.transform = cameraTransform
       var frustum = gfCamera.frustum
 
-      if gfCamera.projection.rawValue == 0
+      let targetAspect = Double(viewSize.width) / Double(viewSize.height)
+      let near = camera.nearClipOverride ?? 0.1
+      let far = camera.farClipOverride ?? {
+        // fit far to the loaded stage bounds.
+        let cameraWorldPos = cameraTransform.ExtractTranslation()
+        let distanceToWorldCenter = (cameraWorldPos - worldCenter).GetLength()
+        return max(distanceToWorldCenter + worldSize, 1000.0)
+      }()
+
+      if let framing = camera.orthographicFraming
       {
-        let targetAspect = Double(viewSize.width) / Double(viewSize.height)
+        // an orthographic orbit frames the height its distance calls for, at the view's aspect,
+        // seen from far enough back that nothing in the stage falls behind the near plane.
+        let height = framing * max(camera.distance, 1e-6)
+        let width = height * targetAspect
+        let back = max(2.0 * worldSize - camera.distance, 0.0)
+        let position = frustum.getPosition()
+        let direction = frustum.computeViewDirection()
+        frustum.setPosition(Gf.Vec3d(position[0] - direction[0] * back,
+                                     position[1] - direction[1] * back,
+                                     position[2] - direction[2] * back))
+        frustum.SetOrthographic(-0.5 * width, 0.5 * width, -0.5 * height, 0.5 * height, near, far + back)
+      }
+      else if gfCamera.projection.rawValue == 0
+      {
         let hFOVInRadians = 2.0 * atan(0.5 * Double(gfCamera.horizontalAperture) / Double(gfCamera.focalLength))
         let fov = (180.0 * hFOVInRadians) / Double.pi
-
-        let near = camera.nearClipOverride ?? 0.1
-        let far = camera.farClipOverride ?? {
-          // fit far to the loaded stage bounds.
-          let cameraWorldPos = cameraTransform.ExtractTranslation()
-          let distanceToWorldCenter = (cameraWorldPos - worldCenter).GetLength()
-          return max(distanceToWorldCenter + worldSize, 1000.0)
-        }()
         frustum.SetPerspective(fov, targetAspect, near, far)
+      }
+      else if !camera.hasOrthographicWindow
+      {
+        // without a window of its own the apertures frame the view, in tenths of a scene unit as usd
+        // measures them, the horizontal aperture already fitted to the image height like a lens.
+        let height = Double(gfCamera.horizontalAperture) * 0.1
+        let width = height * targetAspect
+        frustum.SetOrthographic(-0.5 * width, 0.5 * width, -0.5 * height, 0.5 * height, near, far)
       }
       else
       {

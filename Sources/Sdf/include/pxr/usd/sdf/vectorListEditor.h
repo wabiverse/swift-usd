@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_SDF_VECTORLISTEDITOR_H
+#define PXR_VANILLA_PXR_USD_SDF_VECTORLISTEDITOR_H
+
+#include "Sdf/vectorListEditor.h"
+
+#endif

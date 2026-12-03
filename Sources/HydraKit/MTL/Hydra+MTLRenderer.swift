@@ -97,13 +97,13 @@ public extension Hydra
       var outlineColor: SIMD4<Float>
     }
 
-    convenience init(hydra: Hydra.RenderEngine)
+    public convenience init(hydra: Hydra.RenderEngine)
     {
       self.init(device: hydra.hydraDevice)!
       self.hydra = hydra
     }
 
-    init?(device: MTLDevice)
+    public init?(device: MTLDevice)
     {
       self.device = device
 
@@ -580,6 +580,7 @@ public extension Hydra
       let fullGroups = MTLSize(width: (w + 15) / 16, height: (h + 15) / 16, depth: 1)
 
       func encode(_ pipeline: MTLComputePipelineState, groups: MTLSize?,
+                  threads: MTLSize = threads,
                   _ configure: (MTLComputeCommandEncoder) -> Void) -> Bool
       {
         guard let encoder = commandBuffer.makeComputeCommandEncoder() else { return false }
@@ -600,9 +601,11 @@ public extension Hydra
       }
 
       // the GPU decides whether the rest runs: no threadgroups when unchanged.
+      // a single thread, the kernel's thread position is one dimensional.
       func encodeArgs() -> Bool
       {
-        encode(argsPipeline, groups: MTLSize(width: 1, height: 1, depth: 1), { encoder in
+        let one = MTLSize(width: 1, height: 1, depth: 1)
+        return encode(argsPipeline, groups: one, threads: one, { encoder in
           encoder.setBuffer(changed, offset: 0, index: 0)
           encoder.setBuffer(args, offset: 0, index: 1)
           encoder.setBytes(&force, length: MemoryLayout<UInt32>.stride, index: 2)
@@ -719,47 +722,45 @@ public extension Hydra
     /// negative id, which naturally clears the outline on a miss.
     private func resolveSelection(viewPoint: CGPoint, viewSize: CGSize, drawableSize: CGSize)
     {
-      #if canImport(Usd)
-        guard let primHgi = hydra?.aovTexture(.primId),
-              let instHgi = hydra?.aovTexture(.instanceId),
-              let primTex = primHgi.asMetalTexture,
-              let instTex = instHgi.asMetalTexture,
-              let pipeline = selectionReadPipelineStates[primTex.textureType == .type2DMultisample],
-              let queue = commandQueue
-        else { print("[hydra] selection: id AOV textures unavailable"); return }
+      guard let primHgi = hydra?.aovTexture(.primId),
+            let instHgi = hydra?.aovTexture(.instanceId),
+            let primTex = primHgi.asMetalTexture,
+            let instTex = instHgi.asMetalTexture,
+            let pipeline = selectionReadPipelineStates[primTex.textureType == .type2DMultisample],
+            let queue = commandQueue
+      else { print("[hydra] selection: id AOV textures unavailable"); return }
 
-        // hydra's AOV textures are y-up (row 0 = bottom),
-        // the same basis the outline shader reads them in
-        // via texcoord, so the click point (AppKit y-up)
-        // maps straight through with no flip.
-        let sx = drawableSize.width / max(viewSize.width, 1)
-        let sy = drawableSize.height / max(viewSize.height, 1)
-        let px = min(max(0, Int(viewPoint.x * sx)), primTex.width - 1)
-        let py = min(max(0, Int(viewPoint.y * sy)), primTex.height - 1)
+      // hydra's AOV textures are y-up (row 0 = bottom),
+      // the same basis the outline shader reads them in
+      // via texcoord, so the click point (AppKit y-up)
+      // maps straight through with no flip.
+      let sx = drawableSize.width / max(viewSize.width, 1)
+      let sy = drawableSize.height / max(viewSize.height, 1)
+      let px = min(max(0, Int(viewPoint.x * sx)), primTex.width - 1)
+      let py = min(max(0, Int(viewPoint.y * sy)), primTex.height - 1)
 
-        guard let out = device.makeBuffer(length: MemoryLayout<SIMD2<Int32>>.stride,
-                                          options: .storageModeShared),
-              let commandBuffer = queue.makeCommandBuffer(),
-              let encoder = commandBuffer.makeComputeCommandEncoder()
-        else { return }
+      guard let out = device.makeBuffer(length: MemoryLayout<SIMD2<Int32>>.stride,
+                                        options: .storageModeShared),
+            let commandBuffer = queue.makeCommandBuffer(),
+            let encoder = commandBuffer.makeComputeCommandEncoder()
+      else { return }
 
-        encoder.setComputePipelineState(pipeline)
-        encoder.setTexture(primTex, index: 0)
-        encoder.setTexture(instTex, index: 1)
-        encoder.setBuffer(out, offset: 0, index: 0)
-        var coord = SIMD2<UInt32>(UInt32(px), UInt32(py))
-        encoder.setBytes(&coord, length: MemoryLayout<SIMD2<UInt32>>.stride, index: 1)
-        encoder.dispatchThreadgroups(MTLSize(width: 1, height: 1, depth: 1),
-                                     threadsPerThreadgroup: MTLSize(width: 1, height: 1, depth: 1))
-        encoder.endEncoding()
-        commandBuffer.commit()
-        commandBuffer.waitUntilCompleted()
+      encoder.setComputePipelineState(pipeline)
+      encoder.setTexture(primTex, index: 0)
+      encoder.setTexture(instTex, index: 1)
+      encoder.setBuffer(out, offset: 0, index: 0)
+      var coord = SIMD2<UInt32>(UInt32(px), UInt32(py))
+      encoder.setBytes(&coord, length: MemoryLayout<SIMD2<UInt32>>.stride, index: 1)
+      encoder.dispatchThreadgroups(MTLSize(width: 1, height: 1, depth: 1),
+                                   threadsPerThreadgroup: MTLSize(width: 1, height: 1, depth: 1))
+      encoder.endEncoding()
+      commandBuffer.commit()
+      commandBuffer.waitUntilCompleted()
 
-        let ids = out.contents().load(as: SIMD2<Int32>.self)
-        hydra?.selectedPrimId = ids.x
-        hydra?.selectedInstanceId = ids.y
-        hydra?.resolvePickFromAovs(primId: ids.x, instanceId: ids.y)
-      #endif
+      let ids = out.contents().load(as: SIMD2<Int32>.self)
+      hydra?.selectedPrimId = ids.x
+      hydra?.selectedInstanceId = ids.y
+      hydra?.resolvePickFromAovs(primId: ids.x, instanceId: ids.y)
     }
   }
 }
@@ -783,6 +784,9 @@ extension Pixar.HgiTextureHandle
 {
   public var asMetalTexture: MTLTexture?
   {
+    // an empty handle has no metal texture to cast to.
+    guard Bool(self) else { return nil }
+
     // get the hgi texture from the hgi texture handle.
     return Overlay.HgiTextureHandleGetTextureId(self)
   }

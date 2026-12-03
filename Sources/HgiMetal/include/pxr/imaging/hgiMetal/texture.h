@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HGIMETAL_TEXTURE_H
+#define PXR_VANILLA_PXR_IMAGING_HGIMETAL_TEXTURE_H
+
+#include "HgiMetal/texture.h"
+
+#endif

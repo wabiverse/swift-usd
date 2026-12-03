@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_VDF_EVALUATIONSTATE_H
+#define PXR_VANILLA_PXR_EXEC_VDF_EVALUATIONSTATE_H
+
+#include "Vdf/evaluationState.h"
+
+#endif

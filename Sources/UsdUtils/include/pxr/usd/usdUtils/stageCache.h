@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDUTILS_STAGECACHE_H
+#define PXR_VANILLA_PXR_USD_USDUTILS_STAGECACHE_H
+
+#include "UsdUtils/stageCache.h"
+
+#endif

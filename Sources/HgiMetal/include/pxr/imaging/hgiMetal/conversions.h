@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HGIMETAL_CONVERSIONS_H
+#define PXR_VANILLA_PXR_IMAGING_HGIMETAL_CONVERSIONS_H
+
+#include "HgiMetal/conversions.h"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_VDF_SPECULATIONNODE_H
+#define PXR_VANILLA_PXR_EXEC_VDF_SPECULATIONNODE_H
+
+#include "Vdf/speculationNode.h"
+
+#endif

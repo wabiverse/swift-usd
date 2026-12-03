@@ -43,6 +43,8 @@ public extension Pixar
     private init()
     {}
 
+    // plug finds every resource bundle on its own when it starts, like vanilla and apple's SwiftUsd,
+    // so this is only needed on android, elsewhere calling it again registers nothing new
     public func setup(_ kind: BundleKind)
     {
       switch kind

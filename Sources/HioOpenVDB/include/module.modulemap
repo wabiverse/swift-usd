@@ -1,0 +1,4 @@
+module HioOpenVDB {
+  umbrella header "HioOpenVDB/HioOpenVDB.h"
+  export *
+}

@@ -61,12 +61,12 @@ struct UpdateCommand: AsyncCommand
     // start timing
     let elapsed = try await Stopwatch.time
     {
-      // 1. clone pixar official openusd repository.
+      // 1. clone the openusd repository, pixar's own unless another url was given.
       if let usdVersion = arguments.usdVersion {
-        try Command.git.run(with: ["clone", "--branch", usdVersion, "https://github.com/PixarAnimationStudios/OpenUSD.git", "\(pkgDir)/.build/OpenUSD"])
+        try Command.git.run(with: ["clone", "--branch", usdVersion, arguments.url, "\(pkgDir)/.build/OpenUSD"])
       } else {
         log.info("no openusd version provided, updating openusd to the latest revision from the 'dev' branch.")
-        try Command.git.run(with: ["clone", "https://github.com/PixarAnimationStudios/OpenUSD.git", "\(pkgDir)/.build/OpenUSD"])
+        try Command.git.run(with: ["clone", arguments.url, "\(pkgDir)/.build/OpenUSD"])
       }
 
       // 2. collect basenames of files enumerate() treats specially (python-only, test-only).
@@ -275,7 +275,9 @@ public enum Pxr: String, CaseIterable
 
       if ["m", "mm", "cpp", "cc", "c", "cxx"].contains(source.pathExtension)
       {
-        if sourceFile.contains("wrap") || sourceFile.contains("module")
+        // vanilla builds its python classes like wrapArray into the library itself, only the rest is the module
+        let isLibraryPython = exclusions.pythonOnly.contains(source.deletingPathExtension().lastPathComponent)
+        if (sourceFile.contains("wrap") || sourceFile.contains("module")) && !isLibraryPython
         {
           let dest = URL(fileURLWithPath: "\(packagePath)/Python/Py\(target)/\(sourceFile)")
           let priorPy = try? String(contentsOf: dest, encoding: .utf8)
@@ -963,6 +965,7 @@ public enum Pxr: String, CaseIterable
       Patch.usdImagingGL(to: &pxrSrc, fileBaseName: fileURL.lastPathComponent, target: target)
       Patch.execUsd(to: &pxrSrc, fileBaseName: fileURL.lastPathComponent, target: target)
       Patch.plugRegistry(to: &pxrSrc, fileBaseName: fileURL.lastPathComponent)
+      Patch.plugSwiftPackage(to: &pxrSrc, fileBaseName: fileURL.lastPathComponent, target: target)
       Patch.sdrRegistry(to: &pxrSrc, fileBaseName: fileURL.lastPathComponent)
       
       // cleans up openusd c++ enums for clean swifty apis.
@@ -1372,11 +1375,11 @@ public enum Pxr: String, CaseIterable
             with: """
             PXR_NAMESPACE_CLOSE_SCOPE
 
-            inline void HgiRetain(Pixar::Hgi * _Nonnull x) {
-                Pixar::Tf_SharedPtrRetainReleaseHelper<Pixar::Hgi>::Retain(x);
+            inline void HgiRetain(PXR_NS::Hgi * _Nonnull x) {
+                PXR_NS::Tf_SharedPtrRetainReleaseHelper<PXR_NS::Hgi>::Retain(x);
             }
-            inline void HgiRelease(Pixar::Hgi * _Nonnull x) {
-                Pixar::Tf_SharedPtrRetainReleaseHelper<Pixar::Hgi>::Release(x);
+            inline void HgiRelease(PXR_NS::Hgi * _Nonnull x) {
+                PXR_NS::Tf_SharedPtrRetainReleaseHelper<PXR_NS::Hgi>::Release(x);
             }
             """
           )
@@ -1480,14 +1483,14 @@ public enum Pxr: String, CaseIterable
             with: """
             PXR_NAMESPACE_CLOSE_SCOPE
 
-            inline void HgiMetalRetain(Pixar::HgiMetal* _Nonnull x)
+            inline void HgiMetalRetain(PXR_NS::HgiMetal* _Nonnull x)
             {
-                Pixar::Tf_SharedPtrRetainReleaseHelper<Pixar::Hgi>::Retain(x);
+                PXR_NS::Tf_SharedPtrRetainReleaseHelper<PXR_NS::Hgi>::Retain(x);
             }
 
-            inline void HgiMetalRelease(Pixar::HgiMetal* _Nonnull x)
+            inline void HgiMetalRelease(PXR_NS::HgiMetal* _Nonnull x)
             {
-                Pixar::Tf_SharedPtrRetainReleaseHelper<Pixar::Hgi>::Release(x);
+                PXR_NS::Tf_SharedPtrRetainReleaseHelper<PXR_NS::Hgi>::Release(x);
             }
 
             #endif
@@ -1626,14 +1629,14 @@ public enum Pxr: String, CaseIterable
             with: """
             PXR_NAMESPACE_CLOSE_SCOPE
 
-            inline void HgiGLRetain(Pixar::HgiGL* _Nonnull x)
+            inline void HgiGLRetain(PXR_NS::HgiGL* _Nonnull x)
             {
-                Pixar::Tf_SharedPtrRetainReleaseHelper<Pixar::Hgi>::Retain(x);
+                PXR_NS::Tf_SharedPtrRetainReleaseHelper<PXR_NS::Hgi>::Retain(x);
             }
 
-            inline void HgiGLRelease(Pixar::HgiGL* _Nonnull x)
+            inline void HgiGLRelease(PXR_NS::HgiGL* _Nonnull x)
             {
-                Pixar::Tf_SharedPtrRetainReleaseHelper<Pixar::Hgi>::Release(x);
+                PXR_NS::Tf_SharedPtrRetainReleaseHelper<PXR_NS::Hgi>::Release(x);
             }
             """
           )
@@ -1731,11 +1734,11 @@ public enum Pxr: String, CaseIterable
             with: """
             PXR_NAMESPACE_CLOSE_SCOPE
 
-            inline void UsdStageCacheContextRetain(Pixar::UsdStageCacheContext* _Nonnull x) {
-                Pixar::Tf_SharedPtrRetainReleaseHelper<Pixar::UsdStageCacheContext>::Retain(x);
+            inline void UsdStageCacheContextRetain(PXR_NS::UsdStageCacheContext* _Nonnull x) {
+                PXR_NS::Tf_SharedPtrRetainReleaseHelper<PXR_NS::UsdStageCacheContext>::Retain(x);
             }
-            inline void UsdStageCacheContextRelease(Pixar::UsdStageCacheContext* _Nonnull x) {
-                Pixar::Tf_SharedPtrRetainReleaseHelper<Pixar::UsdStageCacheContext>::Release(x);
+            inline void UsdStageCacheContextRelease(PXR_NS::UsdStageCacheContext* _Nonnull x) {
+                PXR_NS::Tf_SharedPtrRetainReleaseHelper<PXR_NS::UsdStageCacheContext>::Release(x);
             }
             """
           )
@@ -1815,11 +1818,11 @@ public enum Pxr: String, CaseIterable
             with: """
             PXR_NAMESPACE_CLOSE_SCOPE
 
-            inline void UsdImagingGLEngineRetain(Pixar::UsdImagingGLEngine* _Nonnull x) {
-                Pixar::Tf_SharedPtrRetainReleaseHelper<Pixar::UsdImagingGLEngine>::Retain(x);
+            inline void UsdImagingGLEngineRetain(PXR_NS::UsdImagingGLEngine* _Nonnull x) {
+                PXR_NS::Tf_SharedPtrRetainReleaseHelper<PXR_NS::UsdImagingGLEngine>::Retain(x);
             }
-            inline void UsdImagingGLEngineRelease(Pixar::UsdImagingGLEngine* _Nonnull x) {
-                Pixar::Tf_SharedPtrRetainReleaseHelper<Pixar::UsdImagingGLEngine>::Release(x);
+            inline void UsdImagingGLEngineRelease(PXR_NS::UsdImagingGLEngine* _Nonnull x) {
+                PXR_NS::Tf_SharedPtrRetainReleaseHelper<PXR_NS::UsdImagingGLEngine>::Release(x);
             }
 
             #endif // PXR_USD_IMAGING_USD_IMAGING_GL_ENGINE_H
@@ -1982,11 +1985,11 @@ public enum Pxr: String, CaseIterable
             with: """
             PXR_NAMESPACE_CLOSE_SCOPE
 
-            inline void ExecUsdSystemRetain(Pixar::ExecUsdSystem* _Nonnull x) {
-                Pixar::Tf_SharedPtrRetainReleaseHelper<Pixar::ExecUsdSystem>::Retain(x);
+            inline void ExecUsdSystemRetain(PXR_NS::ExecUsdSystem* _Nonnull x) {
+                PXR_NS::Tf_SharedPtrRetainReleaseHelper<PXR_NS::ExecUsdSystem>::Retain(x);
             }
-            inline void ExecUsdSystemRelease(Pixar::ExecUsdSystem* _Nonnull x) {
-                Pixar::Tf_SharedPtrRetainReleaseHelper<Pixar::ExecUsdSystem>::Release(x);
+            inline void ExecUsdSystemRelease(PXR_NS::ExecUsdSystem* _Nonnull x) {
+                PXR_NS::Tf_SharedPtrRetainReleaseHelper<PXR_NS::ExecUsdSystem>::Release(x);
             }
             """
           )
@@ -2511,6 +2514,69 @@ public enum Pxr: String, CaseIterable
       )
     }
 
+    /** Has Plug find swiftpm's resource bundles and libraries, with Resources/Plug/swiftPackage.cpp. */
+    public static func plugSwiftPackage(to source: inout String, fileBaseName: String, target: String)
+    {
+      guard target == "Plug", !source.contains("SwiftPackage") else { return }
+
+      switch fileBaseName
+      {
+        case "initConfig.cpp":
+          source = source.replacingOccurrences(
+            of: "PXR_NAMESPACE_OPEN_SCOPE\n",
+            with: """
+            PXR_NAMESPACE_OPEN_SCOPE
+
+            // in swiftPackage.cpp
+            std::vector<std::string> Plug_GetSwiftPackageResources();
+
+            """
+          )
+          source = source.replacingOccurrences(
+            of: "    // Plugin registration must process these paths in order\n",
+            with: """
+                // swiftpm's resource bundles are found like vanilla's usd folder, clients call nothing
+                const std::string swiftPackageResources =
+                    TfStringJoin(Plug_GetSwiftPackageResources(), ARCH_PATH_LIST_SEP);
+                _AppendPathList(&result, swiftPackageResources, binaryPath);
+
+                // the executable may sit apart from the libraries
+                const std::string executablePath = TfGetPathName(ArchGetExecutablePath());
+                if (!executablePath.empty() && executablePath != binaryPath) {
+                    _AppendPathList(&result, swiftPackageResources, executablePath);
+                }
+
+                // Plugin registration must process these paths in order
+
+            """
+          )
+        case "plugin.cpp":
+          source = source.replacingOccurrences(
+            of: "static std::mutex _classMapMutex;\n",
+            with: """
+            static std::mutex _classMapMutex;
+
+            // in swiftPackage.cpp
+            std::string Plug_FindSwiftPackageLibrary(const std::string &pluginName);
+
+            """
+          )
+          source = source.replacingOccurrences(
+            of: "        if (_path.empty()) {\n",
+            with: """
+                    const std::string path =
+                        _path.empty() ? Plug_FindSwiftPackageLibrary(_name) : _path;
+                    if (path.empty()) {
+
+            """
+          )
+          source = source.replacingOccurrences(of: "TfDlopen(_path.c_str()", with: "TfDlopen(path.c_str()")
+          source = source.replacingOccurrences(of: "dsoError.c_str(), _path.c_str()", with: "dsoError.c_str(), path.c_str()")
+        default:
+          break
+      }
+    }
+
     /**
      * Appends PxrSurface's Sdr definition to UsdShader's shaderDefs.usda, so its inputs,
      * types and pages are known without RenderMan. */
@@ -2571,8 +2637,8 @@ public enum Pxr: String, CaseIterable
         with: """
         PXR_NAMESPACE_CLOSE_SCOPE
 
-        void __retain__ZN3Pixar9TfRefBaseE(Pixar::TfRefBase * _Nonnull x);
-        void __release__ZN3Pixar9TfRefBaseE(Pixar::TfRefBase * _Nonnull x);
+        void __retain__ZN3Pixar9TfRefBaseE(PXR_NS::TfRefBase * _Nonnull x);
+        void __release__ZN3Pixar9TfRefBaseE(PXR_NS::TfRefBase * _Nonnull x);
         """
       )
     }
@@ -3300,54 +3366,7 @@ public enum Pxr: String, CaseIterable
       source = source.replacingOccurrences(of: "#include <OneTBB/tbb/task_scheduler_init.h>",
         with: "#if WITH_TBB_LEGACY\n#include <OneTBB/tbb/task_scheduler_init.h>\n#endif")
 
-      // MaterialX: upstream uses per-submodule paths; MetaverseKit exposes a flat MX*.h layout.
-      let materialXHeaders: [(String, String)] = [
-        ("MaterialXCore/Document.h",                         "MaterialX/MXCoreDocument.h"),
-        ("MaterialXCore/Util.h",                             "MaterialX/MXCoreUtil.h"),
-        ("MaterialXCore/Library.h",                          "MaterialX/MXCoreLibrary.h"),
-        ("MaterialXCore/Node.h",                             "MaterialX/MXCoreNode.h"),
-        ("MaterialXCore/Value.h",                            "MaterialX/MXCoreValue.h"),
-        ("MaterialXCore/Generated.h",                        "MaterialX/MXCoreGenerated.h"),
-        ("MaterialXFormat/Util.h",                           "MaterialX/MXFormatUtil.h"),
-        ("MaterialXFormat/XmlIo.h",                          "MaterialX/MXFormatXmlIo.h"),
-        ("MaterialXFormat/Environ.h",                        "MaterialX/MXFormatEnviron.h"),
-        ("MaterialXGenShader/Shader.h",                      "MaterialX/MXGenShader.h"),
-        ("MaterialXGenShader/ShaderGenerator.h",             "MaterialX/MXGenShaderGenerator.h"),
-        ("MaterialXGenShader/Syntax.h",                      "MaterialX/MXGenShaderSyntax.h"),
-        ("MaterialXGenShader/Util.h",                        "MaterialX/MXGenShaderUtil.h"),
-        ("MaterialXGenShader/DefaultColorManagementSystem.h","MaterialX/MXGenShaderDefaultColorManagementSystem.h"),
-        ("MaterialXGenGlsl/GlslShaderGenerator.h",           "MaterialX/MXGenGlslShaderGenerator.h"),
-        ("MaterialXGenGlsl/Nodes/SurfaceNodeGlsl.h",         "MaterialX/MXGenGlslSurfaceNodeGlsl.h"),
-        ("MaterialXGenGlsl/VkShaderGenerator.h",             "MaterialX/MXGenGlslVkShaderGenerator.h"),
-        ("MaterialXGenMsl/MslShaderGenerator.h",             "MaterialX/MXGenMslShaderGenerator.h"),
-        ("MaterialXGenMsl/Nodes/SurfaceNodeMsl.h",           "MaterialX/MXGenMslSurfaceNodeMsl.h"),
-        ("MaterialXGenMsl/MslResourceBindingContext.h",      "MaterialX/MXGenMslResourceBindingContext.h"),
-        ("MaterialXRender/Util.h",                           "MaterialX/MXRenderUtil.h"),
-        ("MaterialXRender/LightHandler.h",                   "MaterialX/MXRenderLightHandler.h"),
-        ("MaterialXRenderGlsl/TextureBaker.h",               "MaterialX/MXRenderGlslTextureBaker.h"),
-      ]
-      for (upstream, flat) in materialXHeaders
-      {
-        source = source.replacingOccurrences(of: "#include <\(upstream)>", with: "#include <\(flat)>")
-      }
-
-      // OpenSubdiv: upstream uses "opensubdiv/<lib>/<hdr>"; MetaverseKit exposes flat "OpenSubdiv/OSD*.h".
-      let openSubdivHeaders: [(String, String)] = [
-        ("opensubdiv/version.h",                    "OpenSubdiv/OSDVersion.h"),
-        ("opensubdiv/far/topologyRefiner.h",        "OpenSubdiv/OSDAdaptiveTopologyRefiner.h"),
-        ("opensubdiv/far/topologyRefinerFactory.h", "OpenSubdiv/OSDAdaptiveTopologyRefinerFactory.h"),
-        ("opensubdiv/far/patchTable.h",             "OpenSubdiv/OSDAdaptivePatchTable.h"),
-        ("opensubdiv/far/patchTableFactory.h",      "OpenSubdiv/OSDAdaptivePatchTableFactory.h"),
-        ("opensubdiv/far/stencilTable.h",           "OpenSubdiv/OSDAdaptiveStencilTable.h"),
-        ("opensubdiv/far/stencilTableFactory.h",    "OpenSubdiv/OSDAdaptiveStencilTableFactory.h"),
-        ("opensubdiv/osd/mtlPatchShaderSource.h",   "OpenSubdiv/OSDSurfaceMTLPatchShaderSource.h"),
-        ("opensubdiv/osd/glslPatchShaderSource.h",  "OpenSubdiv/OSDSurfaceGLSLPatchShaderSource.h"),
-      ]
-      for (upstream, flattened) in openSubdivHeaders
-      {
-        source = source.replacingOccurrences(of: "#include <\(upstream)>", with: "#include <\(flattened)>")
-      }
-      
+      // materialx and opensubdiv includes stay as upstream spells them, their packages ship vanilla paths
       source = source.replacingOccurrences(of: "#include \"nc/nanocolor.h\"",      with: "#include \"nanocolor.h\"")
       source = source.replacingOccurrences(of: "#include \"colorSpace_data.h\"",   with: "#include \"Gf/colorSpace_data.h\"")
 

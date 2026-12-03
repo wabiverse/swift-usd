@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDSKEL_ANIMQUERY_H
+#define PXR_VANILLA_PXR_USD_USDSKEL_ANIMQUERY_H
+
+#include "UsdSkel/animQuery.h"
+
+#endif

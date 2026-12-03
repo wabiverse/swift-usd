@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_RPRIMCOLLECTION_H
+#define PXR_VANILLA_PXR_IMAGING_HD_RPRIMCOLLECTION_H
+
+#include "Hd/rprimCollection.h"
+
+#endif

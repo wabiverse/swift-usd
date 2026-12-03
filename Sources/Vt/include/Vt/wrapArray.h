@@ -33,46 +33,46 @@
 #include "Tf/wrapTypeHelpers.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/class.hpp"
+#include "pxr/external/boost/python/class.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/copy_const_reference.hpp"
+#include "pxr/external/boost/python/copy_const_reference.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/def.hpp"
+#include "pxr/external/boost/python/def.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/detail/api_placeholder.hpp"
+#include "pxr/external/boost/python/detail/api_placeholder.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/extract.hpp"
+#include "pxr/external/boost/python/extract.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/implicit.hpp"
+#include "pxr/external/boost/python/implicit.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/iterator.hpp"
+#include "pxr/external/boost/python/iterator.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/make_constructor.hpp"
+#include "pxr/external/boost/python/make_constructor.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/object.hpp"
+#include "pxr/external/boost/python/object.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/operators.hpp"
+#include "pxr/external/boost/python/operators.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/return_arg.hpp"
+#include "pxr/external/boost/python/return_arg.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/slice.hpp"
+#include "pxr/external/boost/python/slice.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/type_id.hpp"
+#include "pxr/external/boost/python/type_id.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/overloads.hpp"
+#include "pxr/external/boost/python/overloads.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #include <algorithm>

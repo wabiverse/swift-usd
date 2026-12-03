@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EXEC_INTERRUPTSTATE_H
+#define PXR_VANILLA_PXR_EXEC_EXEC_INTERRUPTSTATE_H
+
+#include "Exec/interruptState.h"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HDMTLX_HDMTLX_H
+#define PXR_VANILLA_PXR_IMAGING_HDMTLX_HDMTLX_H
+
+#include "HdMtlx/hdmtlxImpl.h"
+
+#endif

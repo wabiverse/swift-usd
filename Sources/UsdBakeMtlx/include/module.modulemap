@@ -1,0 +1,4 @@
+module UsdBakeMtlx {
+  umbrella header "UsdBakeMtlx/UsdBakeMtlx.h"
+  export *
+}

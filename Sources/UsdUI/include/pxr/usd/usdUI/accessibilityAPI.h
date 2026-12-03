@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDUI_ACCESSIBILITYAPI_H
+#define PXR_VANILLA_PXR_USD_USDUI_ACCESSIBILITYAPI_H
+
+#include "UsdUI/accessibilityAPI.h"
+
+#endif

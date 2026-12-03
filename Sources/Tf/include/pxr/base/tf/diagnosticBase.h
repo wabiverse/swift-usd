@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_DIAGNOSTICBASE_H
+#define PXR_VANILLA_PXR_BASE_TF_DIAGNOSTICBASE_H
+
+#include "Tf/diagnosticBase.h"
+
+#endif

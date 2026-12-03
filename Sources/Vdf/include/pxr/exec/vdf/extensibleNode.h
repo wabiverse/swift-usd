@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_VDF_EXTENSIBLENODE_H
+#define PXR_VANILLA_PXR_EXEC_VDF_EXTENSIBLENODE_H
+
+#include "Vdf/extensibleNode.h"
+
+#endif

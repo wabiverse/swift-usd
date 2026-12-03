@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_FASTCOMPRESSION_H
+#define PXR_VANILLA_PXR_BASE_TF_FASTCOMPRESSION_H
+
+#include "Tf/fastCompression.h"
+
+#endif

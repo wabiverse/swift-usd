@@ -5,7 +5,7 @@
 // https://openusd.org/license.
 //
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/scope.hpp"
+#include "pxr/external/boost/python/scope.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #include "pxr/pxrns.h"

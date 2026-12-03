@@ -1,0 +1,4 @@
+module Plug {
+  umbrella header "Plug/Plug.h"
+  export *
+}

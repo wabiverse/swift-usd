@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_FUNCTIONTRAITS_H
+#define PXR_VANILLA_PXR_BASE_TF_FUNCTIONTRAITS_H
+
+#include "Tf/functionTraits.h"
+
+#endif

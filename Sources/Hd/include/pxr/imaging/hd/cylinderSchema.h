@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_CYLINDERSCHEMA_H
+#define PXR_VANILLA_PXR_IMAGING_HD_CYLINDERSCHEMA_H
+
+#include "Hd/cylinderSchema.h"
+
+#endif

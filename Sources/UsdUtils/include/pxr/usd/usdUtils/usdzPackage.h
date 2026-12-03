@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDUTILS_USDZPACKAGE_H
+#define PXR_VANILLA_PXR_USD_USDUTILS_USDZPACKAGE_H
+
+#include "UsdUtils/usdzPackage.h"
+
+#endif

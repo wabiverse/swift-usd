@@ -1,0 +1,4 @@
+module UsdMedia {
+  umbrella header "UsdMedia/UsdMedia.h"
+  export *
+}

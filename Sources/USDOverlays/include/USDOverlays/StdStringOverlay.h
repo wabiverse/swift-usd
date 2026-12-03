@@ -45,29 +45,29 @@
 /// the `std::string` is constructed entirely on the C++ side.
 namespace Overlay
 {
-  Pixar::TfToken MakeToken(const char *value);
+  PXR_NS::TfToken MakeToken(const char *value);
 
-  const Pixar::TfType &FindTypeByName(const char *name);
+  const PXR_NS::TfType &FindTypeByName(const char *name);
 
-  Pixar::SdfPath MakePath(const char *path);
-  Pixar::SdfAssetPath MakeAssetPath(const char *path);
-  Pixar::SdfReference MakeReference(const char *assetPath, const Pixar::SdfPath &primPath, const Pixar::SdfLayerOffset &layerOffset, const Pixar::VtDictionary &customData);
+  PXR_NS::SdfPath MakePath(const char *path);
+  PXR_NS::SdfAssetPath MakeAssetPath(const char *path);
+  PXR_NS::SdfReference MakeReference(const char *assetPath, const PXR_NS::SdfPath &primPath, const PXR_NS::SdfLayerOffset &layerOffset, const PXR_NS::VtDictionary &customData);
 
-  void SetDocumentation(const Pixar::SdfLayerHandle &layer, const char *doc);
-  void SetDocumentation(const Pixar::UsdPrim &prim, const char *doc);
-  void SetDocumentation(const Pixar::UsdAttribute &attr, const char *doc);
+  void SetDocumentation(const PXR_NS::SdfLayerHandle &layer, const char *doc);
+  void SetDocumentation(const PXR_NS::UsdPrim &prim, const char *doc);
+  void SetDocumentation(const PXR_NS::UsdAttribute &attr, const char *doc);
 
-  bool SetAttributeString(const Pixar::UsdAttribute &attr, const char *value, const Pixar::UsdTimeCode &time);
+  bool SetAttributeString(const PXR_NS::UsdAttribute &attr, const char *value, const PXR_NS::UsdTimeCode &time);
 
-  Pixar::UsdStageRefPtr CreateNewStage(const char *identifier, Pixar::UsdStage::InitialLoadSet load);
-  Pixar::UsdStageRefPtr CreateInMemoryStage(const char *identifier, Pixar::UsdStage::InitialLoadSet load);
-  Pixar::UsdStageRefPtr OpenStage(const char *filePath, Pixar::UsdStage::InitialLoadSet load);
-  Pixar::UsdStageRefPtr OpenStage(const Pixar::SdfLayerHandle &rootLayer, Pixar::UsdStage::InitialLoadSet load);
+  PXR_NS::UsdStageRefPtr CreateNewStage(const char *identifier, PXR_NS::UsdStage::InitialLoadSet load);
+  PXR_NS::UsdStageRefPtr CreateInMemoryStage(const char *identifier, PXR_NS::UsdStage::InitialLoadSet load);
+  PXR_NS::UsdStageRefPtr OpenStage(const char *filePath, PXR_NS::UsdStage::InitialLoadSet load);
+  PXR_NS::UsdStageRefPtr OpenStage(const PXR_NS::SdfLayerHandle &rootLayer, PXR_NS::UsdStage::InitialLoadSet load);
 
-  bool AddReference(Pixar::UsdReferences references, const char *assetPath, const Pixar::SdfPath &primPath, const Pixar::SdfLayerOffset &layerOffset, Pixar::UsdListPosition position);
-  bool AddReference(Pixar::UsdReferences references, const char *assetPath, const Pixar::SdfLayerOffset &layerOffset, Pixar::UsdListPosition position);
+  bool AddReference(PXR_NS::UsdReferences references, const char *assetPath, const PXR_NS::SdfPath &primPath, const PXR_NS::SdfLayerOffset &layerOffset, PXR_NS::UsdListPosition position);
+  bool AddReference(PXR_NS::UsdReferences references, const char *assetPath, const PXR_NS::SdfLayerOffset &layerOffset, PXR_NS::UsdListPosition position);
 
-  Pixar::UsdAttribute CreateIdAttr(const Pixar::UsdShadeShader &shader, const char *defaultValue, bool writeSparsely);
+  PXR_NS::UsdAttribute CreateIdAttr(const PXR_NS::UsdShadeShader &shader, const char *defaultValue, bool writeSparsely);
     
   typedef std::vector<std::string> String_Vector;
 
@@ -75,12 +75,12 @@ namespace Overlay
   std::vector<std::string> PushBackPath(std::vector<std::string> paths, const char *path);
 
   // (TODO:@furbytm) move these into own overlay header at some point...
-  bool StageSetMetadata(const Pixar::UsdStage &stage, const Pixar::TfToken &key, double value);
-  bool StageSetMetadata(const Pixar::UsdStage &stage, const Pixar::TfToken &key, int value);
-  bool StageSetMetadata(const Pixar::UsdStage &stage, const Pixar::TfToken &key, float value);
-  bool StageSetMetadata(const Pixar::UsdStage &stage, const Pixar::TfToken &key, Pixar::TfToken value);
-  Pixar::SdfValueTypeName SdfGetValueTypeNameValue(Pixar::SdfValueTypeNameType type);
-  inline bool SdfValueTypeNameEqual(const Pixar::SdfValueTypeName& lhs, const Pixar::SdfValueTypeName& rhs)
+  bool StageSetMetadata(const PXR_NS::UsdStage &stage, const PXR_NS::TfToken &key, double value);
+  bool StageSetMetadata(const PXR_NS::UsdStage &stage, const PXR_NS::TfToken &key, int value);
+  bool StageSetMetadata(const PXR_NS::UsdStage &stage, const PXR_NS::TfToken &key, float value);
+  bool StageSetMetadata(const PXR_NS::UsdStage &stage, const PXR_NS::TfToken &key, PXR_NS::TfToken value);
+  PXR_NS::SdfValueTypeName SdfGetValueTypeNameValue(PXR_NS::SdfValueTypeNameType type);
+  inline bool SdfValueTypeNameEqual(const PXR_NS::SdfValueTypeName& lhs, const PXR_NS::SdfValueTypeName& rhs)
   {
     return lhs == rhs;
   }
@@ -91,12 +91,12 @@ namespace Overlay
   /// the same deserialization failure. So every `std::string` returning getter
   /// is wrapped here too, exposing it as a `const char *` that Swift converts
   /// via `String(cString:)` (a plain Swift API, not `CxxStdlib`).
-  const char *GetPathText(const Pixar::SdfPath &path);
-  const char *GetPathNameText(const Pixar::SdfPath &path);
-  const char *GetTokenText(const Pixar::TfToken &token);
-  const char *GetResolvedPathText(const Pixar::ArResolvedPath &path);
-  const char *ExportStageToString(const Pixar::UsdStage &stage, bool addSourceFileComment);
-  const char *GetTypeName(const Pixar::TfType &type);
+  const char *GetPathText(const PXR_NS::SdfPath &path);
+  const char *GetPathNameText(const PXR_NS::SdfPath &path);
+  const char *GetTokenText(const PXR_NS::TfToken &token);
+  const char *GetResolvedPathText(const PXR_NS::ArResolvedPath &path);
+  const char *ExportStageToString(const PXR_NS::UsdStage &stage, bool addSourceFileComment);
+  const char *GetTypeName(const PXR_NS::TfType &type);
   const char *GetCwd();
   const char *GetExecutablePath();
 } // namespace Overlay

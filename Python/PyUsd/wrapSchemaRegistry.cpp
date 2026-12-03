@@ -16,10 +16,10 @@
 #include "Tf/pySingleton.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python.hpp"
+#include "pxr/external/boost/python.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/enum.hpp"
+#include "pxr/external/boost/python/enum.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 using std::string;

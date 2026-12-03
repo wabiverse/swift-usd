@@ -14,13 +14,13 @@
 #include "Sdr/shaderNode.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python.hpp"
+#include "pxr/external/boost/python.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/return_internal_reference.hpp"
+#include "pxr/external/boost/python/return_internal_reference.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/suite/indexing/vector_indexing_suite.hpp"
+#include "pxr/external/boost/python/suite/indexing/vector_indexing_suite.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 PXR_NAMESPACE_USING_DIRECTIVE

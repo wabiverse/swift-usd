@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_SAFETYPECOMPARE_H
+#define PXR_VANILLA_PXR_BASE_TF_SAFETYPECOMPARE_H
+
+#include "Tf/safeTypeCompare.h"
+
+#endif

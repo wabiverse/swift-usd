@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDPROFILES_CLAIMSAPI_H
+#define PXR_VANILLA_PXR_USD_USDPROFILES_CLAIMSAPI_H
+
+#include "UsdProfiles/claimsAPI.h"
+
+#endif

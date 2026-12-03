@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_PXOSD_TOKENS_H
+#define PXR_VANILLA_PXR_IMAGING_PXOSD_TOKENS_H
+
+#include "PxOsd/tokens.h"
+
+#endif

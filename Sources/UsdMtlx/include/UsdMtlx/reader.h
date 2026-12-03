@@ -11,7 +11,7 @@
 #include "UsdMtlx/api.h"
 #include "Sdf/path.h"
 #include "Tf/declarePtrs.h"
-#include <MaterialX/MXCoreDocument.h>
+#include <MaterialXCore/Document.h>
 
 PXR_NAMESPACE_OPEN_SCOPE
 

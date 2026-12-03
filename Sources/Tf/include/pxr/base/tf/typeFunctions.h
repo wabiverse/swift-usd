@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_TYPEFUNCTIONS_H
+#define PXR_VANILLA_PXR_BASE_TF_TYPEFUNCTIONS_H
+
+#include "Tf/typeFunctions.h"
+
+#endif

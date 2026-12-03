@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_BACKPLATESCHEMA_H
+#define PXR_VANILLA_PXR_IMAGING_HD_BACKPLATESCHEMA_H
+
+#include "Hd/backPlateSchema.h"
+
+#endif

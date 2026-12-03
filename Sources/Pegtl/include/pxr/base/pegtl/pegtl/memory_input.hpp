@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_MEMORY_INPUT_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_MEMORY_INPUT_HPP
+
+#include "Pegtl/memory_input.hpp"
+
+#endif

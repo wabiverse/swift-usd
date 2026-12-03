@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_AR_FILESYSTEMASSET_H
+#define PXR_VANILLA_PXR_USD_AR_FILESYSTEMASSET_H
+
+#include "Ar/filesystemAsset.h"
+
+#endif

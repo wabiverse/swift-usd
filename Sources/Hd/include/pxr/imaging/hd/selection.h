@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_SELECTION_H
+#define PXR_VANILLA_PXR_IMAGING_HD_SELECTION_H
+
+#include "Hd/selection.h"
+
+#endif

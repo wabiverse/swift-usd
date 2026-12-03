@@ -1,0 +1,4 @@
+module SdrGlslfx {
+  umbrella header "SdrGlslfx/SdrGlslfx.h"
+  export *
+}

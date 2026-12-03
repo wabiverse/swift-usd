@@ -28,7 +28,7 @@
 #include "SdrOsl/oslParser.h"
 #include <pxr/pxrns.h>
 
-#include <boost/python.hpp>
+#include <pxr/external/boost/python.hpp>
 
 #if PXR_OSL_SUPPORT_ENABLED
 

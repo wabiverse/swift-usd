@@ -24,11 +24,11 @@
 /// pointer directly. `HgiMetalRetain`/`HgiMetalRelease` (called by Swift's
 /// ARC via `SWIFT_SHARED_REFERENCE`) adjust that count and drop the
 /// `shared_ptr` once it reaches 0, so Swift can hold the bare
-/// `Pixar::HgiMetal` - with real reference-counted lifetime - directly from
+/// `PXR_NS::HgiMetal` - with real reference-counted lifetime - directly from
 /// `HgiMetal::CreateHgi()`.
 namespace Overlay
 {
-  Pixar::VtValue GetValue(Pixar::HgiMetal *hgi);
+  PXR_NS::VtValue GetValue(PXR_NS::HgiMetal *hgi);
 }
 
 #endif // __APPLE__

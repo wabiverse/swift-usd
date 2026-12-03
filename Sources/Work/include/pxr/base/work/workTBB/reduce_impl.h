@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_WORK_WORKTBB_REDUCE_IMPL_H
+#define PXR_VANILLA_PXR_BASE_WORK_WORKTBB_REDUCE_IMPL_H
+
+#include "Work/reduce_impl.h"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EXECIR_GENERATEDSCHEMA_MODULE_H
+#define PXR_VANILLA_PXR_EXEC_EXECIR_GENERATEDSCHEMA_MODULE_H
+
+#include "ExecIr/generatedSchema.module.h"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_SDF_PREDICATEEXPRESSION_H
+#define PXR_VANILLA_PXR_USD_SDF_PREDICATEEXPRESSION_H
+
+#include "Sdf/predicateExpression.h"
+
+#endif

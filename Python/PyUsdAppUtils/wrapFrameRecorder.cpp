@@ -8,16 +8,16 @@
 #include "UsdAppUtils/frameRecorder.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python.hpp"
+#include "pxr/external/boost/python.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/class.hpp"
+#include "pxr/external/boost/python/class.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/def.hpp"
+#include "pxr/external/boost/python/def.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/scope.hpp"
+#include "pxr/external/boost/python/scope.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 

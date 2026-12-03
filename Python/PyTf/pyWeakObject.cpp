@@ -26,7 +26,7 @@
 #include "PyTf/pyWeakObject.h"
 #include "Tf/instantiateSingleton.h"
 
-#include <boost/python/class.hpp>
+#include <pxr/external/boost/python/class.hpp>
 
 PXR_NAMESPACE_OPEN_SCOPE
 

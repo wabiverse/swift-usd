@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_GEOMSUBSETSCHEMA_H
+#define PXR_VANILLA_PXR_IMAGING_HD_GEOMSUBSETSCHEMA_H
+
+#include "Hd/geomSubsetSchema.h"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EXECUSD_REQUESTIMPL_H
+#define PXR_VANILLA_PXR_EXEC_EXECUSD_REQUESTIMPL_H
+
+#include "ExecUsd/requestImpl.h"
+
+#endif

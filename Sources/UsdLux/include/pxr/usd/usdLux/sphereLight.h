@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDLUX_SPHERELIGHT_H
+#define PXR_VANILLA_PXR_USD_USDLUX_SPHERELIGHT_H
+
+#include "UsdLux/sphereLight.h"
+
+#endif

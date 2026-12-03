@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HDST_VOLUME_H
+#define PXR_VANILLA_PXR_IMAGING_HDST_VOLUME_H
+
+#include "HdSt/volume.h"
+
+#endif

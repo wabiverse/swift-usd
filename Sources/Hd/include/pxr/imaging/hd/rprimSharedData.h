@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_RPRIMSHAREDDATA_H
+#define PXR_VANILLA_PXR_IMAGING_HD_RPRIMSHAREDDATA_H
+
+#include "Hd/rprimSharedData.h"
+
+#endif

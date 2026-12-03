@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HDST_DRAWTARGET_H
+#define PXR_VANILLA_PXR_IMAGING_HDST_DRAWTARGET_H
+
+#include "HdSt/drawTarget.h"
+
+#endif

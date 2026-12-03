@@ -1,0 +1,4 @@
+module UsdProcImaging {
+  umbrella header "UsdProcImaging/UsdProcImaging.h"
+  export *
+}

@@ -13,7 +13,7 @@
 #include "Tf/pyPtrHelpers.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/class.hpp"
+#include "pxr/external/boost/python/class.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 PXR_NAMESPACE_USING_DIRECTIVE

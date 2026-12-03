@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_LEGACYTASKFACTORY_H
+#define PXR_VANILLA_PXR_IMAGING_HD_LEGACYTASKFACTORY_H
+
+#include "Hd/legacyTaskFactory.h"
+
+#endif

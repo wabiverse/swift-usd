@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDMEDIA_AUTHORSHIPAPI_H
+#define PXR_VANILLA_PXR_USD_USDMEDIA_AUTHORSHIPAPI_H
+
+#include "UsdMedia/authorshipAPI.h"
+
+#endif

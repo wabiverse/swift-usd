@@ -17,13 +17,13 @@
 #include "Arch/symbols.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/class.hpp"
+#include "pxr/external/boost/python/class.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/manage_new_object.hpp"
+#include "pxr/external/boost/python/manage_new_object.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/scope.hpp"
+#include "pxr/external/boost/python/scope.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #include <iostream>

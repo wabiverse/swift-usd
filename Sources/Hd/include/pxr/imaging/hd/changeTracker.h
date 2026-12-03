@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_CHANGETRACKER_H
+#define PXR_VANILLA_PXR_IMAGING_HD_CHANGETRACKER_H
+
+#include "Hd/changeTracker.h"
+
+#endif

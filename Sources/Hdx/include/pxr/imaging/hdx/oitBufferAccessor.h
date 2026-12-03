@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HDX_OITBUFFERACCESSOR_H
+#define PXR_VANILLA_PXR_IMAGING_HDX_OITBUFFERACCESSOR_H
+
+#include "Hdx/oitBufferAccessor.h"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_ETERNALSTRING_H
+#define PXR_VANILLA_PXR_BASE_TF_ETERNALSTRING_H
+
+#include "Tf/eternalString.h"
+
+#endif

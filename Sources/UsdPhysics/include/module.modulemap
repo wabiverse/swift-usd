@@ -1,0 +1,4 @@
+module UsdPhysics {
+  umbrella header "UsdPhysics/UsdPhysics.h"
+  export *
+}

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_VISIBILITYSCHEMA_H
+#define PXR_VANILLA_PXR_IMAGING_HD_VISIBILITYSCHEMA_H
+
+#include "Hd/visibilitySchema.h"
+
+#endif

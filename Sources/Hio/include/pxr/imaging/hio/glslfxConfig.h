@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HIO_GLSLFXCONFIG_H
+#define PXR_VANILLA_PXR_IMAGING_HIO_GLSLFXCONFIG_H
+
+#include "Hio/glslfxConfig.h"
+
+#endif

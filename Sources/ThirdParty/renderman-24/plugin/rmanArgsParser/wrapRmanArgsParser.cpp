@@ -28,7 +28,7 @@
 #include "rmanArgsParser/rmanArgsParser.h"
 #include <pxr/pxrns.h>
 
-#include <boost/python.hpp>
+#include <pxr/external/boost/python.hpp>
 
 #if PXR_PYTHON_SUPPORT_ENABLED
 using namespace boost::python;

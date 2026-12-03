@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_PYNOTICEWRAPPER_H
+#define PXR_VANILLA_PXR_BASE_TF_PYNOTICEWRAPPER_H
+
+#include "Tf/pyNoticeWrapper.h"
+
+#endif

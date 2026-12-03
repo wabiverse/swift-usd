@@ -13,7 +13,7 @@
 #include "Tf/pyEnum.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/operators.hpp"
+#include "pxr/external/boost/python/operators.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #include <vector>

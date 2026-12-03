@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_ANYUNIQUEPTR_H
+#define PXR_VANILLA_PXR_BASE_TF_ANYUNIQUEPTR_H
+
+#include "Tf/anyUniquePtr.h"
+
+#endif

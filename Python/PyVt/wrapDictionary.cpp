@@ -19,28 +19,28 @@
 #include "Trace/traceImpl.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/dict.hpp"
+#include "pxr/external/boost/python/dict.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/def.hpp"
+#include "pxr/external/boost/python/def.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/list.hpp"
+#include "pxr/external/boost/python/list.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/to_python_converter.hpp"
+#include "pxr/external/boost/python/to_python_converter.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/converter/from_python.hpp"
+#include "pxr/external/boost/python/converter/from_python.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/converter/registered.hpp"
+#include "pxr/external/boost/python/converter/registered.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/converter/rvalue_from_python_data.hpp"
+#include "pxr/external/boost/python/converter/rvalue_from_python_data.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/detail/api_placeholder.hpp"
+#include "pxr/external/boost/python/detail/api_placeholder.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 PXR_NAMESPACE_USING_DIRECTIVE

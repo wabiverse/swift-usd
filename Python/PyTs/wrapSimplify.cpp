@@ -11,8 +11,8 @@
 #include "Tf/pyContainerConversions.h"
 #include "Tf/pyResultConversions.h"
 
-#include <boost/python.hpp>
-#include <boost/python/def.hpp>
+#include <pxr/external/boost/python.hpp>
+#include <pxr/external/boost/python/def.hpp>
 
 PXR_NAMESPACE_USING_DIRECTIVE
 

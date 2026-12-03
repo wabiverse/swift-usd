@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CSTREAM_INPUT_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CSTREAM_INPUT_HPP
+
+#include "Pegtl/cstream_input.hpp"
+
+#endif

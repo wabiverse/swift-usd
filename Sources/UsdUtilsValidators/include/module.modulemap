@@ -1,0 +1,4 @@
+module UsdUtilsValidators {
+  umbrella header "UsdUtilsValidators/UsdUtilsValidators.h"
+  export *
+}

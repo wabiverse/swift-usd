@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_NOTICEREGISTRY_H
+#define PXR_VANILLA_PXR_BASE_TF_NOTICEREGISTRY_H
+
+#include "Tf/noticeRegistry.h"
+
+#endif

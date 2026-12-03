@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_CSTRING_READER_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_CSTRING_READER_HPP
+
+#include "Pegtl/internal/cstring_reader.hpp"
+
+#endif

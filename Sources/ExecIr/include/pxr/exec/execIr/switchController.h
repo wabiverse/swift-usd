@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EXECIR_SWITCHCONTROLLER_H
+#define PXR_VANILLA_PXR_EXEC_EXECIR_SWITCHCONTROLLER_H
+
+#include "ExecIr/switchController.h"
+
+#endif

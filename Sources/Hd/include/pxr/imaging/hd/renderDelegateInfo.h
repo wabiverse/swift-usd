@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_RENDERDELEGATEINFO_H
+#define PXR_VANILLA_PXR_IMAGING_HD_RENDERDELEGATEINFO_H
+
+#include "Hd/renderDelegateInfo.h"
+
+#endif

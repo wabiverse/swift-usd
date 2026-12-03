@@ -19,8 +19,16 @@
 #include <OneTBB/tbb/spin_mutex.h>
 
 // These are from python, needed for PyFrameObject.
+#if defined(__has_include) && __has_include(<Python/frameobject.h>)
+#include <Python/frameobject.h>
+#else
 #include <frameobject.h>
+#endif
+#if defined(__has_include) && __has_include(<Python/patchlevel.h>)
+#include <Python/patchlevel.h>
+#else
 #include <patchlevel.h>
+#endif
 
 #include <list>
 #include <mutex>

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDGEOM_HERMITECURVES_H
+#define PXR_VANILLA_PXR_USD_USDGEOM_HERMITECURVES_H
+
+#include "UsdGeom/hermiteCurves.h"
+
+#endif

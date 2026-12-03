@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDGEOM_NURBSCURVES_H
+#define PXR_VANILLA_PXR_USD_USDGEOM_NURBSCURVES_H
+
+#include "UsdGeom/nurbsCurves.h"
+
+#endif

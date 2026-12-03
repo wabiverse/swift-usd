@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PLUG_INTERFACEFACTORY_H
+#define PXR_VANILLA_PXR_BASE_PLUG_INTERFACEFACTORY_H
+
+#include "Plug/interfaceFactory.h"
+
+#endif

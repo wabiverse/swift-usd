@@ -40,7 +40,7 @@
       let vertexShader = glCreateShader(GLenum(GL_VERTEX_SHADER))
       let fragmentShader = glCreateShader(GLenum(GL_FRAGMENT_SHADER))
 
-      var VS3 = """
+      let VS3 = """
       #version 140
       uniform vec4 rect;
       in vec2 st;
@@ -48,7 +48,7 @@
         gl_Position = vec4(rect.x + rect.z*st.x, rect.y + rect.w*st.y, 0, 1); 
       }
       """
-      var FS3 = """
+      let FS3 = """
       #version 140
       out vec4 fragColor;
       uniform vec4 color;
@@ -57,7 +57,7 @@
       }
       """
 
-      var VS2 = """
+      let VS2 = """
       #version 120
       uniform vec4 rect;
       attribute vec2 st;
@@ -65,7 +65,7 @@
         gl_Position = vec4(rect.x + rect.z*st.x, rect.y + rect.w*st.y, 0, 1); 
       }
       """
-      var FS2 = """
+      let FS2 = """
       #version 120
       uniform vec4 color;
       void main() { 
@@ -73,24 +73,22 @@
       }
       """
 
-      var vsSource: UnsafePointer<GLchar>?
-      var fsSource: UnsafePointer<GLchar>?
       // requires OpenGL 3.1 or greater for version 140 shader source
-      if (glMajorVersion, glMinorVersion) >= (3, 1)
+      let modern = (glMajorVersion, glMinorVersion) >= (3, 1)
+
+      // the sources are only valid inside withCString, so they're handed to gl there
+      func compile(_ shader: GLuint, _ source: String)
       {
-        vsSource = VS3.withCString { $0 }
-        fsSource = FS3.withCString { $0 }
-      }
-      else
-      {
-        vsSource = VS2.withCString { $0 }
-        fsSource = FS2.withCString { $0 }
+        source.withCString
+        { text in
+          var pointer: UnsafePointer<GLchar>? = text
+          glShaderSource(shader, 1, &pointer, nil)
+        }
+        glCompileShader(shader)
       }
 
-      glShaderSource(vertexShader, 1, &vsSource, nil)
-      glCompileShader(vertexShader)
-      glShaderSource(fragmentShader, 1, &fsSource, nil)
-      glCompileShader(fragmentShader)
+      compile(vertexShader, modern ? VS3 : VS2)
+      compile(fragmentShader, modern ? FS3 : FS2)
       glAttachShader(program, vertexShader)
       glAttachShader(program, fragmentShader)
       glLinkProgram(program)

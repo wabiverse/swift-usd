@@ -14,7 +14,7 @@
 #include "Sdf/valueTypeName.h"
 #include "Tf/staticTokens.h"
 #include "Vt/value.h"
-#include <MaterialX/MXCoreDocument.h>
+#include <MaterialXCore/Document.h>
 #include <string>
 #include <vector>
 

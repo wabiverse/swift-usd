@@ -12,13 +12,13 @@
 #include "Trace/collector.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/def.hpp"
+#include "pxr/external/boost/python/def.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/enum.hpp"
+#include "pxr/external/boost/python/enum.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/list.hpp"
+#include "pxr/external/boost/python/list.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #include <chrono>

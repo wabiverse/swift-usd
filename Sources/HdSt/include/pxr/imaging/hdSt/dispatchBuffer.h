@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HDST_DISPATCHBUFFER_H
+#define PXR_VANILLA_PXR_IMAGING_HDST_DISPATCHBUFFER_H
+
+#include "HdSt/dispatchBuffer.h"
+
+#endif

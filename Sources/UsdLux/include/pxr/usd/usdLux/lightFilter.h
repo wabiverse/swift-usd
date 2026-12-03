@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDLUX_LIGHTFILTER_H
+#define PXR_VANILLA_PXR_USD_USDLUX_LIGHTFILTER_H
+
+#include "UsdLux/lightFilter.h"
+
+#endif

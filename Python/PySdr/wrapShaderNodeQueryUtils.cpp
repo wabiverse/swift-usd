@@ -10,10 +10,10 @@
 #include "Vt/dictionary.h"
 #include "Sdr/shaderNodeQueryUtils.h"
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python.hpp"
+#include "pxr/external/boost/python.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/return_internal_reference.hpp"
+#include "pxr/external/boost/python/return_internal_reference.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 PXR_NAMESPACE_USING_DIRECTIVE

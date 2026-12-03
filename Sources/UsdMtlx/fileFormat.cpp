@@ -13,8 +13,8 @@
 #include "Tf/pathUtils.h"
 #include "Trace/traceImpl.h"
 
-#include <MaterialX/MXCoreDocument.h>
-#include <MaterialX/MXFormatXmlIo.h>
+#include <MaterialXCore/Document.h>
+#include <MaterialXFormat/XmlIo.h>
 
 namespace mx = MaterialX;
 

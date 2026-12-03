@@ -1,0 +1,4 @@
+module UsdDraco {
+  umbrella header "UsdDraco/UsdDraco.h"
+  export *
+}

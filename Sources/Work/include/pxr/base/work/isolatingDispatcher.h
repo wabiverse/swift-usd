@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_WORK_ISOLATINGDISPATCHER_H
+#define PXR_VANILLA_PXR_BASE_WORK_ISOLATINGDISPATCHER_H
+
+#include "Work/isolatingDispatcher.h"
+
+#endif

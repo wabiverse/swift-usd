@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HDSI_UTILS_H
+#define PXR_VANILLA_PXR_IMAGING_HDSI_UTILS_H
+
+#include "HdSi/utils.h"
+
+#endif

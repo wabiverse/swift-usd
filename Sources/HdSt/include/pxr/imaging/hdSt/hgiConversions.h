@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HDST_HGICONVERSIONS_H
+#define PXR_VANILLA_PXR_IMAGING_HDST_HGICONVERSIONS_H
+
+#include "HdSt/hgiConversions.h"
+
+#endif

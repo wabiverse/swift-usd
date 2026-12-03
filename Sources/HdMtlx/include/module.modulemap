@@ -1,0 +1,4 @@
+module HdMtlx {
+  umbrella header "HdMtlx/hdMtlx.h"
+  export *
+}

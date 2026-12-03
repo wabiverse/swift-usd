@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_REWIND_MODE_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_REWIND_MODE_HPP
+
+#include "Pegtl/rewind_mode.hpp"
+
+#endif

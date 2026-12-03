@@ -20,7 +20,7 @@
 // incompatible macro definitions in pyport.h on macOS.
 #include <locale>
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/dict.hpp"
+#include "pxr/external/boost/python/dict.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #include <deque>

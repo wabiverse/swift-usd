@@ -14,7 +14,7 @@
 #include <set>
 #include <unordered_map>
 
-#include <MaterialX/MXCoreLibrary.h>
+#include <MaterialXCore/Library.h>
 
 MATERIALX_NAMESPACE_BEGIN
     class FileSearchPath;

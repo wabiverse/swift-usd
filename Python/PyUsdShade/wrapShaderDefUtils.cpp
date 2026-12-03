@@ -7,16 +7,16 @@
 #include "pxr/pxrns.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/class.hpp"
+#include "pxr/external/boost/python/class.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/def.hpp"
+#include "pxr/external/boost/python/def.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/scope.hpp"
+#include "pxr/external/boost/python/scope.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/tuple.hpp"
+#include "pxr/external/boost/python/tuple.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #include "Tf/pyResultConversions.h"

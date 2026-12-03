@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HDST_RESOURCEBINDER_H
+#define PXR_VANILLA_PXR_IMAGING_HDST_RESOURCEBINDER_H
+
+#include "HdSt/resourceBinder.h"
+
+#endif

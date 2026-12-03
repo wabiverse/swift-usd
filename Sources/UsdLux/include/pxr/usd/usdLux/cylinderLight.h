@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDLUX_CYLINDERLIGHT_H
+#define PXR_VANILLA_PXR_USD_USDLUX_CYLINDERLIGHT_H
+
+#include "UsdLux/cylinderLight.h"
+
+#endif

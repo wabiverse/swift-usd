@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_SDF_SUBLAYERLISTEDITOR_H
+#define PXR_VANILLA_PXR_USD_SDF_SUBLAYERLISTEDITOR_H
+
+#include "Sdf/subLayerListEditor.h"
+
+#endif

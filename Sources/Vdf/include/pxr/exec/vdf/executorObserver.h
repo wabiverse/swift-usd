@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_VDF_EXECUTOROBSERVER_H
+#define PXR_VANILLA_PXR_EXEC_VDF_EXECUTOROBSERVER_H
+
+#include "Vdf/executorObserver.h"
+
+#endif

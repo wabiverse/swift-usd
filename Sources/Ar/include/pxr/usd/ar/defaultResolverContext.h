@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_AR_DEFAULTRESOLVERCONTEXT_H
+#define PXR_VANILLA_PXR_USD_AR_DEFAULTRESOLVERCONTEXT_H
+
+#include "Ar/defaultResolverContext.h"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDPHYSICS_PARSEUTILS_H
+#define PXR_VANILLA_PXR_USD_USDPHYSICS_PARSEUTILS_H
+
+#include "UsdPhysics/parseUtils.h"
+
+#endif

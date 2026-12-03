@@ -30,9 +30,9 @@
 #include "Tf/pySingleton.h"
 #include <pxr/pxrns.h>
 
-#include <boost/python.hpp>
-#include <boost/python/return_internal_reference.hpp>
-#include <boost/python/suite/indexing/vector_indexing_suite.hpp>
+#include <pxr/external/boost/python.hpp>
+#include <pxr/external/boost/python/return_internal_reference.hpp>
+#include <pxr/external/boost/python/suite/indexing/vector_indexing_suite.hpp>
 
 using namespace boost::python;
 

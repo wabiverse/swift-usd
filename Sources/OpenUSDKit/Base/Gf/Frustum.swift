@@ -287,4 +287,10 @@ public extension Gf.Frustum
   {
     ComputeProjectionMatrix()
   }
+
+  /// Returns the normalized world space direction the frustum looks along.
+  func computeViewDirection() -> Gf.Vec3d
+  {
+    ComputeViewDirection()
+  }
 }

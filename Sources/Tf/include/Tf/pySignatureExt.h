@@ -8,10 +8,10 @@
 #define PXR_BASE_TF_PY_SIGNATURE_EXT_H
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/common.hpp"
+#include "pxr/external/boost/python/common.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/type_list.hpp"
+#include "pxr/external/boost/python/type_list.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 // This file extends pxr_boost::python::detail::get_signature to support member
@@ -47,7 +47,7 @@ auto get_signature(Ret (TheCls::*)(Args...) const &, void* =nullptr) {
 }}}
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/signature.hpp"
+#include "pxr/external/boost/python/signature.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 

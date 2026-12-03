@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDVOL_FIELD3DASSET_H
+#define PXR_VANILLA_PXR_USD_USDVOL_FIELD3DASSET_H
+
+#include "UsdVol/field3DAsset.h"
+
+#endif

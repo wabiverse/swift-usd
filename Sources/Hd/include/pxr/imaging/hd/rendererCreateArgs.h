@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_RENDERERCREATEARGS_H
+#define PXR_VANILLA_PXR_IMAGING_HD_RENDERERCREATEARGS_H
+
+#include "Hd/rendererCreateArgs.h"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDUI_PROPERTYHINTS_H
+#define PXR_VANILLA_PXR_USD_USDUI_PROPERTYHINTS_H
+
+#include "UsdUI/propertyHints.h"
+
+#endif

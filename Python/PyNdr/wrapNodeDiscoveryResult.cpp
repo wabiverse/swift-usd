@@ -11,7 +11,7 @@
 #include "Tf/stringUtils.h"
 #include "pxr/pxrns.h"
 
-#include <boost/python.hpp>
+#include <pxr/external/boost/python.hpp>
 
 namespace bp = boost::python;
 

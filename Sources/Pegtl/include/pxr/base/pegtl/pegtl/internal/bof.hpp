@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_BOF_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_BOF_HPP
+
+#include "Pegtl/internal/bof.hpp"
+
+#endif

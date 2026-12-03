@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TRACE_COUNTERACCUMULATOR_H
+#define PXR_VANILLA_PXR_BASE_TRACE_COUNTERACCUMULATOR_H
+
+#include "Trace/counterAccumulator.h"
+
+#endif

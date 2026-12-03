@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_AR_PYRESOLVERCONTEXT_H
+#define PXR_VANILLA_PXR_USD_AR_PYRESOLVERCONTEXT_H
+
+#include "Ar/pyResolverContext.h"
+
+#endif

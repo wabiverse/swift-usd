@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HDX_OITRENDERTASK_H
+#define PXR_VANILLA_PXR_IMAGING_HDX_OITRENDERTASK_H
+
+#include "Hdx/oitRenderTask.h"
+
+#endif

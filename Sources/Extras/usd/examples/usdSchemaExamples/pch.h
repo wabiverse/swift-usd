@@ -131,20 +131,20 @@
 #include <utility>
 #include <vector>
 #if PXR_PYTHON_SUPPORT_ENABLED
-#  include <boost/python.hpp>
-#  include <boost/python/class.hpp>
-#  include <boost/python/def_visitor.hpp>
-#  include <boost/python/dict.hpp>
-#  include <boost/python/extract.hpp>
-#  include <boost/python/handle.hpp>
-#  include <boost/python/list.hpp>
-#  include <boost/python/module.hpp>
-#  include <boost/python/object.hpp>
-#  include <boost/python/object_fwd.hpp>
-#  include <boost/python/object_operators.hpp>
-#  include <boost/python/to_python_converter.hpp>
-#  include <boost/python/tuple.hpp>
-#  include <boost/python/type_id.hpp>
+#  include <pxr/external/boost/python.hpp>
+#  include <pxr/external/boost/python/class.hpp>
+#  include <pxr/external/boost/python/def_visitor.hpp>
+#  include <pxr/external/boost/python/dict.hpp>
+#  include <pxr/external/boost/python/extract.hpp>
+#  include <pxr/external/boost/python/handle.hpp>
+#  include <pxr/external/boost/python/list.hpp>
+#  include <pxr/external/boost/python/module.hpp>
+#  include <pxr/external/boost/python/object.hpp>
+#  include <pxr/external/boost/python/object_fwd.hpp>
+#  include <pxr/external/boost/python/object_operators.hpp>
+#  include <pxr/external/boost/python/to_python_converter.hpp>
+#  include <pxr/external/boost/python/tuple.hpp>
+#  include <pxr/external/boost/python/type_id.hpp>
 #  if defined(__APPLE__)  // Fix breakage caused by Python's pyport.h.
 #    undef tolower
 #    undef toupper

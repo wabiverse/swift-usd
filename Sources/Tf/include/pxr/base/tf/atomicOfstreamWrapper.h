@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_ATOMICOFSTREAMWRAPPER_H
+#define PXR_VANILLA_PXR_BASE_TF_ATOMICOFSTREAMWRAPPER_H
+
+#include "Tf/atomicOfstreamWrapper.h"
+
+#endif

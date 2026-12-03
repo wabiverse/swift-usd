@@ -16,7 +16,7 @@
 #include "Tf/preprocessorUtilsLite.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/module.hpp"
+#include "pxr/external/boost/python/module.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 // Helper macros for module files.  If you implement your wrappers for classes

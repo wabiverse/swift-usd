@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TRACE_EVENTTREEBUILDER_H
+#define PXR_VANILLA_PXR_BASE_TRACE_EVENTTREEBUILDER_H
+
+#include "Trace/eventTreeBuilder.h"
+
+#endif

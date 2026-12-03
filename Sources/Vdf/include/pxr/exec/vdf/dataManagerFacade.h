@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_VDF_DATAMANAGERFACADE_H
+#define PXR_VANILLA_PXR_EXEC_VDF_DATAMANAGERFACADE_H
+
+#include "Vdf/dataManagerFacade.h"
+
+#endif

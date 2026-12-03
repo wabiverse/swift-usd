@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDPHYSICS_PRISMATICJOINT_H
+#define PXR_VANILLA_PXR_USD_USDPHYSICS_PRISMATICJOINT_H
+
+#include "UsdPhysics/prismaticJoint.h"
+
+#endif

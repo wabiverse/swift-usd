@@ -26,7 +26,7 @@ ARCH_PRAGMA_PUSH_MACRO(slots)
 #undef slots
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/detail/wrap_python.hpp"
+#include "pxr/external/boost/python/detail/wrap_python.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 ARCH_PRAGMA_POP_MACRO(slots)

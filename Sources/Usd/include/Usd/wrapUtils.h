@@ -11,13 +11,13 @@
 #include "Usd/object.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/def_visitor.hpp"
+#include "pxr/external/boost/python/def_visitor.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/type_id.hpp"
+#include "pxr/external/boost/python/type_id.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/converter/to_python_function_type.hpp"
+#include "pxr/external/boost/python/converter/to_python_function_type.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 PXR_NAMESPACE_OPEN_SCOPE

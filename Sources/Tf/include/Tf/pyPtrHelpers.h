@@ -24,37 +24,37 @@
 #include "Tf/anyWeakPtr.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/class.hpp"
+#include "pxr/external/boost/python/class.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/converter/from_python.hpp"
+#include "pxr/external/boost/python/converter/from_python.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/converter/registered.hpp"
+#include "pxr/external/boost/python/converter/registered.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/converter/registrations.hpp"
+#include "pxr/external/boost/python/converter/registrations.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/converter/registry.hpp"
+#include "pxr/external/boost/python/converter/registry.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/converter/rvalue_from_python_data.hpp"
+#include "pxr/external/boost/python/converter/rvalue_from_python_data.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/converter/to_python_function_type.hpp"
+#include "pxr/external/boost/python/converter/to_python_function_type.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/def_visitor.hpp"
+#include "pxr/external/boost/python/def_visitor.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/handle.hpp"
+#include "pxr/external/boost/python/handle.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/implicit.hpp"
+#include "pxr/external/boost/python/implicit.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/to_python_converter.hpp"
+#include "pxr/external/boost/python/to_python_converter.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #include <memory>

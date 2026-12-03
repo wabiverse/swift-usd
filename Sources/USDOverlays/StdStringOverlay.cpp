@@ -14,84 +14,84 @@
 
 namespace Overlay
 {
-  Pixar::TfToken MakeToken(const char *value)
+  PXR_NS::TfToken MakeToken(const char *value)
   {
-    return Pixar::TfToken(value);
+    return PXR_NS::TfToken(value);
   }
 
-  const Pixar::TfType &FindTypeByName(const char *name)
+  const PXR_NS::TfType &FindTypeByName(const char *name)
   {
-    return Pixar::TfType::FindByName(std::string(name));
+    return PXR_NS::TfType::FindByName(std::string(name));
   }
 
-  Pixar::SdfPath MakePath(const char *path)
+  PXR_NS::SdfPath MakePath(const char *path)
   {
-    return Pixar::SdfPath(std::string(path));
+    return PXR_NS::SdfPath(std::string(path));
   }
 
-  Pixar::SdfAssetPath MakeAssetPath(const char *path)
+  PXR_NS::SdfAssetPath MakeAssetPath(const char *path)
   {
-    return Pixar::SdfAssetPath(std::string(path));
+    return PXR_NS::SdfAssetPath(std::string(path));
   }
 
-  Pixar::SdfReference MakeReference(const char *assetPath, const Pixar::SdfPath &primPath, const Pixar::SdfLayerOffset &layerOffset, const Pixar::VtDictionary &customData)
+  PXR_NS::SdfReference MakeReference(const char *assetPath, const PXR_NS::SdfPath &primPath, const PXR_NS::SdfLayerOffset &layerOffset, const PXR_NS::VtDictionary &customData)
   {
-    return Pixar::SdfReference(std::string(assetPath), primPath, layerOffset, customData);
+    return PXR_NS::SdfReference(std::string(assetPath), primPath, layerOffset, customData);
   }
 
-  void SetDocumentation(const Pixar::SdfLayerHandle &layer, const char *doc)
+  void SetDocumentation(const PXR_NS::SdfLayerHandle &layer, const char *doc)
   {
     layer->SetDocumentation(std::string(doc));
   }
 
-  void SetDocumentation(const Pixar::UsdPrim &prim, const char *doc)
+  void SetDocumentation(const PXR_NS::UsdPrim &prim, const char *doc)
   {
     prim.SetDocumentation(std::string(doc));
   }
 
-  void SetDocumentation(const Pixar::UsdAttribute &attr, const char *doc)
+  void SetDocumentation(const PXR_NS::UsdAttribute &attr, const char *doc)
   {
     attr.SetDocumentation(std::string(doc));
   }
 
-  bool SetAttributeString(const Pixar::UsdAttribute &attr, const char *value, const Pixar::UsdTimeCode &time)
+  bool SetAttributeString(const PXR_NS::UsdAttribute &attr, const char *value, const PXR_NS::UsdTimeCode &time)
   {
     return attr.Set(std::string(value), time);
   }
 
-  Pixar::UsdStageRefPtr CreateNewStage(const char *identifier, Pixar::UsdStage::InitialLoadSet load)
+  PXR_NS::UsdStageRefPtr CreateNewStage(const char *identifier, PXR_NS::UsdStage::InitialLoadSet load)
   {
-    return Pixar::UsdStage::CreateNew(std::string(identifier), load);
+    return PXR_NS::UsdStage::CreateNew(std::string(identifier), load);
   }
 
-  Pixar::UsdStageRefPtr CreateInMemoryStage(const char *identifier, Pixar::UsdStage::InitialLoadSet load)
+  PXR_NS::UsdStageRefPtr CreateInMemoryStage(const char *identifier, PXR_NS::UsdStage::InitialLoadSet load)
   {
-    return Pixar::UsdStage::CreateInMemory(std::string(identifier), load);
+    return PXR_NS::UsdStage::CreateInMemory(std::string(identifier), load);
   }
 
-  Pixar::UsdStageRefPtr OpenStage(const char *filePath, Pixar::UsdStage::InitialLoadSet load)
+  PXR_NS::UsdStageRefPtr OpenStage(const char *filePath, PXR_NS::UsdStage::InitialLoadSet load)
   {
-    return Pixar::UsdStage::Open(std::string(filePath), load);
+    return PXR_NS::UsdStage::Open(std::string(filePath), load);
   }
 
-  Pixar::UsdStageRefPtr OpenStage(const Pixar::SdfLayerHandle &rootLayer, Pixar::UsdStage::InitialLoadSet load)
+  PXR_NS::UsdStageRefPtr OpenStage(const PXR_NS::SdfLayerHandle &rootLayer, PXR_NS::UsdStage::InitialLoadSet load)
   {
-    return Pixar::UsdStage::Open(rootLayer, load);
+    return PXR_NS::UsdStage::Open(rootLayer, load);
   }
 
-  bool AddReference(Pixar::UsdReferences references, const char *assetPath, const Pixar::SdfPath &primPath, const Pixar::SdfLayerOffset &layerOffset, Pixar::UsdListPosition position)
+  bool AddReference(PXR_NS::UsdReferences references, const char *assetPath, const PXR_NS::SdfPath &primPath, const PXR_NS::SdfLayerOffset &layerOffset, PXR_NS::UsdListPosition position)
   {
     return references.AddReference(std::string(assetPath), primPath, layerOffset, position);
   }
 
-  bool AddReference(Pixar::UsdReferences references, const char *assetPath, const Pixar::SdfLayerOffset &layerOffset, Pixar::UsdListPosition position)
+  bool AddReference(PXR_NS::UsdReferences references, const char *assetPath, const PXR_NS::SdfLayerOffset &layerOffset, PXR_NS::UsdListPosition position)
   {
     return references.AddReference(std::string(assetPath), layerOffset, position);
   }
 
-  Pixar::UsdAttribute CreateIdAttr(const Pixar::UsdShadeShader &shader, const char *defaultValue, bool writeSparsely)
+  PXR_NS::UsdAttribute CreateIdAttr(const PXR_NS::UsdShadeShader &shader, const char *defaultValue, bool writeSparsely)
   {
-    return shader.CreateIdAttr(Pixar::VtValue(Pixar::TfToken(defaultValue)), writeSparsely);
+    return shader.CreateIdAttr(PXR_NS::VtValue(PXR_NS::TfToken(defaultValue)), writeSparsely);
   }
 
   std::vector<std::string> MakeStringVector()
@@ -105,34 +105,34 @@ namespace Overlay
     return paths;
   }
 
-  const char *GetPathText(const Pixar::SdfPath &path)
+  const char *GetPathText(const PXR_NS::SdfPath &path)
   {
     return path.GetText();
   }
 
-  const char *GetPathNameText(const Pixar::SdfPath &path)
+  const char *GetPathNameText(const PXR_NS::SdfPath &path)
   {
     return path.GetName().c_str();
   }
 
-  const char *GetTokenText(const Pixar::TfToken &token)
+  const char *GetTokenText(const PXR_NS::TfToken &token)
   {
     return token.GetText();
   }
 
-  const char *GetResolvedPathText(const Pixar::ArResolvedPath &path)
+  const char *GetResolvedPathText(const PXR_NS::ArResolvedPath &path)
   {
     return path.GetPathString().c_str();
   }
 
-  const char *ExportStageToString(const Pixar::UsdStage &stage, bool addSourceFileComment)
+  const char *ExportStageToString(const PXR_NS::UsdStage &stage, bool addSourceFileComment)
   {
     static thread_local std::string buf;
     stage.ExportToString(&buf, addSourceFileComment);
     return buf.c_str();
   }
 
-  const char *GetTypeName(const Pixar::TfType &type)
+  const char *GetTypeName(const PXR_NS::TfType &type)
   {
     return type.GetTypeName().c_str();
   }
@@ -140,39 +140,39 @@ namespace Overlay
   const char *GetCwd()
   {
     static thread_local std::string buf;
-    buf = Pixar::ArchGetCwd();
+    buf = PXR_NS::ArchGetCwd();
     return buf.c_str();
   }
 
   const char *GetExecutablePath()
   {
     static thread_local std::string buf;
-    buf = Pixar::ArchGetExecutablePath();
+    buf = PXR_NS::ArchGetExecutablePath();
     return buf.c_str();
   }
 
-  bool StageSetMetadata(const Pixar::UsdStage &stage, const Pixar::TfToken &key, double value)
+  bool StageSetMetadata(const PXR_NS::UsdStage &stage, const PXR_NS::TfToken &key, double value)
   {
-    return stage.SetMetadata(key, Pixar::VtValue(value));
+    return stage.SetMetadata(key, PXR_NS::VtValue(value));
   }
 
-  bool StageSetMetadata(const Pixar::UsdStage &stage, const Pixar::TfToken &key, int value)
+  bool StageSetMetadata(const PXR_NS::UsdStage &stage, const PXR_NS::TfToken &key, int value)
   {
-    return stage.SetMetadata(key, Pixar::VtValue(value));
+    return stage.SetMetadata(key, PXR_NS::VtValue(value));
   }
 
-  bool StageSetMetadata(const Pixar::UsdStage &stage, const Pixar::TfToken &key, float value)
+  bool StageSetMetadata(const PXR_NS::UsdStage &stage, const PXR_NS::TfToken &key, float value)
   {
-    return stage.SetMetadata(key, Pixar::VtValue(value));
+    return stage.SetMetadata(key, PXR_NS::VtValue(value));
   }
 
-  bool StageSetMetadata(const Pixar::UsdStage &stage, const Pixar::TfToken &key, Pixar::TfToken value)
+  bool StageSetMetadata(const PXR_NS::UsdStage &stage, const PXR_NS::TfToken &key, PXR_NS::TfToken value)
   {
-    return stage.SetMetadata(key, Pixar::VtValue(value));
+    return stage.SetMetadata(key, PXR_NS::VtValue(value));
   }
 
-  Pixar::SdfValueTypeName SdfGetValueTypeNameValue(Pixar::SdfValueTypeNameType type)
+  PXR_NS::SdfValueTypeName SdfGetValueTypeNameValue(PXR_NS::SdfValueTypeNameType type)
   {
-    return Pixar::SdfGetValueTypeName(type);
+    return PXR_NS::SdfGetValueTypeName(type);
   }
 } // namespace Overlay

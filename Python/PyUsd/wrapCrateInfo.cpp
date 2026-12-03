@@ -10,7 +10,7 @@
 #include "Tf/pyContainerConversions.h"
 #include "Tf/pyResultConversions.h"
 
-#include <boost/python.hpp>
+#include <pxr/external/boost/python.hpp>
 
 using std::string;
 using namespace boost::python;

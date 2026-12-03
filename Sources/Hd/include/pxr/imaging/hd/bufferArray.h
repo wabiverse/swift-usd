@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_BUFFERARRAY_H
+#define PXR_VANILLA_PXR_IMAGING_HD_BUFFERARRAY_H
+
+#include "Hd/bufferArray.h"
+
+#endif

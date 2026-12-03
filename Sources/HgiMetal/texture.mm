@@ -16,6 +16,11 @@
 
 PXR_NAMESPACE_OPEN_SCOPE
 
+HgiMetalTexture::HgiMetalTexture(HgiMetal *hgi, HgiTextureDesc const & desc)
+    : HgiMetalTexture(hgi, desc, 0)
+{
+}
+
 HgiMetalTexture::HgiMetalTexture(HgiMetal *hgi, HgiTextureDesc const & desc, uint64_t rawResource)
     : HgiTexture(desc)
     , _textureId(rawResource ? (__bridge id<MTLTexture>)(void *)(uintptr_t)rawResource : nil)

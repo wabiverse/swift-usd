@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_VDF_VECTORIMPL_SHARED_H
+#define PXR_VANILLA_PXR_EXEC_VDF_VECTORIMPL_SHARED_H
+
+#include "Vdf/vectorImpl_Shared.h"
+
+#endif

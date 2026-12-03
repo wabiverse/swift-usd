@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_PAD_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_PAD_HPP
+
+#include "Pegtl/internal/pad.hpp"
+
+#endif

@@ -17,8 +17,8 @@
 // for build issues when including Python.h
 #include "Tf/pySafePython.h"
 
-#include "boost/python/object_fwd.hpp"
-#include "boost/python/object_operators.hpp"
+#include "pxr/external/boost/python/object_fwd.hpp"
+#include "pxr/external/boost/python/object_operators.hpp"
 
 #include <iosfwd>
 #include <memory>

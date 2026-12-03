@@ -28,16 +28,16 @@
 #include "Tf/pyUtils.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/list.hpp"
+#include "pxr/external/boost/python/list.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/tuple.hpp"
+#include "pxr/external/boost/python/tuple.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/extract.hpp"
+#include "pxr/external/boost/python/extract.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/to_python_converter.hpp"
+#include "pxr/external/boost/python/to_python_converter.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #include <deque>

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDGEOM_XFORMCOMMONAPI_H
+#define PXR_VANILLA_PXR_USD_USDGEOM_XFORMCOMMONAPI_H
+
+#include "UsdGeom/xformCommonAPI.h"
+
+#endif

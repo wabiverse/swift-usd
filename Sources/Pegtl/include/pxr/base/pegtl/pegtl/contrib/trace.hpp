@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_TRACE_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_TRACE_HPP
+
+#include "Pegtl/contrib/trace.hpp"
+
+#endif

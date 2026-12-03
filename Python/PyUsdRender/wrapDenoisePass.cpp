@@ -15,7 +15,7 @@
 #include "Tf/wrapTypeHelpers.h"
 #include "Usd/pyConversions.h"
 
-#include <boost/python.hpp>
+#include <pxr/external/boost/python.hpp>
 
 #include <string>
 

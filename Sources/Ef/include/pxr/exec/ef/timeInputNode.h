@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EF_TIMEINPUTNODE_H
+#define PXR_VANILLA_PXR_EXEC_EF_TIMEINPUTNODE_H
+
+#include "Ef/timeInputNode.h"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDPHYSICS_LIMITAPI_H
+#define PXR_VANILLA_PXR_USD_USDPHYSICS_LIMITAPI_H
+
+#include "UsdPhysics/limitAPI.h"
+
+#endif

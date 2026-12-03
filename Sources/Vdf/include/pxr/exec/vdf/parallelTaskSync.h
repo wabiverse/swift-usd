@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_VDF_PARALLELTASKSYNC_H
+#define PXR_VANILLA_PXR_EXEC_VDF_PARALLELTASKSYNC_H
+
+#include "Vdf/parallelTaskSync.h"
+
+#endif

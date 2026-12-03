@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_SDF_PREDICATELIBRARY_H
+#define PXR_VANILLA_PXR_USD_SDF_PREDICATELIBRARY_H
+
+#include "Sdf/predicateLibrary.h"
+
+#endif

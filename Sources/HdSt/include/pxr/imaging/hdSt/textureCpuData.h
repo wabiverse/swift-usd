@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HDST_TEXTURECPUDATA_H
+#define PXR_VANILLA_PXR_IMAGING_HDST_TEXTURECPUDATA_H
+
+#include "HdSt/textureCpuData.h"
+
+#endif

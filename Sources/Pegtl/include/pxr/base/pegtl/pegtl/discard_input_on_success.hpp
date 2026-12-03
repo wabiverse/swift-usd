@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_DISCARD_INPUT_ON_SUCCESS_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_DISCARD_INPUT_ON_SUCCESS_HPP
+
+#include "Pegtl/discard_input_on_success.hpp"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HF_DIAGNOSTIC_H
+#define PXR_VANILLA_PXR_IMAGING_HF_DIAGNOSTIC_H
+
+#include "Hf/diagnostic.h"
+
+#endif

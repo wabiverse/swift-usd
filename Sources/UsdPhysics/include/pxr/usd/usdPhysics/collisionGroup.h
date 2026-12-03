@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDPHYSICS_COLLISIONGROUP_H
+#define PXR_VANILLA_PXR_USD_USDPHYSICS_COLLISIONGROUP_H
+
+#include "UsdPhysics/collisionGroup.h"
+
+#endif

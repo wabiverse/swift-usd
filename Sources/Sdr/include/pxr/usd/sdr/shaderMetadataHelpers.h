@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_SDR_SHADERMETADATAHELPERS_H
+#define PXR_VANILLA_PXR_USD_SDR_SHADERMETADATAHELPERS_H
+
+#include "Sdr/shaderMetadataHelpers.h"
+
+#endif

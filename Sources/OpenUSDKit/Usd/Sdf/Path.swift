@@ -97,15 +97,16 @@ extension Overlay
     Sdf.Path(std.string(path))
   }
   
+  /// the path's text, cached on the path itself for as long as the path lives.
   public static func GetPathText(_ path: Sdf.Path) -> UnsafePointer<CChar>
   {
-    String(path.GetString()).withCString { $0 }
+    path.__GetTextUnsafe()
   }
   
-  // apple/swiftusd is missing Sdf.Path.GetName
+  /// the path's last element, owned by its name token for as long as the path lives.
   public static func GetPathNameText(_ path: Sdf.Path) -> UnsafePointer<CChar>
   {
-    String(String(path.GetString()).split(separator: "/").last ?? "").withCString { $0 }
+    path.__GetNameTokenUnsafe().pointee.__GetTextUnsafe()
   }
 }
 #endif

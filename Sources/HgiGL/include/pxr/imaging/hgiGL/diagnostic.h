@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HGIGL_DIAGNOSTIC_H
+#define PXR_VANILLA_PXR_IMAGING_HGIGL_DIAGNOSTIC_H
+
+#include "HgiGL/diagnostic.h"
+
+#endif

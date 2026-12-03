@@ -1,0 +1,4 @@
+module UsdUtils {
+  umbrella header "UsdUtils/UsdUtils.h"
+  export *
+}

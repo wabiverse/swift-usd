@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_VDF_VECTORIMPL_SINGLE_H
+#define PXR_VANILLA_PXR_EXEC_VDF_VECTORIMPL_SINGLE_H
+
+#include "Vdf/vectorImpl_Single.h"
+
+#endif

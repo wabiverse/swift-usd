@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HGIINTEROP_HGIINTEROP_H
+#define PXR_VANILLA_PXR_IMAGING_HGIINTEROP_HGIINTEROP_H
+
+#include "HgiInterop/hgiInteropImpl.h"
+
+#endif

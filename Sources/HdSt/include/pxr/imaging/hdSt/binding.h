@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HDST_BINDING_H
+#define PXR_VANILLA_PXR_IMAGING_HDST_BINDING_H
+
+#include "HdSt/binding.h"
+
+#endif

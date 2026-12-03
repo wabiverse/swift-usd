@@ -115,11 +115,11 @@
 #include <utility>
 #include <vector>
 #if PXR_PYTHON_SUPPORT_ENABLED
-#  include <boost/python.hpp>
-#  include <boost/python/dict.hpp>
-#  include <boost/python/module.hpp>
-#  include <boost/python/object_fwd.hpp>
-#  include <boost/python/object_operators.hpp>
+#  include <pxr/external/boost/python.hpp>
+#  include <pxr/external/boost/python/dict.hpp>
+#  include <pxr/external/boost/python/module.hpp>
+#  include <pxr/external/boost/python/object_fwd.hpp>
+#  include <pxr/external/boost/python/object_operators.hpp>
 #  if defined(__APPLE__)  // Fix breakage caused by Python's pyport.h.
 #    undef tolower
 #    undef toupper

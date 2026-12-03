@@ -1,0 +1,4 @@
+module UsdIRImaging {
+  umbrella header "UsdIRImaging/UsdIRImaging.h"
+  export *
+}

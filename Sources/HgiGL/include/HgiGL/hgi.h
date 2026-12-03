@@ -222,14 +222,14 @@ private:
 
 PXR_NAMESPACE_CLOSE_SCOPE
 
-inline void HgiGLRetain(Pixar::HgiGL* _Nonnull x)
+inline void HgiGLRetain(PXR_NS::HgiGL* _Nonnull x)
 {
-    Pixar::Tf_SharedPtrRetainReleaseHelper<Pixar::Hgi>::Retain(x);
+    PXR_NS::Tf_SharedPtrRetainReleaseHelper<PXR_NS::Hgi>::Retain(x);
 }
 
-inline void HgiGLRelease(Pixar::HgiGL* _Nonnull x)
+inline void HgiGLRelease(PXR_NS::HgiGL* _Nonnull x)
 {
-    Pixar::Tf_SharedPtrRetainReleaseHelper<Pixar::Hgi>::Release(x);
+    PXR_NS::Tf_SharedPtrRetainReleaseHelper<PXR_NS::Hgi>::Release(x);
 }
 
 #endif

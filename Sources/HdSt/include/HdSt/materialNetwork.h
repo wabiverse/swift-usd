@@ -15,7 +15,7 @@
 #include "Vt/dictionary.h"
 
 #ifdef PXR_MATERIALX_SUPPORT_ENABLED
-#include <MaterialX/MXGenShader.h>
+#include <MaterialXGenShader/Shader.h>
 #endif
 
 PXR_NAMESPACE_OPEN_SCOPE

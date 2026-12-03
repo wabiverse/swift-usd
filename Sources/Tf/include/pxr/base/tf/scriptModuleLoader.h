@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_SCRIPTMODULELOADER_H
+#define PXR_VANILLA_PXR_BASE_TF_SCRIPTMODULELOADER_H
+
+#include "Tf/scriptModuleLoader.h"
+
+#endif

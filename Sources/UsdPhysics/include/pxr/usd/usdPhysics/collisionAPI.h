@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDPHYSICS_COLLISIONAPI_H
+#define PXR_VANILLA_PXR_USD_USDPHYSICS_COLLISIONAPI_H
+
+#include "UsdPhysics/collisionAPI.h"
+
+#endif

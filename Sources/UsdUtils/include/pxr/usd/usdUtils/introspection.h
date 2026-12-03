@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDUTILS_INTROSPECTION_H
+#define PXR_VANILLA_PXR_USD_USDUTILS_INTROSPECTION_H
+
+#include "UsdUtils/introspection.h"
+
+#endif

@@ -19,6 +19,9 @@
 
 PXR_NAMESPACE_OPEN_SCOPE
 
+// in swiftPackage.cpp
+std::vector<std::string> Plug_GetSwiftPackageResources();
+
 namespace {
 
 const char* pathEnvVarName      = TF_PP_STRINGIZE(PXR_PLUGINPATH_NAME);
@@ -112,6 +115,17 @@ ARCH_CONSTRUCTOR(Plug_InitConfig, 2)
 #ifdef PXR_INSTALL_LOCATION
     _AppendPathList(&result, installLocation, binaryPath);
 #endif // PXR_INSTALL_LOCATION
+
+    // swiftpm's resource bundles are found like vanilla's usd folder, clients call nothing
+    const std::string swiftPackageResources =
+        TfStringJoin(Plug_GetSwiftPackageResources(), ARCH_PATH_LIST_SEP);
+    _AppendPathList(&result, swiftPackageResources, binaryPath);
+
+    // the executable may sit apart from the libraries
+    const std::string executablePath = TfGetPathName(ArchGetExecutablePath());
+    if (!executablePath.empty() && executablePath != binaryPath) {
+        _AppendPathList(&result, swiftPackageResources, executablePath);
+    }
 
     // Plugin registration must process these paths in order
     // to ensure deterministic behavior when the same plugin

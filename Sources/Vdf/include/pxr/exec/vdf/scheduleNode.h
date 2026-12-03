@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_VDF_SCHEDULENODE_H
+#define PXR_VANILLA_PXR_EXEC_VDF_SCHEDULENODE_H
+
+#include "Vdf/scheduleNode.h"
+
+#endif

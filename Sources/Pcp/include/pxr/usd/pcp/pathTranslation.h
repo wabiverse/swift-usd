@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_PCP_PATHTRANSLATION_H
+#define PXR_VANILLA_PXR_USD_PCP_PATHTRANSLATION_H
+
+#include "Pcp/pathTranslation.h"
+
+#endif

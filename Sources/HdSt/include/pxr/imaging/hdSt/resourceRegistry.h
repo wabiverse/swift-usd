@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HDST_RESOURCEREGISTRY_H
+#define PXR_VANILLA_PXR_IMAGING_HDST_RESOURCEREGISTRY_H
+
+#include "HdSt/resourceRegistry.h"
+
+#endif

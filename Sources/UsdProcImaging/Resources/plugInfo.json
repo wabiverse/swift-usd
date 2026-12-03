@@ -1,0 +1,22 @@
+{
+    "Plugins": [
+        {
+            "Info": {
+                "Types": {
+                    
+                    "UsdProcImagingGenerativeProceduralAdapter": {
+                        "bases": [
+                            "UsdImagingInstanceablePrimAdapter"
+                        ], 
+                        "primTypeName": "GenerativeProcedural"
+                    }
+                }
+            }, 
+            "LibraryPath": "", 
+            "Name": "UsdProcImaging", 
+            "ResourcePath": ".", 
+            "Root": ".", 
+            "Type": "library"
+        }
+    ]
+}

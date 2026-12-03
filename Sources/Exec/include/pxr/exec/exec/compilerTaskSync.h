@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EXEC_COMPILERTASKSYNC_H
+#define PXR_VANILLA_PXR_EXEC_EXEC_COMPILERTASKSYNC_H
+
+#include "Exec/compilerTaskSync.h"
+
+#endif

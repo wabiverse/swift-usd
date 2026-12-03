@@ -25,7 +25,12 @@ extension UsdView
 
     let domeLight = UsdLux.DomeLight.define(stage, path: "/World/DefaultDomeLight")
 
-    if let hdxResources = Bundle.hdx?.resourcePath {
+    // swift-usd bundles hdx's resources on their own, apple/SwiftUsd keeps them
+    // inside Usd_Plug.framework with every other plugin's.
+    let hdxResources = Bundle.hdx?.resourcePath
+      ?? Bundle(identifier: "com.pixar.Usd-Plug")?.resourcePath.map { "\($0)/usd/hdx/Resources" }
+
+    if let hdxResources {
       let tex = "\(hdxResources)/textures/StinsonBeach.hdr"
 
       if FileManager.default.fileExists(atPath: tex) {

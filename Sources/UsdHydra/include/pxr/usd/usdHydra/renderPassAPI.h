@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDHYDRA_RENDERPASSAPI_H
+#define PXR_VANILLA_PXR_USD_USDHYDRA_RENDERPASSAPI_H
+
+#include "UsdHydra/renderPassAPI.h"
+
+#endif

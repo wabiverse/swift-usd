@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_CUBESCHEMA_H
+#define PXR_VANILLA_PXR_IMAGING_HD_CUBESCHEMA_H
+
+#include "Hd/cubeSchema.h"
+
+#endif

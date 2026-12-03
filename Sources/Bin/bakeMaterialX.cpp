@@ -19,11 +19,11 @@
 #include "UsdShade/nodeDefAPI.h"
 #include "UsdShade/shader.h"
 
-#include <MaterialX/MXCoreDocument.h>
-#include <MaterialX/MXCoreNode.h>
-#include <MaterialX/MXFormatUtil.h>
-#include <MaterialX/MXFormatXmlIo.h>
-#include <MaterialX/MXRenderGlslTextureBaker.h>
+#include <MaterialXCore/Document.h>
+#include <MaterialXCore/Node.h>
+#include <MaterialXFormat/Util.h>
+#include <MaterialXFormat/XmlIo.h>
+#include <MaterialXRenderGlsl/TextureBaker.h>
 
 
 #include <fstream>

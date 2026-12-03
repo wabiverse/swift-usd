@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDSKEL_BAKESKINNING_H
+#define PXR_VANILLA_PXR_USD_USDSKEL_BAKESKINNING_H
+
+#include "UsdSkel/bakeSkinning.h"
+
+#endif

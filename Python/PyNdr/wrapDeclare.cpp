@@ -11,8 +11,8 @@
 #include "Tf/stringUtils.h"
 #include "pxr/pxrns.h"
 
-#include <boost/python/class.hpp>
-#include <boost/python/operators.hpp>
+#include <pxr/external/boost/python/class.hpp>
+#include <pxr/external/boost/python/operators.hpp>
 
 using namespace boost::python;
 

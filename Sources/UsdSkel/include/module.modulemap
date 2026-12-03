@@ -1,0 +1,4 @@
+module UsdSkel {
+  umbrella header "UsdSkel/UsdSkel.h"
+  export *
+}

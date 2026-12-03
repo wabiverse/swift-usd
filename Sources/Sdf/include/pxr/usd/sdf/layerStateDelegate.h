@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_SDF_LAYERSTATEDELEGATE_H
+#define PXR_VANILLA_PXR_USD_SDF_LAYERSTATEDELEGATE_H
+
+#include "Sdf/layerStateDelegate.h"
+
+#endif

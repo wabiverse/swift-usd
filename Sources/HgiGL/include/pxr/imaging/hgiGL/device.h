@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HGIGL_DEVICE_H
+#define PXR_VANILLA_PXR_IMAGING_HGIGL_DEVICE_H
+
+#include "HgiGL/device.h"
+
+#endif

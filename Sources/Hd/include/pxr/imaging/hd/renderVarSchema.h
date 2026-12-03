@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_RENDERVARSCHEMA_H
+#define PXR_VANILLA_PXR_IMAGING_HD_RENDERVARSCHEMA_H
+
+#include "Hd/renderVarSchema.h"
+
+#endif

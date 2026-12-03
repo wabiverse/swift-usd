@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDMTLX_FILEFORMAT_H
+#define PXR_VANILLA_PXR_USD_USDMTLX_FILEFORMAT_H
+
+#include "UsdMtlx/fileFormat.h"
+
+#endif

@@ -17,10 +17,10 @@
 #include "Tf/weakPtr.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/def_visitor.hpp"
+#include "pxr/external/boost/python/def_visitor.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/raw_function.hpp"
+#include "pxr/external/boost/python/raw_function.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #include <string>

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_GARCH_GLDEBUGWINDOW_H
+#define PXR_VANILLA_PXR_IMAGING_GARCH_GLDEBUGWINDOW_H
+
+#include "Garch/glDebugWindow.h"
+
+#endif

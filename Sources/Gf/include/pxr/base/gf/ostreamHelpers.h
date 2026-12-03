@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_GF_OSTREAMHELPERS_H
+#define PXR_VANILLA_PXR_BASE_GF_OSTREAMHELPERS_H
+
+#include "Gf/ostreamHelpers.h"
+
+#endif

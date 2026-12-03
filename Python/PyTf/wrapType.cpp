@@ -20,25 +20,25 @@
 #include "Tf/weakBase.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/converter/registry.hpp"
+#include "pxr/external/boost/python/converter/registry.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/make_constructor.hpp"
+#include "pxr/external/boost/python/make_constructor.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/extract.hpp"
+#include "pxr/external/boost/python/extract.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/object.hpp"
+#include "pxr/external/boost/python/object.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/has_back_reference.hpp"
+#include "pxr/external/boost/python/has_back_reference.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/operators.hpp"
+#include "pxr/external/boost/python/operators.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/overloads.hpp"
+#include "pxr/external/boost/python/overloads.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #include <string>

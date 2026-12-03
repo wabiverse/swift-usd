@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_LIGHTSCHEMA_H
+#define PXR_VANILLA_PXR_IMAGING_HD_LIGHTSCHEMA_H
+
+#include "Hd/lightSchema.h"
+
+#endif

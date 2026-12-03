@@ -12,9 +12,9 @@
 #include "HdSt/materialNetwork.h"
 #include "HdSt/tokens.h"
 #include "Sdf/path.h"
-#include <MaterialX/MXCoreDocument.h>
-#include <MaterialX/MXFormatUtil.h>
-#include <MaterialX/MXGenShader.h>
+#include <MaterialXCore/Document.h>
+#include <MaterialXFormat/Util.h>
+#include <MaterialXGenShader/Shader.h>
 
 PXR_NAMESPACE_OPEN_SCOPE
 

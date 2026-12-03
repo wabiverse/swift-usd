@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONFIG_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONFIG_HPP
+
+#include "Pegtl/config.hpp"
+
+#endif

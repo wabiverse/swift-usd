@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_VT_ARRAYPYBUFFER_H
+#define PXR_VANILLA_PXR_BASE_VT_ARRAYPYBUFFER_H
+
+#include "Vt/arrayPyBuffer.h"
+
+#endif

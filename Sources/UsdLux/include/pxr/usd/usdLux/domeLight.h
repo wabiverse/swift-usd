@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDLUX_DOMELIGHT_H
+#define PXR_VANILLA_PXR_USD_USDLUX_DOMELIGHT_H
+
+#include "UsdLux/domeLight.h"
+
+#endif

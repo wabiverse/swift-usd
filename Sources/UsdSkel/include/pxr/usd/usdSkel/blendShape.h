@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDSKEL_BLENDSHAPE_H
+#define PXR_VANILLA_PXR_USD_USDSKEL_BLENDSHAPE_H
+
+#include "UsdSkel/blendShape.h"
+
+#endif

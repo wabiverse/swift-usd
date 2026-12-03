@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HGIMETAL_GRAPHICSCMDS_H
+#define PXR_VANILLA_PXR_IMAGING_HGIMETAL_GRAPHICSCMDS_H
+
+#include "HgiMetal/graphicsCmds.h"
+
+#endif

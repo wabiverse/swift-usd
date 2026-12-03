@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDGEOM_BACKPLATEAPI_H
+#define PXR_VANILLA_PXR_USD_USDGEOM_BACKPLATEAPI_H
+
+#include "UsdGeom/backPlateAPI.h"
+
+#endif

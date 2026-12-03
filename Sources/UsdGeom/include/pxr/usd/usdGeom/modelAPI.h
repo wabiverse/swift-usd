@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDGEOM_MODELAPI_H
+#define PXR_VANILLA_PXR_USD_USDGEOM_MODELAPI_H
+
+#include "UsdGeom/modelAPI.h"
+
+#endif

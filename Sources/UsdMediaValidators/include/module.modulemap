@@ -1,0 +1,4 @@
+module UsdMediaValidators {
+  umbrella header "UsdMediaValidators/UsdMediaValidators.h"
+  export *
+}

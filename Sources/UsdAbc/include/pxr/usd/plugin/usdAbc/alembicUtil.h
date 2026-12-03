@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_PLUGIN_USDABC_ALEMBICUTIL_H
+#define PXR_VANILLA_PXR_USD_PLUGIN_USDABC_ALEMBICUTIL_H
+
+#include "UsdAbc/alembicUtil.h"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_PYERRORINTERNAL_H
+#define PXR_VANILLA_PXR_BASE_TF_PYERRORINTERNAL_H
+
+#include "Tf/pyErrorInternal.h"
+
+#endif

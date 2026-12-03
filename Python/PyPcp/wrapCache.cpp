@@ -19,7 +19,7 @@
 #include "Tf/pyResultConversions.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python.hpp"
+#include "pxr/external/boost/python.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #include <memory>
 

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDSHADE_SHADERDEFPARSER_H
+#define PXR_VANILLA_PXR_USD_USDSHADE_SHADERDEFPARSER_H
+
+#include "UsdShade/shaderDefParser.h"
+
+#endif

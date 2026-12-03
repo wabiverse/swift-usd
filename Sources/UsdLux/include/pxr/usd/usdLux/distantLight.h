@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDLUX_DISTANTLIGHT_H
+#define PXR_VANILLA_PXR_USD_USDLUX_DISTANTLIGHT_H
+
+#include "UsdLux/distantLight.h"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_PXRTSLROBINMAP_ROBIN_MAP_H
+#define PXR_VANILLA_PXR_BASE_TF_PXRTSLROBINMAP_ROBIN_MAP_H
+
+#include "Tf/pxrTslRobinMap/robin_map.h"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HDX_PICKTASK_H
+#define PXR_VANILLA_PXR_IMAGING_HDX_PICKTASK_H
+
+#include "Hdx/pickTask.h"
+
+#endif

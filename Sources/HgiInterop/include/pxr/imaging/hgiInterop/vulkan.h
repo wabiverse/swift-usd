@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HGIINTEROP_VULKAN_H
+#define PXR_VANILLA_PXR_IMAGING_HGIINTEROP_VULKAN_H
+
+#include "HgiInterop/vulkan.h"
+
+#endif

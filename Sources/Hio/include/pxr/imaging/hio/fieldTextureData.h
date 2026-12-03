@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HIO_FIELDTEXTUREDATA_H
+#define PXR_VANILLA_PXR_IMAGING_HIO_FIELDTEXTUREDATA_H
+
+#include "Hio/fieldTextureData.h"
+
+#endif

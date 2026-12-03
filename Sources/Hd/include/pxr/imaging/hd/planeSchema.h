@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_PLANESCHEMA_H
+#define PXR_VANILLA_PXR_IMAGING_HD_PLANESCHEMA_H
+
+#include "Hd/planeSchema.h"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_AR_PACKAGERESOLVER_H
+#define PXR_VANILLA_PXR_USD_AR_PACKAGERESOLVER_H
+
+#include "Ar/packageResolver.h"
+
+#endif

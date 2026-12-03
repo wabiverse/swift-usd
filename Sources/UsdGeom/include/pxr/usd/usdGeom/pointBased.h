@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDGEOM_POINTBASED_H
+#define PXR_VANILLA_PXR_USD_USDGEOM_POINTBASED_H
+
+#include "UsdGeom/pointBased.h"
+
+#endif

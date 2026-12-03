@@ -15,13 +15,25 @@ import CxxStdlib
 
 #if canImport(pxr)
   @_exported import pxr
+
+  /// the versioned namespace openusd declares everything in, swift does not look through
+  /// the c++ `pxr` namespace's using directive so this names the real one, as apple's does
+  public typealias pxr = pxrInternal_v0_26_11__pxrReserved__
 #else
   @_exported import OpenUSD
-  
-  public typealias Pixar = pxr
 
   let SWIFTUSD_EVOLUTION: Int32 = 0
 #endif
+
+/**
+ * ``Pixar``
+ *
+ * ## Overview
+ *
+ * The **Pixar** namespace is the top level namespace for all **USD** types in swift.
+ * It is the c++ **pxr** namespace, which openusd forwards to its versioned internal
+ * namespace, so symbols match a vanilla openusd build and any usd plugin links against them. */
+public typealias Pixar = pxr
 
 /* --- xxx --- */
 

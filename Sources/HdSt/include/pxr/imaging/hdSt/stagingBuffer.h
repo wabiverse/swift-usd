@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HDST_STAGINGBUFFER_H
+#define PXR_VANILLA_PXR_IMAGING_HDST_STAGINGBUFFER_H
+
+#include "HdSt/stagingBuffer.h"
+
+#endif

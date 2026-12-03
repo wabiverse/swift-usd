@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDLUX_PORTALLIGHT_H
+#define PXR_VANILLA_PXR_USD_USDLUX_PORTALLIGHT_H
+
+#include "UsdLux/portalLight.h"
+
+#endif

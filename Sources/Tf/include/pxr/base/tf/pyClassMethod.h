@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_PYCLASSMETHOD_H
+#define PXR_VANILLA_PXR_BASE_TF_PYCLASSMETHOD_H
+
+#include "Tf/pyClassMethod.h"
+
+#endif

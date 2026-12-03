@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDSHADE_GENERATEDSCHEMA_MODULE_H
+#define PXR_VANILLA_PXR_USD_USDSHADE_GENERATEDSCHEMA_MODULE_H
+
+#include "UsdShade/generatedSchema.module.h"
+
+#endif

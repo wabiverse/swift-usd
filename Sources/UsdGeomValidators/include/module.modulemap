@@ -1,0 +1,4 @@
+module UsdGeomValidators {
+  umbrella header "UsdGeomValidators/UsdGeomValidators.h"
+  export *
+}

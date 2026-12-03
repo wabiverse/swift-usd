@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_DEMANGLE_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_DEMANGLE_HPP
+
+#include "Pegtl/demangle.hpp"
+
+#endif

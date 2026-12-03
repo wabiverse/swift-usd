@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_PYWEAKOBJECT_H
+#define PXR_VANILLA_PXR_BASE_TF_PYWEAKOBJECT_H
+
+#include "Tf/pyWeakObject.h"
+
+#endif

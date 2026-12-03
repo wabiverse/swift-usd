@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_PXRDOUBLECONVERSION_IEEE_H
+#define PXR_VANILLA_PXR_BASE_TF_PXRDOUBLECONVERSION_IEEE_H
+
+#include "Tf/pxrDoubleConversion/ieee.h"
+
+#endif

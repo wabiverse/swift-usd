@@ -21,13 +21,13 @@
 #include "Tf/type.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/object/class_detail.hpp"
+#include "pxr/external/boost/python/object/class_detail.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/wrapper.hpp"
+#include "pxr/external/boost/python/wrapper.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/has_back_reference.hpp"
+#include "pxr/external/boost/python/has_back_reference.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #include <functional>

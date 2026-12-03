@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_DIAGNOSTICCONTAINER_H
+#define PXR_VANILLA_PXR_BASE_TF_DIAGNOSTICCONTAINER_H
+
+#include "Tf/diagnosticContainer.h"
+
+#endif

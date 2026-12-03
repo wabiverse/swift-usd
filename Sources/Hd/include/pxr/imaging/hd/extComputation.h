@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_EXTCOMPUTATION_H
+#define PXR_VANILLA_PXR_IMAGING_HD_EXTCOMPUTATION_H
+
+#include "Hd/extComputation.h"
+
+#endif

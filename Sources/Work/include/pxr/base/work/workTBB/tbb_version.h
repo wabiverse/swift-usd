@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_WORK_WORKTBB_TBB_VERSION_H
+#define PXR_VANILLA_PXR_BASE_WORK_WORKTBB_TBB_VERSION_H
+
+#include "Work/tbb_version.h"
+
+#endif

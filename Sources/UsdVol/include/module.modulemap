@@ -1,0 +1,4 @@
+module UsdVol {
+  umbrella header "UsdVol/UsdVol.h"
+  export *
+}

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EXEC_UNCOMPILATIONTARGET_H
+#define PXR_VANILLA_PXR_EXEC_EXEC_UNCOMPILATIONTARGET_H
+
+#include "Exec/uncompilationTarget.h"
+
+#endif

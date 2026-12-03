@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDUTILS_USERPROCESSINGFUNC_H
+#define PXR_VANILLA_PXR_USD_USDUTILS_USERPROCESSINGFUNC_H
+
+#include "UsdUtils/userProcessingFunc.h"
+
+#endif

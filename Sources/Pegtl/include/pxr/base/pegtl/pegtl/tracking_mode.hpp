@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_TRACKING_MODE_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_TRACKING_MODE_HPP
+
+#include "Pegtl/tracking_mode.hpp"
+
+#endif

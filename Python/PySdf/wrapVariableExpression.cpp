@@ -13,22 +13,22 @@
 #include "Vt/value.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/class.hpp"
+#include "pxr/external/boost/python/class.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/list.hpp"
+#include "pxr/external/boost/python/list.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/raw_function.hpp"
+#include "pxr/external/boost/python/raw_function.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/scope.hpp"
+#include "pxr/external/boost/python/scope.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/stl_iterator.hpp"
+#include "pxr/external/boost/python/stl_iterator.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/tuple.hpp"
+#include "pxr/external/boost/python/tuple.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #include <string>

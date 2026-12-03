@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EXEC_TASKCYCLEDETECTOR_H
+#define PXR_VANILLA_PXR_EXEC_EXEC_TASKCYCLEDETECTOR_H
+
+#include "Exec/taskCycleDetector.h"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_WORK_THREADLIMITS_H
+#define PXR_VANILLA_PXR_BASE_WORK_THREADLIMITS_H
+
+#include "Work/threadLimits.h"
+
+#endif

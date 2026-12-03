@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EF_MASKEDSUBEXECUTOR_H
+#define PXR_VANILLA_PXR_EXEC_EF_MASKEDSUBEXECUTOR_H
+
+#include "Ef/maskedSubExecutor.h"
+
+#endif

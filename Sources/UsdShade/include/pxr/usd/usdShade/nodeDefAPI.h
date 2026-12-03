@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDSHADE_NODEDEFAPI_H
+#define PXR_VANILLA_PXR_USD_USDSHADE_NODEDEFAPI_H
+
+#include "UsdShade/nodeDefAPI.h"
+
+#endif

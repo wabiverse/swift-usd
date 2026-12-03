@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_DATASOURCE_H
+#define PXR_VANILLA_PXR_IMAGING_HD_DATASOURCE_H
+
+#include "Hd/dataSource.h"
+
+#endif

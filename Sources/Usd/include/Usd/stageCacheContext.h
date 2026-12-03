@@ -160,11 +160,11 @@ private:
 
 PXR_NAMESPACE_CLOSE_SCOPE
 
-inline void UsdStageCacheContextRetain(Pixar::UsdStageCacheContext* _Nonnull x) {
-    Pixar::Tf_SharedPtrRetainReleaseHelper<Pixar::UsdStageCacheContext>::Retain(x);
+inline void UsdStageCacheContextRetain(PXR_NS::UsdStageCacheContext* _Nonnull x) {
+    PXR_NS::Tf_SharedPtrRetainReleaseHelper<PXR_NS::UsdStageCacheContext>::Retain(x);
 }
-inline void UsdStageCacheContextRelease(Pixar::UsdStageCacheContext* _Nonnull x) {
-    Pixar::Tf_SharedPtrRetainReleaseHelper<Pixar::UsdStageCacheContext>::Release(x);
+inline void UsdStageCacheContextRelease(PXR_NS::UsdStageCacheContext* _Nonnull x) {
+    PXR_NS::Tf_SharedPtrRetainReleaseHelper<PXR_NS::UsdStageCacheContext>::Release(x);
 }
 
 #endif // PXR_USD_USD_STAGE_CACHE_CONTEXT_H

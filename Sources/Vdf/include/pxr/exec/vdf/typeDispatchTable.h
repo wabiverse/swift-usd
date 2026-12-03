@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_VDF_TYPEDISPATCHTABLE_H
+#define PXR_VANILLA_PXR_EXEC_VDF_TYPEDISPATCHTABLE_H
+
+#include "Vdf/typeDispatchTable.h"
+
+#endif

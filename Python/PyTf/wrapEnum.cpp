@@ -5,7 +5,7 @@
 // https://openusd.org/license.
 //
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/class.hpp"
+#include "pxr/external/boost/python/class.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #include "Tf/pyEnum.h"
 

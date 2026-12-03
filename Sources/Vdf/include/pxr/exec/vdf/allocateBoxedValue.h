@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_VDF_ALLOCATEBOXEDVALUE_H
+#define PXR_VANILLA_PXR_EXEC_VDF_ALLOCATEBOXEDVALUE_H
+
+#include "Vdf/allocateBoxedValue.h"
+
+#endif

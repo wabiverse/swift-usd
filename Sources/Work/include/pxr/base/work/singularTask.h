@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_WORK_SINGULARTASK_H
+#define PXR_VANILLA_PXR_BASE_WORK_SINGULARTASK_H
+
+#include "Work/singularTask.h"
+
+#endif

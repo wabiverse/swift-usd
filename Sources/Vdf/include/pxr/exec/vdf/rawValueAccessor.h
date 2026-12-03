@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_VDF_RAWVALUEACCESSOR_H
+#define PXR_VANILLA_PXR_EXEC_VDF_RAWVALUEACCESSOR_H
+
+#include "Vdf/rawValueAccessor.h"
+
+#endif

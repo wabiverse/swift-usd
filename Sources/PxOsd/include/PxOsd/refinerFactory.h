@@ -14,7 +14,7 @@
 #include "PxOsd/meshTopology.h"
 #include "Vt/array.h"
 
-#include <OpenSubdiv/OSDAdaptiveTopologyRefiner.h>
+#include <opensubdiv/far/topologyRefiner.h>
 
 #include <memory>
 #include <vector>

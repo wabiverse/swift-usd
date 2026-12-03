@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_NURBSCURVESSCHEMA_H
+#define PXR_VANILLA_PXR_IMAGING_HD_NURBSCURVESSCHEMA_H
+
+#include "Hd/nurbsCurvesSchema.h"
+
+#endif

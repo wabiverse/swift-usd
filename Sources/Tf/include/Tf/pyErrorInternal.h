@@ -12,10 +12,10 @@
 #include "Tf/api.h"
 #include "Tf/pyExceptionState.h"
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/handle.hpp"
+#include "pxr/external/boost/python/handle.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/object_fwd.hpp"
+#include "pxr/external/boost/python/object_fwd.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #if PXR_PYTHON_SUPPORT_ENABLED

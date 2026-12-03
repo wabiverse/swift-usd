@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDUI_OBJECTHINTS_H
+#define PXR_VANILLA_PXR_USD_USDUI_OBJECTHINTS_H
+
+#include "UsdUI/objectHints.h"
+
+#endif

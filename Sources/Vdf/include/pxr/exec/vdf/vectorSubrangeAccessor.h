@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_VDF_VECTORSUBRANGEACCESSOR_H
+#define PXR_VANILLA_PXR_EXEC_VDF_VECTORSUBRANGEACCESSOR_H
+
+#include "Vdf/vectorSubrangeAccessor.h"
+
+#endif

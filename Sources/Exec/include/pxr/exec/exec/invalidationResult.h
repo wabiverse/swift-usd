@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EXEC_INVALIDATIONRESULT_H
+#define PXR_VANILLA_PXR_EXEC_EXEC_INVALIDATIONRESULT_H
+
+#include "Exec/invalidationResult.h"
+
+#endif

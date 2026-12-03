@@ -598,7 +598,13 @@ public extension Usd.Stage
 
   func exportToString(_ result: inout String, addSourceFileComment: Bool = true)
   {
-    result = String(cString: Overlay.ExportStageToString(self, addSourceFileComment))
+    #if canImport(Usd)
+      result = String(cString: Overlay.ExportStageToString(self, addSourceFileComment))
+    #else
+      var buf = std.string()
+      ExportToString(&buf, addSourceFileComment)
+      result = String(buf)
+    #endif
   }
   
   func getStartTimeCode() -> Double
@@ -655,13 +661,7 @@ extension Overlay
   {
     stage.SetMetadata(key, Pixar.VtValue(value))
   }
-  
-  public static func ExportStageToString(_ stage: Pixar.UsdStage, _ addSourceFileComment: Bool) -> UnsafePointer<CChar>
-  {
-    var buf = std.string()
-    stage.ExportToString(&buf, addSourceFileComment)
-    return String(buf).withCString { $0 }
-  }
+
 }
 #endif
 

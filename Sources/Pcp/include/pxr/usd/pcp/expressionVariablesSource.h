@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_PCP_EXPRESSIONVARIABLESSOURCE_H
+#define PXR_VANILLA_PXR_USD_PCP_EXPRESSIONVARIABLESSOURCE_H
+
+#include "Pcp/expressionVariablesSource.h"
+
+#endif

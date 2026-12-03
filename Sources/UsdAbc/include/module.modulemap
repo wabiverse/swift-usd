@@ -1,0 +1,4 @@
+module UsdAbc {
+  umbrella header "UsdAbc/UsdAbc.h"
+  export *
+}

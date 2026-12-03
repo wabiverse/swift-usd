@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EXEC_CONSTANTVALUENODE_H
+#define PXR_VANILLA_PXR_EXEC_EXEC_CONSTANTVALUENODE_H
+
+#include "Exec/constantValueNode.h"
+
+#endif

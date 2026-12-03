@@ -16,7 +16,7 @@
 #include "Tf/pyResultConversions.h"
 #include "pxr/pxrns.h"
 
-#include <boost/python.hpp>
+#include <pxr/external/boost/python.hpp>
 
 using namespace boost::python;
 PXR_NAMESPACE_USING_DIRECTIVE

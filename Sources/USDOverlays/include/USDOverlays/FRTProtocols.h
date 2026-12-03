@@ -34,10 +34,10 @@ namespace __Overlay {
     // So for now, let's just assume we'll have a TfRefBase* that
     // we're trying to cast.
 
-    if constexpr(std::is_base_of_v<Pixar::TfRefBase, T>) {
-      T* result = dynamic_cast<T*>(static_cast<Pixar::TfRefBase*>(p));
+    if constexpr(std::is_base_of_v<PXR_NS::TfRefBase, T>) {
+      T* result = dynamic_cast<T*>(static_cast<PXR_NS::TfRefBase*>(p));
       if (result) {
-        Pixar::Tf_RetainReleaseHelper::retain(result);
+        PXR_NS::Tf_RetainReleaseHelper::retain(result);
       }
       return result;
     } else {

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HGIGL_SHADERSECTION_H
+#define PXR_VANILLA_PXR_IMAGING_HGIGL_SHADERSECTION_H
+
+#include "HgiGL/shaderSection.h"
+
+#endif

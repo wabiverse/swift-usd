@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_SAFEOUTPUTFILE_H
+#define PXR_VANILLA_PXR_BASE_TF_SAFEOUTPUTFILE_H
+
+#include "Tf/safeOutputFile.h"
+
+#endif

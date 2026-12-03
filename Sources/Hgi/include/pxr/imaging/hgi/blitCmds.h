@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HGI_BLITCMDS_H
+#define PXR_VANILLA_PXR_IMAGING_HGI_BLITCMDS_H
+
+#include "Hgi/blitCmds.h"
+
+#endif

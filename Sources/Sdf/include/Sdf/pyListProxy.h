@@ -19,10 +19,10 @@
 #include "Tf/stringUtils.h"
 #include <stdexcept>
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python.hpp"
+#include "pxr/external/boost/python.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/slice.hpp"
+#include "pxr/external/boost/python/slice.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #if PXR_PYTHON_SUPPORT_ENABLED

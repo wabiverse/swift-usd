@@ -16,7 +16,7 @@
 #include "Tf/wrapTypeHelpers.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python.hpp"
+#include "pxr/external/boost/python.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #include <string>
@@ -103,7 +103,7 @@ void wrapUsdShadeConnectableAPI()
 namespace {
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/tuple.hpp"
+#include "pxr/external/boost/python/tuple.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 static object

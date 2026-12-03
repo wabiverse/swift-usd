@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_PYSAFEPYTHON_H
+#define PXR_VANILLA_PXR_BASE_TF_PYSAFEPYTHON_H
+
+#include "Tf/pySafePython.h"
+
+#endif

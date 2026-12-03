@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_ITERATOR_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_ITERATOR_HPP
+
+#include "Pegtl/internal/iterator.hpp"
+
+#endif

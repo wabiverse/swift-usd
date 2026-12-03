@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_RENDERERPLUGIN_H
+#define PXR_VANILLA_PXR_IMAGING_HD_RENDERERPLUGIN_H
+
+#include "Hd/rendererPlugin.h"
+
+#endif

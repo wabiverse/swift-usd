@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HGIMETAL_DIAGNOSTIC_H
+#define PXR_VANILLA_PXR_IMAGING_HGIMETAL_DIAGNOSTIC_H
+
+#include "HgiMetal/diagnostic.h"
+
+#endif

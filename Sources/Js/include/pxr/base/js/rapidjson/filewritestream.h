@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_FILEWRITESTREAM_H
+#define PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_FILEWRITESTREAM_H
+
+#include "Js/rapidjson/filewritestream.h"
+
+#endif

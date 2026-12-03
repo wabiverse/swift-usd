@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_RENDERPASSSTATE_H
+#define PXR_VANILLA_PXR_IMAGING_HD_RENDERPASSSTATE_H
+
+#include "Hd/renderPassState.h"
+
+#endif

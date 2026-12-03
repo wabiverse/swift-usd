@@ -1,0 +1,4 @@
+module Hgi {
+  umbrella header "Hgi/Hgi.h"
+  export *
+}

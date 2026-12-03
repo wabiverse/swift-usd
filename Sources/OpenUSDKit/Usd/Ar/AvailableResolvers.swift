@@ -46,7 +46,11 @@ public extension Ar
     var result: [String] = []
     let resolvers = all()
     for i in 0..<Int(resolvers.size()) {
-      result.append(String(cString: Overlay.GetTypeName(resolvers[i])))
+      #if canImport(Ar)
+        result.append(String(cString: Overlay.GetTypeName(resolvers[i])))
+      #else
+        result.append(String(resolvers[i].GetTypeName()))
+      #endif
     }
 
     return result
@@ -61,10 +65,6 @@ extension Overlay
   {
     Pixar.TfType.FindByName(std.string(name))
   }
-  
-  public static func GetTypeName(_ type: Pixar.TfType) -> UnsafePointer<CChar>
-  {
-    String(type.GetTypeName()).withCString { $0 }
-  }
+
 }
 #endif

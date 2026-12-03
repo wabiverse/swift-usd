@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_INTERNAL_STACK_H
+#define PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_INTERNAL_STACK_H
+
+#include "Js/rapidjson/internal/stack.h"
+
+#endif

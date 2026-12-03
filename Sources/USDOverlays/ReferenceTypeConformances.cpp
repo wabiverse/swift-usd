@@ -19,124 +19,124 @@
 
 #include "USDOverlays/ReferenceTypeConformances.h"
 
-void* _Nonnull _address(Pixar::TfRefBase* _Nonnull x)
+void* _Nonnull _address(PXR_NS::TfRefBase* _Nonnull x)
 {
   return reinterpret_cast<void*>(x);
 }
-Pixar::TfRefBase * _Nullable _fromRawPointer__ZN3Pixar9TfRefBaseE(void* _Nullable p) {
-  return __Overlay::dynamic_cast_raw_to_frt<Pixar::TfRefBase>(p);
+PXR_NS::TfRefBase * _Nullable _fromRawPointer__ZN3Pixar9TfRefBaseE(void* _Nullable p) {
+  return __Overlay::dynamic_cast_raw_to_frt<PXR_NS::TfRefBase>(p);
 }
 
-bool __Overlay::operatorEqualsEquals(const Pixar::TfRefBase& l,
-                                     const Pixar::TfRefBase& r)
+bool __Overlay::operatorEqualsEquals(const PXR_NS::TfRefBase& l,
+                                     const PXR_NS::TfRefBase& r)
 {
   return &l == &r;
 }
 
-bool __Overlay::operatorEqualsEquals(const Pixar::TfSimpleRefBase& l,
-                                     const Pixar::TfSimpleRefBase& r)
+bool __Overlay::operatorEqualsEquals(const PXR_NS::TfSimpleRefBase& l,
+                                     const PXR_NS::TfSimpleRefBase& r)
 {
   return &l == &r;
 }
 
-bool __Overlay::operatorEqualsEquals(const Pixar::UsdStage& l,
-                                     const Pixar::UsdStage& r) {
+bool __Overlay::operatorEqualsEquals(const PXR_NS::UsdStage& l,
+                                     const PXR_NS::UsdStage& r) {
   return &l == &r;
 }
 
 
-void* _Nonnull _address(Pixar::TfSimpleRefBase* _Nonnull x) {
+void* _Nonnull _address(PXR_NS::TfSimpleRefBase* _Nonnull x) {
     return reinterpret_cast<void*>(x);
 }
-Pixar::TfRefPtr<Pixar::TfSimpleRefBase> _asRefPtrType(Pixar::TfSimpleRefBase* _Nonnull x) {
-    return Pixar::TfRefPtr<Pixar::TfSimpleRefBase>(x);
+PXR_NS::TfRefPtr<PXR_NS::TfSimpleRefBase> _asRefPtrType(PXR_NS::TfSimpleRefBase* _Nonnull x) {
+    return PXR_NS::TfRefPtr<PXR_NS::TfSimpleRefBase>(x);
 }
-Pixar::TfSimpleRefBase * _Nullable _fromRefPtrType(const Pixar::TfRefPtr<Pixar::TfSimpleRefBase>& x) {
+PXR_NS::TfSimpleRefBase * _Nullable _fromRefPtrType(const PXR_NS::TfRefPtr<PXR_NS::TfSimpleRefBase>& x) {
     if (!x) { return nullptr; }
-    Pixar::Tf_RetainReleaseHelper::retain(x.operator->());
+    PXR_NS::Tf_RetainReleaseHelper::retain(x.operator->());
     return x.operator->();
 }
-Pixar::TfSimpleRefBase * _Nullable _fromConstRefPtrType(const Pixar::TfRefPtr<const Pixar::TfSimpleRefBase>& x) {
+PXR_NS::TfSimpleRefBase * _Nullable _fromConstRefPtrType(const PXR_NS::TfRefPtr<const PXR_NS::TfSimpleRefBase>& x) {
     if (!x) { return nullptr; }
-    Pixar::TfSimpleRefBase* result = const_cast<Pixar::TfSimpleRefBase *>(x.operator->());
-    Pixar::Tf_RetainReleaseHelper::retain(result);
+    PXR_NS::TfSimpleRefBase* result = const_cast<PXR_NS::TfSimpleRefBase *>(x.operator->());
+    PXR_NS::Tf_RetainReleaseHelper::retain(result);
     return result;
 }
-Pixar::TfSimpleRefBase * _Nullable _fromRawPointer__ZN3Pixar15TfSimpleRefBaseE(void* _Nullable p) {
-    return __Overlay::dynamic_cast_raw_to_frt<Pixar::TfSimpleRefBase>(p);
+PXR_NS::TfSimpleRefBase * _Nullable _fromRawPointer__ZN3Pixar15TfSimpleRefBaseE(void* _Nullable p) {
+    return __Overlay::dynamic_cast_raw_to_frt<PXR_NS::TfSimpleRefBase>(p);
 }
-Pixar::TfRefPtr<Pixar::TfSimpleRefBase>_nullRefPtr__ZN3Pixar15TfSimpleRefBaseE() {
-    return Pixar::TfRefPtr<Pixar::TfSimpleRefBase>(nullptr);
+PXR_NS::TfRefPtr<PXR_NS::TfSimpleRefBase>_nullRefPtr__ZN3Pixar15TfSimpleRefBaseE() {
+    return PXR_NS::TfRefPtr<PXR_NS::TfSimpleRefBase>(nullptr);
 }
-bool _isNonnull(const Pixar::TfRefPtr<Pixar::TfSimpleRefBase> & p) {
+bool _isNonnull(const PXR_NS::TfRefPtr<PXR_NS::TfSimpleRefBase> & p) {
     return (bool)p;
 }
-bool _isNonnull(const Pixar::TfRefPtr<const Pixar::TfSimpleRefBase> & p) {
+bool _isNonnull(const PXR_NS::TfRefPtr<const PXR_NS::TfSimpleRefBase> & p) {
     return (bool)p;
 }
 
 
-void* _Nonnull _address(Pixar::UsdStage* _Nonnull x) {
+void* _Nonnull _address(PXR_NS::UsdStage* _Nonnull x) {
   return reinterpret_cast<void*>(x);
 }
-Pixar::TfRefPtr<Pixar::UsdStage> _asRefPtrType(Pixar::UsdStage* _Nonnull x) {
-  return Pixar::TfRefPtr<Pixar::UsdStage>(x);
+PXR_NS::TfRefPtr<PXR_NS::UsdStage> _asRefPtrType(PXR_NS::UsdStage* _Nonnull x) {
+  return PXR_NS::TfRefPtr<PXR_NS::UsdStage>(x);
 }
-Pixar::UsdStage * _Nullable _fromRefPtrType(const Pixar::TfRefPtr<Pixar::UsdStage>& x)
+PXR_NS::UsdStage * _Nullable _fromRefPtrType(const PXR_NS::TfRefPtr<PXR_NS::UsdStage>& x)
 {
   if (!x) { return nullptr; }
-  Pixar::Tf_RetainReleaseHelper::retain(x.operator->());
+  PXR_NS::Tf_RetainReleaseHelper::retain(x.operator->());
   return x.operator->();
 }
-Pixar::UsdStage * _Nullable _fromConstRefPtrType(const Pixar::TfRefPtr<const Pixar::UsdStage>& x)
+PXR_NS::UsdStage * _Nullable _fromConstRefPtrType(const PXR_NS::TfRefPtr<const PXR_NS::UsdStage>& x)
 {
   if (!x) { return nullptr; }
-  Pixar::UsdStage* result = const_cast<Pixar::UsdStage *>(x.operator->());
-  Pixar::Tf_RetainReleaseHelper::retain(result);
+  PXR_NS::UsdStage* result = const_cast<PXR_NS::UsdStage *>(x.operator->());
+  PXR_NS::Tf_RetainReleaseHelper::retain(result);
   return result;
 }
-Pixar::UsdStage * _Nullable _fromRawPointer__ZN3Pixar8UsdStageE(void* _Nullable p) {
-  return __Overlay::dynamic_cast_raw_to_frt<Pixar::UsdStage>(p);
+PXR_NS::UsdStage * _Nullable _fromRawPointer__ZN3Pixar8UsdStageE(void* _Nullable p) {
+  return __Overlay::dynamic_cast_raw_to_frt<PXR_NS::UsdStage>(p);
 }
-Pixar::TfRefPtr<Pixar::UsdStage>_nullRefPtr__ZN3Pixar8UsdStageE()
+PXR_NS::TfRefPtr<PXR_NS::UsdStage>_nullRefPtr__ZN3Pixar8UsdStageE()
 {
-  return Pixar::TfRefPtr<Pixar::UsdStage>(nullptr);
+  return PXR_NS::TfRefPtr<PXR_NS::UsdStage>(nullptr);
 }
-bool _isNonnull(const Pixar::TfRefPtr<Pixar::UsdStage> & p)
-{
-  return (bool)p;
-}
-bool _isNonnull(const Pixar::TfRefPtr<const Pixar::UsdStage> & p)
+bool _isNonnull(const PXR_NS::TfRefPtr<PXR_NS::UsdStage> & p)
 {
   return (bool)p;
 }
-Pixar::TfWeakPtr<Pixar::UsdStage> _asWeakPtrType(Pixar::UsdStage* _Nonnull x) {
-  return Pixar::TfWeakPtr<Pixar::UsdStage>(x);
+bool _isNonnull(const PXR_NS::TfRefPtr<const PXR_NS::UsdStage> & p)
+{
+  return (bool)p;
 }
-Pixar::UsdStage * _Nullable _fromWeakPtrType(const Pixar::TfWeakPtr<Pixar::UsdStage>& x) {
-  return _fromRefPtrType(Pixar::TfRefPtr<Pixar::UsdStage>(x));
+PXR_NS::TfWeakPtr<PXR_NS::UsdStage> _asWeakPtrType(PXR_NS::UsdStage* _Nonnull x) {
+  return PXR_NS::TfWeakPtr<PXR_NS::UsdStage>(x);
 }
-Pixar::UsdStage * _Nullable _fromConstWeakPtrType(const Pixar::TfWeakPtr<const Pixar::UsdStage> & x) {
+PXR_NS::UsdStage * _Nullable _fromWeakPtrType(const PXR_NS::TfWeakPtr<PXR_NS::UsdStage>& x) {
+  return _fromRefPtrType(PXR_NS::TfRefPtr<PXR_NS::UsdStage>(x));
+}
+PXR_NS::UsdStage * _Nullable _fromConstWeakPtrType(const PXR_NS::TfWeakPtr<const PXR_NS::UsdStage> & x) {
   if (!x) { return nullptr; }
-  Pixar::UsdStage * result = const_cast<Pixar::UsdStage *>(x.operator->());
-  Pixar::Tf_RetainReleaseHelper::retain(result);
+  PXR_NS::UsdStage * result = const_cast<PXR_NS::UsdStage *>(x.operator->());
+  PXR_NS::Tf_RetainReleaseHelper::retain(result);
   return result;
 }
-Pixar::TfAnyWeakPtr _asAnyWeakPtr(const Pixar::TfWeakPtr<Pixar::UsdStage>& x) {
-  return Pixar::TfAnyWeakPtr(x);
+PXR_NS::TfAnyWeakPtr _asAnyWeakPtr(const PXR_NS::TfWeakPtr<PXR_NS::UsdStage>& x) {
+  return PXR_NS::TfAnyWeakPtr(x);
 }
-Pixar::TfWeakPtr<Pixar::UsdStage>_fromAnyWeakPtr__ZN3Pixar8UsdStageE(const Pixar::TfAnyWeakPtr& x) {
-  if (!x) { return Pixar::TfWeakPtr<Pixar::UsdStage>(nullptr); }
-  Pixar::UsdStage* rawPtr = static_cast<Pixar::UsdStage*>(const_cast<Pixar::TfWeakBase*>(x.GetWeakBase()));
-  return Pixar::TfWeakPtr<Pixar::UsdStage>(rawPtr);
+PXR_NS::TfWeakPtr<PXR_NS::UsdStage>_fromAnyWeakPtr__ZN3Pixar8UsdStageE(const PXR_NS::TfAnyWeakPtr& x) {
+  if (!x) { return PXR_NS::TfWeakPtr<PXR_NS::UsdStage>(nullptr); }
+  PXR_NS::UsdStage* rawPtr = static_cast<PXR_NS::UsdStage*>(const_cast<PXR_NS::TfWeakBase*>(x.GetWeakBase()));
+  return PXR_NS::TfWeakPtr<PXR_NS::UsdStage>(rawPtr);
 }
-Pixar::TfWeakPtr<Pixar::UsdStage>_nullWeakPtr__ZN3Pixar8UsdStageE()
+PXR_NS::TfWeakPtr<PXR_NS::UsdStage>_nullWeakPtr__ZN3Pixar8UsdStageE()
 {
-  return Pixar::TfWeakPtr<Pixar::UsdStage>(nullptr);
+  return PXR_NS::TfWeakPtr<PXR_NS::UsdStage>(nullptr);
 }
-bool _isNonnull(const Pixar::TfWeakPtr<Pixar::UsdStage> & p) {
+bool _isNonnull(const PXR_NS::TfWeakPtr<PXR_NS::UsdStage> & p) {
   return (bool)p;
 }
-bool _isNonnull(const Pixar::TfWeakPtr<const Pixar::UsdStage> & p) {
+bool _isNonnull(const PXR_NS::TfWeakPtr<const PXR_NS::UsdStage> & p) {
   return (bool)p;
 }

@@ -791,7 +791,7 @@ PXR_NAMESPACE_CLOSE_SCOPE
 
 #if PXR_PYTHON_SUPPORT_ENABLED
 
-#include "boost/python/converter/arg_from_python.hpp"
+#include "pxr/external/boost/python/converter/arg_from_python.hpp"
 #include <optional>
 
 namespace PXR_BOOST_NAMESPACE::python::converter {

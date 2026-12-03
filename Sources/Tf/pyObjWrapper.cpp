@@ -14,7 +14,7 @@
 #include "Tf/pyUtils.h"
 #include "Tf/type.h"
 
-#include "boost/python/object.hpp"
+#include "pxr/external/boost/python/object.hpp"
 
 PXR_NAMESPACE_OPEN_SCOPE
 

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDGEOM_DEBUGCODES_H
+#define PXR_VANILLA_PXR_USD_USDGEOM_DEBUGCODES_H
+
+#include "UsdGeom/debugCodes.h"
+
+#endif

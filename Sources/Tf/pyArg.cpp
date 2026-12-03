@@ -12,16 +12,16 @@
 #include "Tf/stringUtils.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/extract.hpp"
+#include "pxr/external/boost/python/extract.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/list.hpp"
+#include "pxr/external/boost/python/list.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/slice.hpp"
+#include "pxr/external/boost/python/slice.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/stl_iterator.hpp"
+#include "pxr/external/boost/python/stl_iterator.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #if PXR_PYTHON_SUPPORT_ENABLED

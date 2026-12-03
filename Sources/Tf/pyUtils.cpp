@@ -21,10 +21,10 @@
 #include "Tf/registryManager.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python.hpp"
+#include "pxr/external/boost/python.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/detail/api_placeholder.hpp"
+#include "pxr/external/boost/python/detail/api_placeholder.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #include <mutex>

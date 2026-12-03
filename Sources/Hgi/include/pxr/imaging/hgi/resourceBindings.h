@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HGI_RESOURCEBINDINGS_H
+#define PXR_VANILLA_PXR_IMAGING_HGI_RESOURCEBINDINGS_H
+
+#include "Hgi/resourceBindings.h"
+
+#endif

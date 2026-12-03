@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDLUX_SHAPINGAPI_H
+#define PXR_VANILLA_PXR_USD_USDLUX_SHAPINGAPI_H
+
+#include "UsdLux/shapingAPI.h"
+
+#endif

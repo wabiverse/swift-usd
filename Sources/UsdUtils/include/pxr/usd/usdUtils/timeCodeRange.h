@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDUTILS_TIMECODERANGE_H
+#define PXR_VANILLA_PXR_USD_USDUTILS_TIMECODERANGE_H
+
+#include "UsdUtils/timeCodeRange.h"
+
+#endif

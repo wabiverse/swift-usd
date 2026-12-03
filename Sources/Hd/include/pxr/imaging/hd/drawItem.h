@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_DRAWITEM_H
+#define PXR_VANILLA_PXR_IMAGING_HD_DRAWITEM_H
+
+#include "Hd/drawItem.h"
+
+#endif

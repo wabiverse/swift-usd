@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_RESULT_ON_FOUND_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_RESULT_ON_FOUND_HPP
+
+#include "Pegtl/internal/result_on_found.hpp"
+
+#endif

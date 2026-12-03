@@ -21,11 +21,25 @@ public extension Bundle
   static func pxrBundle(_ name: String) -> Bundle?
   {
     let pxrRoot = Bundle.main.resourcePath ?? ""
-    let base = ["\(pxrRoot)/\(name).bundle", "\(pxrRoot)/\(name).resources"]
+    let base = [name, splitBundleName(name)].compactMap(\.self)
+      .flatMap { ["\(pxrRoot)/\($0).bundle", "\(pxrRoot)/\($0).resources"] }
       .first { FileManager.default.fileExists(atPath: $0) }
     guard let base else { return nil }
 
     return Bundle(path: "\(base)/Contents/Resources") ?? Bundle(path: base)
+  }
+
+  /// the name swiftpm gives `swift-usd_Target` once the library ships as its own usd_ package,
+  /// each package is named after the vanilla openusd library so usd_usdGeom_UsdGeom and so on
+  private static func splitBundleName(_ name: String) -> String?
+  {
+    guard name.hasPrefix("swift-usd_") else { return nil }
+
+    let target = String(name.dropFirst("swift-usd_".count))
+    let vanilla = ["HdSi": "hdsi", "HdAr": "hdar", "UsdIRImaging": "usdIrImaging", "HioAVIF": "hioAvif", "HioOIIO": "hioOiio"][target]
+      ?? target.prefix(1).lowercased() + target.dropFirst()
+
+    return "usd_\(vanilla)_\(target)"
   }
 
   /**

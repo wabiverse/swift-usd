@@ -16,7 +16,7 @@
 #include "Tf/errorMark.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/default_call_policies.hpp"
+#include "pxr/external/boost/python/default_call_policies.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #if PXR_PYTHON_SUPPORT_ENABLED

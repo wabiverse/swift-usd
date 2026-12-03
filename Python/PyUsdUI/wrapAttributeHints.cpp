@@ -9,7 +9,7 @@
 #include "UsdUI/attributeHints.h"
 #include "Tf/pyContainerConversions.h"
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/class.hpp"
+#include "pxr/external/boost/python/class.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #include <vector>

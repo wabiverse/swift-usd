@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDLUX_SHADOWAPI_H
+#define PXR_VANILLA_PXR_USD_USDLUX_SHADOWAPI_H
+
+#include "UsdLux/shadowAPI.h"
+
+#endif

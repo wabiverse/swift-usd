@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_INTERNAL_POW10_H
+#define PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_INTERNAL_POW10_H
+
+#include "Js/rapidjson/internal/pow10.h"
+
+#endif

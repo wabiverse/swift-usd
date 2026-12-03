@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_MATERIALSCHEMA_H
+#define PXR_VANILLA_PXR_IMAGING_HD_MATERIALSCHEMA_H
+
+#include "Hd/materialSchema.h"
+
+#endif

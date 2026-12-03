@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_SDF_ACCESSORHELPERS_H
+#define PXR_VANILLA_PXR_USD_SDF_ACCESSORHELPERS_H
+
+#include "Sdf/accessorHelpers.h"
+
+#endif

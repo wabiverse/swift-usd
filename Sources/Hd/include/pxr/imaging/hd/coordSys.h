@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_COORDSYS_H
+#define PXR_VANILLA_PXR_IMAGING_HD_COORDSYS_H
+
+#include "Hd/coordSys.h"
+
+#endif

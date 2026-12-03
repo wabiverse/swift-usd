@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDSHADE_NODEGRAPH_H
+#define PXR_VANILLA_PXR_USD_USDSHADE_NODEGRAPH_H
+
+#include "UsdShade/nodeGraph.h"
+
+#endif

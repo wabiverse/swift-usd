@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HDST_MATERIALPARAM_H
+#define PXR_VANILLA_PXR_IMAGING_HDST_MATERIALPARAM_H
+
+#include "HdSt/materialParam.h"
+
+#endif

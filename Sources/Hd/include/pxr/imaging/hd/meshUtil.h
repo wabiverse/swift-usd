@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_MESHUTIL_H
+#define PXR_VANILLA_PXR_IMAGING_HD_MESHUTIL_H
+
+#include "Hd/meshUtil.h"
+
+#endif

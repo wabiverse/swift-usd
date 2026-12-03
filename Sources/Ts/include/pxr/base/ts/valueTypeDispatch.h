@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TS_VALUETYPEDISPATCH_H
+#define PXR_VANILLA_PXR_BASE_TS_VALUETYPEDISPATCH_H
+
+#include "Ts/valueTypeDispatch.h"
+
+#endif

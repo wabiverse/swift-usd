@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_MESHTOPOLOGY_H
+#define PXR_VANILLA_PXR_IMAGING_HD_MESHTOPOLOGY_H
+
+#include "Hd/meshTopology.h"
+
+#endif

@@ -12,7 +12,7 @@
 /// ArResolverContext.
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/implicit.hpp"
+#include "pxr/external/boost/python/implicit.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #include "pxr/pxrns.h"

@@ -16,7 +16,7 @@
 #include "Tf/wrapTypeHelpers.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python.hpp"
+#include "pxr/external/boost/python.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #include <string>
@@ -135,7 +135,7 @@ void wrapUsdPhysicsCollisionGroup()
 // --(BEGIN CUSTOM CODE)--
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/suite/indexing/vector_indexing_suite.hpp"
+#include "pxr/external/boost/python/suite/indexing/vector_indexing_suite.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 namespace {

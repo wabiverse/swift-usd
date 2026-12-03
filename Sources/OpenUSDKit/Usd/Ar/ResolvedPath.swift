@@ -23,16 +23,10 @@ public extension ArResolvedPath
 {
   var path: String
   {
-    String(cString: Overlay.GetResolvedPathText(self))
+    #if canImport(Ar)
+      String(cString: Overlay.GetResolvedPathText(self))
+    #else
+      String(GetPathString())
+    #endif
   }
 }
-
-#if !canImport(Ar)
-extension Overlay
-{
-  public static func GetResolvedPathText(_ path: Pixar.ArResolvedPath) -> UnsafePointer<CChar>
-  {
-    String(path.GetPathString()).withCString { $0 }
-  }
-}
-#endif

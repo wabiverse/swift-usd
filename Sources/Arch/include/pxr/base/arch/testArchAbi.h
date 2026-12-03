@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_ARCH_TESTARCHABI_H
+#define PXR_VANILLA_PXR_BASE_ARCH_TESTARCHABI_H
+
+#include "Arch/testArchAbi.h"
+
+#endif

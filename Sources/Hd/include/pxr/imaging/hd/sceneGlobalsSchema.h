@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_SCENEGLOBALSSCHEMA_H
+#define PXR_VANILLA_PXR_IMAGING_HD_SCENEGLOBALSSCHEMA_H
+
+#include "Hd/sceneGlobalsSchema.h"
+
+#endif

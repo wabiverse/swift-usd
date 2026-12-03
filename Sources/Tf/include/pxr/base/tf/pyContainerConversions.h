@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_PYCONTAINERCONVERSIONS_H
+#define PXR_VANILLA_PXR_BASE_TF_PYCONTAINERCONVERSIONS_H
+
+#include "Tf/pyContainerConversions.h"
+
+#endif

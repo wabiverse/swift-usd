@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_GLF_GLRAWCONTEXT_H
+#define PXR_VANILLA_PXR_IMAGING_GLF_GLRAWCONTEXT_H
+
+#include "Glf/glRawContext.h"
+
+#endif

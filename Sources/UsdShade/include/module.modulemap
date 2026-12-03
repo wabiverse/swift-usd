@@ -1,0 +1,4 @@
+module UsdShade {
+  umbrella header "UsdShade/UsdShade.h"
+  export *
+}

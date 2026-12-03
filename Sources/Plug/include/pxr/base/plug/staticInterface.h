@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PLUG_STATICINTERFACE_H
+#define PXR_VANILLA_PXR_BASE_PLUG_STATICINTERFACE_H
+
+#include "Plug/staticInterface.h"
+
+#endif

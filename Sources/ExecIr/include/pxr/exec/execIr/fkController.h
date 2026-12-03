@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EXECIR_FKCONTROLLER_H
+#define PXR_VANILLA_PXR_EXEC_EXECIR_FKCONTROLLER_H
+
+#include "ExecIr/fkController.h"
+
+#endif

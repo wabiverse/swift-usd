@@ -20,7 +20,7 @@
 #include "Tf/pyObjWrapper.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/call.hpp"
+#include "pxr/external/boost/python/call.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #if PXR_PYTHON_SUPPORT_ENABLED

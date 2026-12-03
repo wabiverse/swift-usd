@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CHANGE_CONTROL_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CHANGE_CONTROL_HPP
+
+#include "Pegtl/change_control.hpp"
+
+#endif

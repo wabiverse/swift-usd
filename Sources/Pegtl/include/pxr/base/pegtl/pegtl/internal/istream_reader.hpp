@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_ISTREAM_READER_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_ISTREAM_READER_HPP
+
+#include "Pegtl/internal/istream_reader.hpp"
+
+#endif

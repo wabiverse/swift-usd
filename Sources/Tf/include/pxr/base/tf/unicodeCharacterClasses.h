@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_UNICODECHARACTERCLASSES_H
+#define PXR_VANILLA_PXR_BASE_TF_UNICODECHARACTERCLASSES_H
+
+#include "Tf/unicodeCharacterClasses.h"
+
+#endif

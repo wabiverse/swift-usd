@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_SDF_LISTOPLISTEDITOR_H
+#define PXR_VANILLA_PXR_USD_SDF_LISTOPLISTEDITOR_H
+
+#include "Sdf/listOpListEditor.h"
+
+#endif

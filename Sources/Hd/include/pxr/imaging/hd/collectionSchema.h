@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_COLLECTIONSCHEMA_H
+#define PXR_VANILLA_PXR_IMAGING_HD_COLLECTIONSCHEMA_H
+
+#include "Hd/collectionSchema.h"
+
+#endif

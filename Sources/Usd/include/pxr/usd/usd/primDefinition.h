@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USD_PRIMDEFINITION_H
+#define PXR_VANILLA_PXR_USD_USD_PRIMDEFINITION_H
+
+#include "Usd/primDefinition.h"
+
+#endif

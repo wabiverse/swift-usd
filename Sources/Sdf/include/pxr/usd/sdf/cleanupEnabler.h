@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_SDF_CLEANUPENABLER_H
+#define PXR_VANILLA_PXR_USD_SDF_CLEANUPENABLER_H
+
+#include "Sdf/cleanupEnabler.h"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_PXOSD_SUBDIVTAGS_H
+#define PXR_VANILLA_PXR_IMAGING_PXOSD_SUBDIVTAGS_H
+
+#include "PxOsd/subdivTags.h"
+
+#endif

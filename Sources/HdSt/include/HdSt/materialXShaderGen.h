@@ -9,11 +9,11 @@
 
 #include "pxr/pxrns.h"
 
-#include <MaterialX/MXGenGlslShaderGenerator.h>
-#include <MaterialX/MXGenGlslVkShaderGenerator.h>
+#include <MaterialXGenGlsl/GlslShaderGenerator.h>
+#include <MaterialXGenGlsl/VkShaderGenerator.h>
 
 #ifdef PXR_METAL_SUPPORT_ENABLED
-#include <MaterialX/MXGenMslShaderGenerator.h>
+#include <MaterialXGenMsl/MslShaderGenerator.h>
 #endif  // PXR_METAL_SUPPORT_ENABLED
 
 PXR_NAMESPACE_OPEN_SCOPE

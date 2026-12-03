@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TRACE_STATICKEYDATA_H
+#define PXR_VANILLA_PXR_BASE_TRACE_STATICKEYDATA_H
+
+#include "Trace/staticKeyData.h"
+
+#endif

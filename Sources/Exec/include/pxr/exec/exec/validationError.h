@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EXEC_VALIDATIONERROR_H
+#define PXR_VANILLA_PXR_EXEC_EXEC_VALIDATIONERROR_H
+
+#include "Exec/validationError.h"
+
+#endif

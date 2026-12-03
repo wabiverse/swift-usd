@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_INSTANTIATETYPE_H
+#define PXR_VANILLA_PXR_BASE_TF_INSTANTIATETYPE_H
+
+#include "Tf/instantiateType.h"
+
+#endif

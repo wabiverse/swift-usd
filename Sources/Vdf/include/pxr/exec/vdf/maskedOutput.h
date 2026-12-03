@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_VDF_MASKEDOUTPUT_H
+#define PXR_VANILLA_PXR_EXEC_VDF_MASKEDOUTPUT_H
+
+#include "Vdf/maskedOutput.h"
+
+#endif

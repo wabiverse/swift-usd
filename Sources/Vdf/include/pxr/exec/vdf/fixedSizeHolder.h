@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_VDF_FIXEDSIZEHOLDER_H
+#define PXR_VANILLA_PXR_EXEC_VDF_FIXEDSIZEHOLDER_H
+
+#include "Vdf/fixedSizeHolder.h"
+
+#endif

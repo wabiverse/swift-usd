@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_SDF_VARIABLEEXPRESSIONIMPL_H
+#define PXR_VANILLA_PXR_USD_SDF_VARIABLEEXPRESSIONIMPL_H
+
+#include "Sdf/variableExpressionImpl.h"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDLOD_SCREENSIZEHEURISTIC_H
+#define PXR_VANILLA_PXR_USD_USDLOD_SCREENSIZEHEURISTIC_H
+
+#include "UsdLod/screenSizeHeuristic.h"
+
+#endif

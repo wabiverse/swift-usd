@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TRACE_AGGREGATETREEBUILDER_H
+#define PXR_VANILLA_PXR_BASE_TRACE_AGGREGATETREEBUILDER_H
+
+#include "Trace/aggregateTreeBuilder.h"
+
+#endif

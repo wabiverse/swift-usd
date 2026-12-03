@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EF_PAGECACHECOMMITREQUEST_H
+#define PXR_VANILLA_PXR_EXEC_EF_PAGECACHECOMMITREQUEST_H
+
+#include "Ef/pageCacheCommitRequest.h"
+
+#endif

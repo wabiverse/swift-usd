@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_SDF_PYCHILDRENPROXY_H
+#define PXR_VANILLA_PXR_USD_SDF_PYCHILDRENPROXY_H
+
+#include "Sdf/pyChildrenProxy.h"
+
+#endif

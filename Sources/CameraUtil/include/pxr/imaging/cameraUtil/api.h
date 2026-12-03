@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_CAMERAUTIL_API_H
+#define PXR_VANILLA_PXR_IMAGING_CAMERAUTIL_API_H
+
+#include "CameraUtil/api.h"
+
+#endif

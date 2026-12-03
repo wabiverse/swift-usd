@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_VDF_BOXEDCONTAINER_H
+#define PXR_VANILLA_PXR_EXEC_VDF_BOXEDCONTAINER_H
+
+#include "Vdf/boxedContainer.h"
+
+#endif

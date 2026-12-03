@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_SYSTEMSCHEMA_H
+#define PXR_VANILLA_PXR_IMAGING_HD_SYSTEMSCHEMA_H
+
+#include "Hd/systemSchema.h"
+
+#endif

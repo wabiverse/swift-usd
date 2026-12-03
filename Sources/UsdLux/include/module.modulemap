@@ -1,0 +1,4 @@
+module UsdLux {
+  umbrella header "UsdLux/UsdLux.h"
+  export *
+}

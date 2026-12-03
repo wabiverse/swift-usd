@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EF_FIRSTVALIDINPUTVALUE_H
+#define PXR_VANILLA_PXR_EXEC_EF_FIRSTVALIDINPUTVALUE_H
+
+#include "Ef/firstValidInputValue.h"
+
+#endif

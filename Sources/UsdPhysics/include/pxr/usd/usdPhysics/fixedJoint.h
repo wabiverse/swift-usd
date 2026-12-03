@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDPHYSICS_FIXEDJOINT_H
+#define PXR_VANILLA_PXR_USD_USDPHYSICS_FIXEDJOINT_H
+
+#include "UsdPhysics/fixedJoint.h"
+
+#endif

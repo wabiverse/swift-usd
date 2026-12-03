@@ -9,7 +9,7 @@
 #include "Ts/loopParams.h"
 #include "pxr/pxrns.h"
 
-#include <boost/python.hpp>
+#include <pxr/external/boost/python.hpp>
 
 #include <sstream>
 #include <string>

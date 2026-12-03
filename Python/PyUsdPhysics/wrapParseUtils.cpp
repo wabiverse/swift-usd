@@ -19,26 +19,26 @@
 #include "Tf/wrapTypeHelpers.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/suite/indexing/vector_indexing_suite.hpp"
+#include "pxr/external/boost/python/suite/indexing/vector_indexing_suite.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python.hpp"
+#include "pxr/external/boost/python.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/class.hpp"
+#include "pxr/external/boost/python/class.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/def.hpp"
+#include "pxr/external/boost/python/def.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/enum.hpp"
+#include "pxr/external/boost/python/enum.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/object.hpp"
+#include "pxr/external/boost/python/object.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/str.hpp"
+#include "pxr/external/boost/python/str.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 

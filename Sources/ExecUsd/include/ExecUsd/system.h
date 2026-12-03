@@ -169,11 +169,11 @@ private:
 
 PXR_NAMESPACE_CLOSE_SCOPE
 
-inline void ExecUsdSystemRetain(Pixar::ExecUsdSystem* _Nonnull x) {
-    Pixar::Tf_SharedPtrRetainReleaseHelper<Pixar::ExecUsdSystem>::Retain(x);
+inline void ExecUsdSystemRetain(PXR_NS::ExecUsdSystem* _Nonnull x) {
+    PXR_NS::Tf_SharedPtrRetainReleaseHelper<PXR_NS::ExecUsdSystem>::Retain(x);
 }
-inline void ExecUsdSystemRelease(Pixar::ExecUsdSystem* _Nonnull x) {
-    Pixar::Tf_SharedPtrRetainReleaseHelper<Pixar::ExecUsdSystem>::Release(x);
+inline void ExecUsdSystemRelease(PXR_NS::ExecUsdSystem* _Nonnull x) {
+    PXR_NS::Tf_SharedPtrRetainReleaseHelper<PXR_NS::ExecUsdSystem>::Release(x);
 }
 
 #endif

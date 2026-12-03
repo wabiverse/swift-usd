@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USD_PYEDITCONTEXT_H
+#define PXR_VANILLA_PXR_USD_USD_PYEDITCONTEXT_H
+
+#include "Usd/pyEditContext.h"
+
+#endif

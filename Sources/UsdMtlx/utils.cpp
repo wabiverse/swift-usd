@@ -31,9 +31,9 @@
 #include "Vt/array.h"
 #include "Plug/plugin.h"
 #include "Plug/thisPlugin.h"
-#include <MaterialX/MXCoreUtil.h>
-#include <MaterialX/MXFormatUtil.h>
-#include <MaterialX/MXFormatXmlIo.h>
+#include <MaterialXCore/Util.h>
+#include <MaterialXFormat/Util.h>
+#include <MaterialXFormat/XmlIo.h>
 #include <map>
 #include <type_traits>
 

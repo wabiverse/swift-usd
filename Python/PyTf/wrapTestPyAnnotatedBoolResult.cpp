@@ -9,7 +9,7 @@
 #include "Tf/pyAnnotatedBoolResult.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/def.hpp"
+#include "pxr/external/boost/python/def.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #include <string>
 

@@ -59,6 +59,9 @@ static std::mutex _allPluginsMutex;
 static TfStaticData<_ClassMap> _classMap;
 static std::mutex _classMapMutex;
 
+// in swiftPackage.cpp
+std::string Plug_FindSwiftPackageLibrary(const std::string &pluginName);
+
 constexpr char const *
 PlugPlugin::_GetPluginTypeDisplayName(_Type type)
 {
@@ -229,7 +232,9 @@ PlugPlugin::_Load()
         // This plugin's library path may be empty if the plugin isn't
         // separately loadable, e.g. it's part of a monolithic USD build
         // or it's a static library.
-        if (_path.empty()) {
+        const std::string path =
+            _path.empty() ? Plug_FindSwiftPackageLibrary(_name) : _path;
+        if (path.empty()) {
             TF_DEBUG(PLUG_LOAD).Msg("No path to library for '%s'.\n", 
                                     _name.c_str());
         }
@@ -237,11 +242,11 @@ PlugPlugin::_Load()
             string dsoError;
             {
                 TRACE_FUNCTION_SCOPE("dlopen");
-                _handle = TfDlopen(_path.c_str(), ARCH_LIBRARY_NOW, &dsoError);
+                _handle = TfDlopen(path.c_str(), ARCH_LIBRARY_NOW, &dsoError);
             }
             if (!_handle ) {
                 TF_CODING_ERROR("Failed to load plugin '%s': %s in '%s'",  
-                                _name.c_str(), dsoError.c_str(), _path.c_str());
+                                _name.c_str(), dsoError.c_str(), path.c_str());
                 isLoaded = false;
             }
         }

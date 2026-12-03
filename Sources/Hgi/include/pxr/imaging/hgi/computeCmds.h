@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HGI_COMPUTECMDS_H
+#define PXR_VANILLA_PXR_IMAGING_HGI_COMPUTECMDS_H
+
+#include "Hgi/computeCmds.h"
+
+#endif

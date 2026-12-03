@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_PREPROCESSORUTILSLITE_H
+#define PXR_VANILLA_PXR_BASE_TF_PREPROCESSORUTILSLITE_H
+
+#include "Tf/preprocessorUtilsLite.h"
+
+#endif

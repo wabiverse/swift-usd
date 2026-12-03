@@ -13,13 +13,13 @@
 #include "Tf/stl.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/class.hpp"
+#include "pxr/external/boost/python/class.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/extract.hpp"
+#include "pxr/external/boost/python/extract.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/return_internal_reference.hpp"
+#include "pxr/external/boost/python/return_internal_reference.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #include <memory>

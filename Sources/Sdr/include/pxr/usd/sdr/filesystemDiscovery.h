@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_SDR_FILESYSTEMDISCOVERY_H
+#define PXR_VANILLA_PXR_USD_SDR_FILESYSTEMDISCOVERY_H
+
+#include "Sdr/filesystemDiscovery.h"
+
+#endif

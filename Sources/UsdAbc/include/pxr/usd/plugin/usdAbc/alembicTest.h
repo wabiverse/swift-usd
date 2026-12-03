@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_PLUGIN_USDABC_ALEMBICTEST_H
+#define PXR_VANILLA_PXR_USD_PLUGIN_USDABC_ALEMBICTEST_H
+
+#include "UsdAbc/alembicTest.h"
+
+#endif

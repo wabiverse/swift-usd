@@ -1,0 +1,4 @@
+module Trace {
+  umbrella header "Trace/Trace.h"
+  export *
+}

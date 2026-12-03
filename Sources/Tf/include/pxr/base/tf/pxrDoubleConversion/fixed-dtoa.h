@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_PXRDOUBLECONVERSION_FIXED_DTOA_H
+#define PXR_VANILLA_PXR_BASE_TF_PXRDOUBLECONVERSION_FIXED_DTOA_H
+
+#include "Tf/pxrDoubleConversion/fixed-dtoa.h"
+
+#endif

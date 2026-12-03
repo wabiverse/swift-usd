@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_PXRDOUBLECONVERSION_DIY_FP_H
+#define PXR_VANILLA_PXR_BASE_TF_PXRDOUBLECONVERSION_DIY_FP_H
+
+#include "Tf/pxrDoubleConversion/diy-fp.h"
+
+#endif

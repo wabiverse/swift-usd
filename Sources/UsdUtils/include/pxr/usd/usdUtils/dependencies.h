@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDUTILS_DEPENDENCIES_H
+#define PXR_VANILLA_PXR_USD_USDUTILS_DEPENDENCIES_H
+
+#include "UsdUtils/dependencies.h"
+
+#endif

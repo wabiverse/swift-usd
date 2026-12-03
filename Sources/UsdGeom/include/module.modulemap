@@ -1,0 +1,4 @@
+module UsdGeom {
+  umbrella header "UsdGeom/UsdGeom.h"
+  export *
+}

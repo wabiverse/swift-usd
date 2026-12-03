@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_SDF_BOOLEANEXPRESSIONPARSING_H
+#define PXR_VANILLA_PXR_USD_SDF_BOOLEANEXPRESSIONPARSING_H
+
+#include "Sdf/booleanExpressionParsing.h"
+
+#endif

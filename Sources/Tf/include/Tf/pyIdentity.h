@@ -21,7 +21,7 @@
 #include "Tf/weakPtr.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/handle.hpp"
+#include "pxr/external/boost/python/handle.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #include "Tf/hashmap.h"

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_DENSEHASHSET_H
+#define PXR_VANILLA_PXR_BASE_TF_DENSEHASHSET_H
+
+#include "Tf/denseHashSet.h"
+
+#endif

@@ -1,0 +1,4 @@
+module GeomUtil {
+  umbrella header "GeomUtil/GeomUtil.h"
+  export *
+}

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_SORTEDIDS_H
+#define PXR_VANILLA_PXR_IMAGING_HD_SORTEDIDS_H
+
+#include "Hd/sortedIds.h"
+
+#endif

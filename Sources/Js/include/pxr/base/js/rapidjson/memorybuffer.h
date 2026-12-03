@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_MEMORYBUFFER_H
+#define PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_MEMORYBUFFER_H
+
+#include "Js/rapidjson/memorybuffer.h"
+
+#endif

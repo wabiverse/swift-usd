@@ -12,10 +12,10 @@
 #include "Tf/pyResultConversions.h"
 #include "Tf/pyUtils.h"
 
-#include <boost/python/class.hpp>
-#include <boost/python/dict.hpp>
-#include <boost/python/return_by_value.hpp>
-#include <boost/python/return_value_policy.hpp>
+#include <pxr/external/boost/python/class.hpp>
+#include <pxr/external/boost/python/dict.hpp>
+#include <pxr/external/boost/python/return_by_value.hpp>
+#include <pxr/external/boost/python/return_value_policy.hpp>
 
 #include <string>
 

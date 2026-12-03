@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_GF_MULTIINTERVAL_H
+#define PXR_VANILLA_PXR_BASE_GF_MULTIINTERVAL_H
+
+#include "Gf/multiInterval.h"
+
+#endif

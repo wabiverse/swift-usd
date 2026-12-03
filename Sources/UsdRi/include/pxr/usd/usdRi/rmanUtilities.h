@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDRI_RMANUTILITIES_H
+#define PXR_VANILLA_PXR_USD_USDRI_RMANUTILITIES_H
+
+#include "UsdRi/rmanUtilities.h"
+
+#endif

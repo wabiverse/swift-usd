@@ -145,7 +145,7 @@ public:
 
 PXR_NAMESPACE_CLOSE_SCOPE
 
-void __retain__ZN3Pixar9TfRefBaseE(Pixar::TfRefBase * _Nonnull x);
-void __release__ZN3Pixar9TfRefBaseE(Pixar::TfRefBase * _Nonnull x);
+void __retain__ZN3Pixar9TfRefBaseE(PXR_NS::TfRefBase * _Nonnull x);
+void __release__ZN3Pixar9TfRefBaseE(PXR_NS::TfRefBase * _Nonnull x);
 
 #endif // PXR_BASE_TF_REF_BASE_H

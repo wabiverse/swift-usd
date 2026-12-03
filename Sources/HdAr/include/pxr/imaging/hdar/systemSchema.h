@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HDAR_SYSTEMSCHEMA_H
+#define PXR_VANILLA_PXR_IMAGING_HDAR_SYSTEMSCHEMA_H
+
+#include "HdAr/systemSchema.h"
+
+#endif

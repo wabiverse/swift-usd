@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_VT_ARRAYEDITBUILDER_H
+#define PXR_VANILLA_PXR_BASE_VT_ARRAYEDITBUILDER_H
+
+#include "Vt/arrayEditBuilder.h"
+
+#endif

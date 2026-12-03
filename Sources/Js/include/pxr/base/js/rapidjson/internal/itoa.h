@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_INTERNAL_ITOA_H
+#define PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_INTERNAL_ITOA_H
+
+#include "Js/rapidjson/internal/itoa.h"
+
+#endif

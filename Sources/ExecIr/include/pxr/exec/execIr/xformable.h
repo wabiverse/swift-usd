@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EXECIR_XFORMABLE_H
+#define PXR_VANILLA_PXR_EXEC_EXECIR_XFORMABLE_H
+
+#include "ExecIr/xformable.h"
+
+#endif

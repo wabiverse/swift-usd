@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_INTERNAL_IEEE754_H
+#define PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_INTERNAL_IEEE754_H
+
+#include "Js/rapidjson/internal/ieee754.h"
+
+#endif

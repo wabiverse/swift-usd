@@ -1,0 +1,4 @@
+module UsdPmc {
+  umbrella header "UsdPmc/UsdPmc.h"
+  export *
+}

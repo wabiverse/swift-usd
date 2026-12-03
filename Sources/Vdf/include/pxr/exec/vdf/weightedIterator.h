@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_VDF_WEIGHTEDITERATOR_H
+#define PXR_VANILLA_PXR_EXEC_VDF_WEIGHTEDITERATOR_H
+
+#include "Vdf/weightedIterator.h"
+
+#endif

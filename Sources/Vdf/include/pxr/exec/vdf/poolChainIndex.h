@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_VDF_POOLCHAININDEX_H
+#define PXR_VANILLA_PXR_EXEC_VDF_POOLCHAININDEX_H
+
+#include "Vdf/poolChainIndex.h"
+
+#endif

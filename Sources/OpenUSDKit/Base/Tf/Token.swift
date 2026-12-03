@@ -95,9 +95,10 @@ extension Overlay
     Tf.Token(value)
   }
   
+  /// the token's text, owned by the token registry for as long as the token lives.
   public static func GetTokenText(_ value: Tf.Token) -> UnsafePointer<CChar>
   {
-    String(value.GetString()).withCString { $0 }
+    value.__GetTextUnsafe()
   }
 }
 #endif

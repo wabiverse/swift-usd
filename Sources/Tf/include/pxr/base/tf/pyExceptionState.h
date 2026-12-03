@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_PYEXCEPTIONSTATE_H
+#define PXR_VANILLA_PXR_BASE_TF_PYEXCEPTIONSTATE_H
+
+#include "Tf/pyExceptionState.h"
+
+#endif

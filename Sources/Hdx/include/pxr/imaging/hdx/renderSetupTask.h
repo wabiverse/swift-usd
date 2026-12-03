@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HDX_RENDERSETUPTASK_H
+#define PXR_VANILLA_PXR_IMAGING_HDX_RENDERSETUPTASK_H
+
+#include "Hdx/renderSetupTask.h"
+
+#endif

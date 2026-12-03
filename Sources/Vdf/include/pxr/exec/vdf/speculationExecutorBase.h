@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_VDF_SPECULATIONEXECUTORBASE_H
+#define PXR_VANILLA_PXR_EXEC_VDF_SPECULATIONEXECUTORBASE_H
+
+#include "Vdf/speculationExecutorBase.h"
+
+#endif

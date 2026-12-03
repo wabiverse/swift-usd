@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EF_DEPENDENCYCACHE_H
+#define PXR_VANILLA_PXR_EXEC_EF_DEPENDENCYCACHE_H
+
+#include "Ef/dependencyCache.h"
+
+#endif

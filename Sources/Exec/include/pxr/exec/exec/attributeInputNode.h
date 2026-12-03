@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EXEC_ATTRIBUTEINPUTNODE_H
+#define PXR_VANILLA_PXR_EXEC_EXEC_ATTRIBUTEINPUTNODE_H
+
+#include "Exec/attributeInputNode.h"
+
+#endif

@@ -14,8 +14,8 @@
 
 namespace Overlay
 {
-  Pixar::VtValue GetValue(Pixar::HgiGL *hgi)
+  PXR_NS::VtValue GetValue(PXR_NS::HgiGL *hgi)
   {
-    return Pixar::VtValue(static_cast<Pixar::Hgi*>(hgi));
+    return PXR_NS::VtValue(static_cast<PXR_NS::Hgi*>(hgi));
   }
 }

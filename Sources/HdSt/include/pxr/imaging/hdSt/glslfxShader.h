@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HDST_GLSLFXSHADER_H
+#define PXR_VANILLA_PXR_IMAGING_HDST_GLSLFXSHADER_H
+
+#include "HdSt/glslfxShader.h"
+
+#endif

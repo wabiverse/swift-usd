@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_EXPIRYNOTIFIER_H
+#define PXR_VANILLA_PXR_BASE_TF_EXPIRYNOTIFIER_H
+
+#include "Tf/expiryNotifier.h"
+
+#endif

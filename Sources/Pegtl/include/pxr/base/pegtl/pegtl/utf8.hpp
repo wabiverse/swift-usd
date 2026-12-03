@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_UTF8_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_UTF8_HPP
+
+#include "Pegtl/utf8.hpp"
+
+#endif

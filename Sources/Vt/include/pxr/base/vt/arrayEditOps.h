@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_VT_ARRAYEDITOPS_H
+#define PXR_VANILLA_PXR_BASE_VT_ARRAYEDITOPS_H
+
+#include "Vt/arrayEditOps.h"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDLOD_HEURISTICQUERY_H
+#define PXR_VANILLA_PXR_USD_USDLOD_HEURISTICQUERY_H
+
+#include "UsdLod/heuristicQuery.h"
+
+#endif

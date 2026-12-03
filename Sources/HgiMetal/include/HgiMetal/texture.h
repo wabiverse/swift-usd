@@ -51,8 +51,13 @@ protected:
 
     HGIMETAL_API
     HgiMetalTexture(HgiMetal *hgi,
+                    HgiTextureDesc const & desc);
+
+    // wraps an existing mtltexture instead of allocating one
+    HGIMETAL_API
+    HgiMetalTexture(HgiMetal *hgi,
                     HgiTextureDesc const & desc,
-                    uint64_t rawResource = 0);
+                    uint64_t rawResource);
     
     HGIMETAL_API
     HgiMetalTexture(HgiMetal *hgi,

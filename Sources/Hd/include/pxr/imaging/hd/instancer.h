@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_INSTANCER_H
+#define PXR_VANILLA_PXR_IMAGING_HD_INSTANCER_H
+
+#include "Hd/instancer.h"
+
+#endif

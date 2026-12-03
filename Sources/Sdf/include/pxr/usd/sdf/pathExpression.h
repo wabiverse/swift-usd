@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_SDF_PATHEXPRESSION_H
+#define PXR_VANILLA_PXR_USD_SDF_PATHEXPRESSION_H
+
+#include "Sdf/pathExpression.h"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USD_CLIPSETDEFINITION_H
+#define PXR_VANILLA_PXR_USD_USD_CLIPSETDEFINITION_H
+
+#include "Usd/clipSetDefinition.h"
+
+#endif

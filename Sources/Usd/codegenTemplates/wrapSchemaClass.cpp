@@ -39,7 +39,7 @@
 #include "Tf/pyUtils.h"
 #include "Tf/wrapTypeHelpers.h"
 
-#include <boost/python.hpp>
+#include <pxr/external/boost/python.hpp>
 
 #include <string>
 

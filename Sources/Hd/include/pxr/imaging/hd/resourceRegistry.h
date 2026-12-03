@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_RESOURCEREGISTRY_H
+#define PXR_VANILLA_PXR_IMAGING_HD_RESOURCEREGISTRY_H
+
+#include "Hd/resourceRegistry.h"
+
+#endif

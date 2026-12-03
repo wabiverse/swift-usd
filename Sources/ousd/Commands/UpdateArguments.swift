@@ -20,6 +20,12 @@ struct UpdateArguments: ParsableArguments
     help: "The version of OpenUSD to migrate to.")
   var usdVersion: String?
 
+  /// The git url of the OpenUSD repository to migrate from.
+  @Option(
+    name: .customLong("url"),
+    help: "The git url of the OpenUSD repository to migrate from, a fork or a custom build.")
+  var url: String = "https://github.com/PixarAnimationStudios/OpenUSD.git"
+
   /// The directory containing the package to update.
   @Option(
     name: [.customShort("d"), .customLong("directory")],

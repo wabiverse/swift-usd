@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDUTILS_STITCHCLIPS_H
+#define PXR_VANILLA_PXR_USD_USDUTILS_STITCHCLIPS_H
+
+#include "UsdUtils/stitchClips.h"
+
+#endif

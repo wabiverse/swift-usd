@@ -42,6 +42,17 @@ public extension Hydra
     public var rightTopFar = Pixar.GfVec3d()
     public var scaleViewport = 1.0
 
+    /// The orthographic height framed per unit of `distance` while the
+    /// orbit view is orthographic, so zooming the distance zooms the view.
+    /// If `nil` (the default), the camera keeps its own lens.
+    public var orthographicFraming: Double?
+
+    /// Whether `leftBottomNear` and `rightTopFar` hold a window.
+    public var hasOrthographicWindow: Bool
+    {
+      rightTopFar[0] > leftBottomNear[0] && rightTopFar[1] > leftBottomNear[1]
+    }
+
     /// Explicit near-clip override, in world units.
     /// If `nil` (the default), fits the near plane
     /// to the loaded stage bounds instead.

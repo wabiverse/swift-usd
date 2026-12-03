@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HIO_IMAGEREGISTRY_H
+#define PXR_VANILLA_PXR_IMAGING_HIO_IMAGEREGISTRY_H
+
+#include "Hio/imageRegistry.h"
+
+#endif

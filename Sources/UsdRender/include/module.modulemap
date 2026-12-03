@@ -1,0 +1,4 @@
+module UsdRender {
+  umbrella header "UsdRender/UsdRender.h"
+  export *
+}

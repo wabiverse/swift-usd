@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_PRIMORIGINSCHEMA_H
+#define PXR_VANILLA_PXR_IMAGING_HD_PRIMORIGINSCHEMA_H
+
+#include "Hd/primOriginSchema.h"
+
+#endif

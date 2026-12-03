@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDPROFILES_TOKENS_H
+#define PXR_VANILLA_PXR_USD_USDPROFILES_TOKENS_H
+
+#include "UsdProfiles/tokens.h"
+
+#endif

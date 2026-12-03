@@ -1,0 +1,4 @@
+module HdStorm {
+  umbrella header "HdStorm/HdStorm.h"
+  export *
+}

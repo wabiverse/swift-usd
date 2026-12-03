@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_CRLF_EOL_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_CRLF_EOL_HPP
+
+#include "Pegtl/internal/crlf_eol.hpp"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HDST_COMMANDBUFFER_H
+#define PXR_VANILLA_PXR_IMAGING_HDST_COMMANDBUFFER_H
+
+#include "HdSt/commandBuffer.h"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USD_GENERATEDSCHEMA_MODULE_H
+#define PXR_VANILLA_PXR_USD_USD_GENERATEDSCHEMA_MODULE_H
+
+#include "Usd/generatedSchema.module.h"
+
+#endif

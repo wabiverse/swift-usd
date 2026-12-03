@@ -14,6 +14,7 @@
   import UsdImagingGL
 #else
   import OpenUSD
+  import OpenUSDKitOverlay
 #endif
 
 public typealias UsdImagingGLEngine = Pixar.UsdImagingGLEngine
@@ -165,27 +166,25 @@ public extension UsdImagingGL.Engine
     """)
   }
   
-  // todo(furbytm): expose GetAovRenderBuffer(_:) in apple/SwiftUsd.
-  // mutating func aovRenderBuffer(_ aovName: Hd.AovTokens) -> Pixar.HdRenderBuffer
-  // {
-  //   GetAovRenderBuffer(aovName.token)
-  // }
+  /// the texture of the `aovName` render buffer, nil when hydra renders no such aov.
+  func aovRenderBuffer(_ aovName: Hd.AovTokens) -> Pixar.HgiTextureHandle?
+  {
+    let texture = OpenUSDKitAovRenderBufferTexture(self, aovName.token)
+    return Bool(texture) ? texture : nil
+  }
   
   mutating func setSelectionColor(_ color: Pixar.GfVec4f)
   {
     SetSelectionColor(color)
   }
 
-  // apple/swiftusd does not expose the id -> path decode yet,
-  // so model scoped outlining falls back to the single-prim
-  // selection instead.
+  /// Maps an id-AOV primId back to its scene path, the same stateless decode
+  /// swift-usd's own engine does.
   mutating func decodePrimPath(primId: Int32, instanceId: Int32) -> Sdf.Path?
   {
-    Msg.logger.log(level: .warning, """
-      UsdImagingGL.Engine.decodePrimPath(primId:instanceId:) is not yet implemented for apple/SwiftUsd.
-    """)
-    
-    return nil
+    var path = Sdf.Path()
+    let ok = DecodeIntersection(primId, instanceId, &path, nil, nil, nil)
+    return (ok && !path.IsEmpty()) ? path : nil
   }
 
   mutating func render(rootPrim: Usd.Prim, params: UsdImagingGL.RenderParams)
@@ -225,6 +224,22 @@ public extension UsdImagingGL.Engine
     GetAovTexture(aovName.token)
   }
   #endif
+}
+
+public extension UsdImagingGL.Engine
+{
+  /// Every render delegate plugin hydra has registered, by plugin id and display name.
+  static func rendererPlugins() -> [(id: Tf.Token, name: String)]
+  {
+    let ids = GetRendererPlugins()
+    return (0 ..< Int(ids.size())).map { (ids[$0], String(GetRendererDisplayName(ids[$0]))) }
+  }
+
+  /// The plugin id of the render delegate this engine draws with.
+  var currentRendererId: Tf.Token
+  {
+    GetCurrentRendererId()
+  }
 }
 
 #if !canImport(UsdImagingGL)

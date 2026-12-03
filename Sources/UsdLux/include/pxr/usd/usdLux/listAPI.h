@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDLUX_LISTAPI_H
+#define PXR_VANILLA_PXR_USD_USDLUX_LISTAPI_H
+
+#include "UsdLux/listAPI.h"
+
+#endif

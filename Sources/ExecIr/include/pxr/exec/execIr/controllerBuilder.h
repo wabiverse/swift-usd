@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EXECIR_CONTROLLERBUILDER_H
+#define PXR_VANILLA_PXR_EXEC_EXECIR_CONTROLLERBUILDER_H
+
+#include "ExecIr/controllerBuilder.h"
+
+#endif

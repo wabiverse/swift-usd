@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_VDF_EXECUTORINVALIDATOR_H
+#define PXR_VANILLA_PXR_EXEC_VDF_EXECUTORINVALIDATOR_H
+
+#include "Vdf/executorInvalidator.h"
+
+#endif

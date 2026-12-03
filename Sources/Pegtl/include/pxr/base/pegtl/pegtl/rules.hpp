@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_RULES_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_RULES_HPP
+
+#include "Pegtl/rules.hpp"
+
+#endif

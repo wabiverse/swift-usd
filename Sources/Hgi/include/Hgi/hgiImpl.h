@@ -393,11 +393,11 @@ public:
 
 PXR_NAMESPACE_CLOSE_SCOPE
 
-inline void HgiRetain(Pixar::Hgi * _Nonnull x) {
-    Pixar::Tf_SharedPtrRetainReleaseHelper<Pixar::Hgi>::Retain(x);
+inline void HgiRetain(PXR_NS::Hgi * _Nonnull x) {
+    PXR_NS::Tf_SharedPtrRetainReleaseHelper<PXR_NS::Hgi>::Retain(x);
 }
-inline void HgiRelease(Pixar::Hgi * _Nonnull x) {
-    Pixar::Tf_SharedPtrRetainReleaseHelper<Pixar::Hgi>::Release(x);
+inline void HgiRelease(PXR_NS::Hgi * _Nonnull x) {
+    PXR_NS::Tf_SharedPtrRetainReleaseHelper<PXR_NS::Hgi>::Release(x);
 }
 
 #endif

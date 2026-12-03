@@ -191,8 +191,8 @@ under a scope named Error.
 // wrapOofError.cpp
 #include "Tf/pyEnum.h"
 
-#include <boost/python/class.hpp>
-#include <boost/python/scope.hpp>
+#include <pxr/external/boost/python/class.hpp>
+#include <pxr/external/boost/python/scope.hpp>
 
 using namespace boost::python;
 

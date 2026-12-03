@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EF_LEAFNODEINDEXER_H
+#define PXR_VANILLA_PXR_EXEC_EF_LEAFNODEINDEXER_H
+
+#include "Ef/leafNodeIndexer.h"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_SCENEDELEGATE_H
+#define PXR_VANILLA_PXR_IMAGING_HD_SCENEDELEGATE_H
+
+#include "Hd/sceneDelegate.h"
+
+#endif

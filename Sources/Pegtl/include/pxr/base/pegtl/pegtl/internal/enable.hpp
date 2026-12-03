@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_ENABLE_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_ENABLE_HPP
+
+#include "Pegtl/internal/enable.hpp"
+
+#endif

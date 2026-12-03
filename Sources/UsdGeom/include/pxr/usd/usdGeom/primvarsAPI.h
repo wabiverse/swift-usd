@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDGEOM_PRIMVARSAPI_H
+#define PXR_VANILLA_PXR_USD_USDGEOM_PRIMVARSAPI_H
+
+#include "UsdGeom/primvarsAPI.h"
+
+#endif

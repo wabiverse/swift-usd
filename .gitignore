@@ -6,3 +6,10 @@
 .swiftpm
 target
 .index-build
+DerivedData/
+xcuserdata/
+*.xcuserstate
+__pycache__/
+*.pyc
+*.swp
+.idea/

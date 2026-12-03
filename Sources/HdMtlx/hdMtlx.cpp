@@ -28,11 +28,11 @@
 
 #include "UsdMtlx/utils.h"
 
-#include <MaterialX/MXCoreDocument.h>
-#include <MaterialX/MXCoreNode.h>
-#include <MaterialX/MXFormatEnviron.h>
-#include <MaterialX/MXFormatUtil.h>
-#include <MaterialX/MXFormatXmlIo.h>
+#include <MaterialXCore/Document.h>
+#include <MaterialXCore/Node.h>
+#include <MaterialXFormat/Environ.h>
+#include <MaterialXFormat/Util.h>
+#include <MaterialXFormat/XmlIo.h>
 
 #include <regex>
 

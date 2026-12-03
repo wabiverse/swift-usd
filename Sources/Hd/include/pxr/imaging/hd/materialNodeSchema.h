@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_MATERIALNODESCHEMA_H
+#define PXR_VANILLA_PXR_IMAGING_HD_MATERIALNODESCHEMA_H
+
+#include "Hd/materialNodeSchema.h"
+
+#endif

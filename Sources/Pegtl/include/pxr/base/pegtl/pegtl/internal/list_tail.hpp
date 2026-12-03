@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_LIST_TAIL_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_LIST_TAIL_HPP
+
+#include "Pegtl/internal/list_tail.hpp"
+
+#endif

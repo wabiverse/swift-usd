@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_VDF_VECTORIMPL_DISPATCH_H
+#define PXR_VANILLA_PXR_EXEC_VDF_VECTORIMPL_DISPATCH_H
+
+#include "Vdf/vectorImpl_Dispatch.h"
+
+#endif

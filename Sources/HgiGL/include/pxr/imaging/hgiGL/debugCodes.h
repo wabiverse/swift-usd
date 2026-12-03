@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HGIGL_DEBUGCODES_H
+#define PXR_VANILLA_PXR_IMAGING_HGIGL_DEBUGCODES_H
+
+#include "HgiGL/debugCodes.h"
+
+#endif

@@ -8,7 +8,7 @@
 #define PXR_USD_PCP_PY_UTILS_H
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/dict.hpp"
+#include "pxr/external/boost/python/dict.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #include "pxr/pxrns.h"

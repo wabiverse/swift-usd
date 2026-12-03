@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDLUX_GEOMETRYLIGHT_H
+#define PXR_VANILLA_PXR_USD_USDLUX_GEOMETRYLIGHT_H
+
+#include "UsdLux/geometryLight.h"
+
+#endif

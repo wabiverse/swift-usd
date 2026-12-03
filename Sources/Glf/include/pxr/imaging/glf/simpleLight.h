@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_GLF_SIMPLELIGHT_H
+#define PXR_VANILLA_PXR_IMAGING_GLF_SIMPLELIGHT_H
+
+#include "Glf/simpleLight.h"
+
+#endif

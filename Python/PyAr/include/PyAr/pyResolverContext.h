@@ -28,7 +28,7 @@
 /// Macros for creating Python bindings for objects used with
 /// ArResolverContext.
 
-#include <boost/python/implicit.hpp>
+#include <pxr/external/boost/python/implicit.hpp>
 
 #include <Ar/resolverContext.h>
 #include <pxr/pxrns.h>

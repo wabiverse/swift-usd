@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TRACE_EVENTCONTAINER_H
+#define PXR_VANILLA_PXR_BASE_TRACE_EVENTCONTAINER_H
+
+#include "Trace/eventContainer.h"
+
+#endif

@@ -9,7 +9,7 @@
 #include "Tf/makePyConstructor.h"
 #include "Tf/pyPtrHelpers.h"
 
-#include <boost/python/class.hpp>
+#include <pxr/external/boost/python/class.hpp>
 
 using namespace boost::python;
 

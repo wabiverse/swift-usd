@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EXECUSD_CACHEVIEW_H
+#define PXR_VANILLA_PXR_EXEC_EXECUSD_CACHEVIEW_H
+
+#include "ExecUsd/cacheView.h"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_SYSTEMMESSAGES_H
+#define PXR_VANILLA_PXR_IMAGING_HD_SYSTEMMESSAGES_H
+
+#include "Hd/systemMessages.h"
+
+#endif

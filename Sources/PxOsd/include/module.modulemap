@@ -1,0 +1,4 @@
+module PxOsd {
+  umbrella header "PxOsd/PxOsd.h"
+  export *
+}

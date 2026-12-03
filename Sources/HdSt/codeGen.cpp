@@ -54,7 +54,7 @@
     defined(OPENSUBDIV_HAS_METAL)
 
 #define HDST_CODEGEN_HAS_MSL
-#include <OpenSubdiv/OSDSurfaceMTLPatchShaderSource.h>
+#include <opensubdiv/osd/mtlPatchShaderSource.h>
 
 #endif
 
@@ -63,7 +63,7 @@
     defined(OPENSUBDIV_HAS_OPENGL)
 
 #define HDST_CODEGEN_HAS_GLSL
-#include <OpenSubdiv/OSDSurfaceGLSLPatchShaderSource.h>
+#include <opensubdiv/osd/glslPatchShaderSource.h>
 
 #endif
 

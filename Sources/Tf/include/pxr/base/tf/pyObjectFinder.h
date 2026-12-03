@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_PYOBJECTFINDER_H
+#define PXR_VANILLA_PXR_BASE_TF_PYOBJECTFINDER_H
+
+#include "Tf/pyObjectFinder.h"
+
+#endif

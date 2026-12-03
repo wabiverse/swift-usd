@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TRACE_DATABUFFER_H
+#define PXR_VANILLA_PXR_BASE_TRACE_DATABUFFER_H
+
+#include "Trace/dataBuffer.h"
+
+#endif

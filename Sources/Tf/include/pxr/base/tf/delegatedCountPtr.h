@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_DELEGATEDCOUNTPTR_H
+#define PXR_VANILLA_PXR_BASE_TF_DELEGATEDCOUNTPTR_H
+
+#include "Tf/delegatedCountPtr.h"
+
+#endif

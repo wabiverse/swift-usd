@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDGEOM_GENERATEDSCHEMA_MODULE_H
+#define PXR_VANILLA_PXR_USD_USDGEOM_GENERATEDSCHEMA_MODULE_H
+
+#include "UsdGeom/generatedSchema.module.h"
+
+#endif

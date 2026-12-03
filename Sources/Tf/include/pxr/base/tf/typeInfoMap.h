@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_TYPEINFOMAP_H
+#define PXR_VANILLA_PXR_BASE_TF_TYPEINFOMAP_H
+
+#include "Tf/typeInfoMap.h"
+
+#endif

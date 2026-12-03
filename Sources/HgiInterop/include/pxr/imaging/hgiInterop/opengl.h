@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HGIINTEROP_OPENGL_H
+#define PXR_VANILLA_PXR_IMAGING_HGIINTEROP_OPENGL_H
+
+#include "HgiInterop/opengl.h"
+
+#endif

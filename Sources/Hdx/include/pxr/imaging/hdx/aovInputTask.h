@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HDX_AOVINPUTTASK_H
+#define PXR_VANILLA_PXR_IMAGING_HDX_AOVINPUTTASK_H
+
+#include "Hdx/aovInputTask.h"
+
+#endif

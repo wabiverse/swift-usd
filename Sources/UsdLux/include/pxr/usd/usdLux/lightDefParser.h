@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDLUX_LIGHTDEFPARSER_H
+#define PXR_VANILLA_PXR_USD_USDLUX_LIGHTDEFPARSER_H
+
+#include "UsdLux/lightDefParser.h"
+
+#endif

@@ -12,7 +12,7 @@
 #include "Usd/stage.h"
 #include "Tf/diagnostic.h"
 
-#include <MaterialX/MXFormatXmlIo.h>
+#include <MaterialXFormat/XmlIo.h>
 
 namespace mx = MaterialX;
 

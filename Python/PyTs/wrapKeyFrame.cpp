@@ -21,7 +21,7 @@
 #include "pxr/pxrns.h"
 
 #include <boost/function.hpp>
-#include <boost/python.hpp>
+#include <pxr/external/boost/python.hpp>
 #include <vector>
 
 PXR_NAMESPACE_USING_DIRECTIVE

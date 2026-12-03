@@ -28,8 +28,8 @@
 #include "Ar/pyResolverContext.h"
 #include "Tf/pyUtils.h"
 
-#include <boost/python/class.hpp>
-#include <boost/python/return_value_policy.hpp>
+#include <pxr/external/boost/python/class.hpp>
+#include <pxr/external/boost/python/return_value_policy.hpp>
 
 #include <string>
 

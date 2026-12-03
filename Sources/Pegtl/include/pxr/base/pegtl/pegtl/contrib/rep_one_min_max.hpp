@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_REP_ONE_MIN_MAX_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_REP_ONE_MIN_MAX_HPP
+
+#include "Pegtl/contrib/rep_one_min_max.hpp"
+
+#endif

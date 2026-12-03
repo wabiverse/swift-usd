@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EF_LOFTEDOUTPUTSET_H
+#define PXR_VANILLA_PXR_EXEC_EF_LOFTEDOUTPUTSET_H
+
+#include "Ef/loftedOutputSet.h"
+
+#endif

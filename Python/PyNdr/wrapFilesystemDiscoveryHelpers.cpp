@@ -10,9 +10,9 @@
 #include "Tf/weakPtr.h"
 #include "pxr/pxrns.h"
 
-#include <boost/python.hpp>
-#include <boost/python/def.hpp>
-#include <boost/python/tuple.hpp>
+#include <pxr/external/boost/python.hpp>
+#include <pxr/external/boost/python/def.hpp>
+#include <pxr/external/boost/python/tuple.hpp>
 
 using namespace boost::python;
 

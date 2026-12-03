@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_POSITION_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_POSITION_HPP
+
+#include "Pegtl/position.hpp"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_TO_STRING_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_TO_STRING_HPP
+
+#include "Pegtl/contrib/to_string.hpp"
+
+#endif

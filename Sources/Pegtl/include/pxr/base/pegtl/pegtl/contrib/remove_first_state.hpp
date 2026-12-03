@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_REMOVE_FIRST_STATE_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_REMOVE_FIRST_STATE_HPP
+
+#include "Pegtl/contrib/remove_first_state.hpp"
+
+#endif

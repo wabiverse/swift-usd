@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_ICU_UTF32_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_ICU_UTF32_HPP
+
+#include "Pegtl/contrib/icu/utf32.hpp"
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EXEC_VALUEEXTRACTOR_H
+#define PXR_VANILLA_PXR_EXEC_EXEC_VALUEEXTRACTOR_H
+
+#include "Exec/valueExtractor.h"
+
+#endif

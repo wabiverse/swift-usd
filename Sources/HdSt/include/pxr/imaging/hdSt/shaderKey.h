@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HDST_SHADERKEY_H
+#define PXR_VANILLA_PXR_IMAGING_HDST_SHADERKEY_H
+
+#include "HdSt/shaderKey.h"
+
+#endif

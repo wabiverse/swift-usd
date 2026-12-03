@@ -21,11 +21,11 @@
 /// count of 1 (the reference transferred to Swift), then returns the raw
 /// pointer directly. `HgiGLRetain`/`HgiGLRelease` (called by Swift's ARC via
 /// `SWIFT_SHARED_REFERENCE`) adjust that count and drop the `shared_ptr`
-/// once it reaches 0, so Swift can hold the bare `Pixar::HgiGL` - with real
+/// once it reaches 0, so Swift can hold the bare `PXR_NS::HgiGL` - with real
 /// reference-counted lifetime - directly from `HgiGL::CreateHgi()`.
 namespace Overlay
 {
-  Pixar::VtValue GetValue(Pixar::HgiGL *hgi);
+  PXR_NS::VtValue GetValue(PXR_NS::HgiGL *hgi);
 }
 
 #endif // SWIFTUSD_SWIFTOVERLAY_HGI_GL_OVERLAY_H

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HGIMETAL_BLITCMDS_H
+#define PXR_VANILLA_PXR_IMAGING_HGIMETAL_BLITCMDS_H
+
+#include "HgiMetal/blitCmds.h"
+
+#endif

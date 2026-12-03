@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_IMPLICITSURFACE_H
+#define PXR_VANILLA_PXR_IMAGING_HD_IMPLICITSURFACE_H
+
+#include "Hd/implicitSurface.h"
+
+#endif

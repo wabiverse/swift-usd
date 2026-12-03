@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EXECUSD_VALUEKEY_H
+#define PXR_VANILLA_PXR_EXEC_EXECUSD_VALUEKEY_H
+
+#include "ExecUsd/valueKey.h"
+
+#endif

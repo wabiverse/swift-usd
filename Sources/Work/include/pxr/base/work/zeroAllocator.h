@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_WORK_ZEROALLOCATOR_H
+#define PXR_VANILLA_PXR_BASE_WORK_ZEROALLOCATOR_H
+
+#include "Work/zeroAllocator.h"
+
+#endif

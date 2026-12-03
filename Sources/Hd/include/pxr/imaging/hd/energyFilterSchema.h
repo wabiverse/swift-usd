@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_ENERGYFILTERSCHEMA_H
+#define PXR_VANILLA_PXR_IMAGING_HD_ENERGYFILTERSCHEMA_H
+
+#include "Hd/energyFilterSchema.h"
+
+#endif

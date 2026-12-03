@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_RENDERPASSSCHEMA_H
+#define PXR_VANILLA_PXR_IMAGING_HD_RENDERPASSSCHEMA_H
+
+#include "Hd/renderPassSchema.h"
+
+#endif

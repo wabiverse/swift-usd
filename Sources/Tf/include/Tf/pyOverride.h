@@ -13,10 +13,10 @@
 #include "Tf/pyObjWrapper.h"
 
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/override.hpp"
+#include "pxr/external/boost/python/override.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/type.hpp"
+#include "pxr/external/boost/python/type.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #if PXR_PYTHON_SUPPORT_ENABLED

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HD_RETAINEDDATASOURCE_H
+#define PXR_VANILLA_PXR_IMAGING_HD_RETAINEDDATASOURCE_H
+
+#include "Hd/retainedDataSource.h"
+
+#endif

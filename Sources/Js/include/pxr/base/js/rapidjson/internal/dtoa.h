@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_INTERNAL_DTOA_H
+#define PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_INTERNAL_DTOA_H
+
+#include "Js/rapidjson/internal/dtoa.h"
+
+#endif

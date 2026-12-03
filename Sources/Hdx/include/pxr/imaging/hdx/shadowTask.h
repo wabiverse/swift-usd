@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HDX_SHADOWTASK_H
+#define PXR_VANILLA_PXR_IMAGING_HDX_SHADOWTASK_H
+
+#include "Hdx/shadowTask.h"
+
+#endif

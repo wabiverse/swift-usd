@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDVOL_FIELDBASE_H
+#define PXR_VANILLA_PXR_USD_USDVOL_FIELDBASE_H
+
+#include "UsdVol/fieldBase.h"
+
+#endif

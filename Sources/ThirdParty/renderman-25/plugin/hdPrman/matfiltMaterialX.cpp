@@ -41,14 +41,14 @@
 #include "Hd/tokens.h"
 #include "pxr/imaging/hdMtlx/hdMtlx.h"
 
-#include <MaterialX/MXCoreDocument.h>
-#include <MaterialX/MXCoreNode.h>
-#include <MaterialX/MXFormatUtil.h>
-#include <MaterialX/MXFormatXmlIo.h>
-#include <MaterialX/MXGenOslShaderGenerator.h>
-#include <MaterialX/MXGenShader.h>
-#include <MaterialX/MXGenShaderUtil.h>
-#include <MaterialX/MXRenderUtil.h>
+#include <MaterialXCore/Document.h>
+#include <MaterialXCore/Node.h>
+#include <MaterialXFormat/Util.h>
+#include <MaterialXFormat/XmlIo.h>
+#include <MaterialXGenOsl/OslShaderGenerator.h>
+#include <MaterialXGenShader/Shader.h>
+#include <MaterialXGenShader/Util.h>
+#include <MaterialXRender/Util.h>
 
 #if PXR_OSL_SUPPORT_ENABLED
 #  include <OSL/oslcomp.h>

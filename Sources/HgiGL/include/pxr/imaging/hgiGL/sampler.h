@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HGIGL_SAMPLER_H
+#define PXR_VANILLA_PXR_IMAGING_HGIGL_SAMPLER_H
+
+#include "HgiGL/sampler.h"
+
+#endif

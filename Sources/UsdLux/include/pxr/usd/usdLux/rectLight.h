@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDLUX_RECTLIGHT_H
+#define PXR_VANILLA_PXR_USD_USDLUX_RECTLIGHT_H
+
+#include "UsdLux/rectLight.h"
+
+#endif

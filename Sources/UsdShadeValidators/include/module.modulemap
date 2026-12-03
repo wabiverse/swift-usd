@@ -1,0 +1,4 @@
+module UsdShadeValidators {
+  umbrella header "UsdShadeValidators/UsdShadeValidators.h"
+  export *
+}

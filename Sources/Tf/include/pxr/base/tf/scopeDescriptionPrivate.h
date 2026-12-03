@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_SCOPEDESCRIPTIONPRIVATE_H
+#define PXR_VANILLA_PXR_BASE_TF_SCOPEDESCRIPTIONPRIVATE_H
+
+#include "Tf/scopeDescriptionPrivate.h"
+
+#endif

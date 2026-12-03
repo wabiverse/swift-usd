@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDVOL_PARTICLEFIELD_H
+#define PXR_VANILLA_PXR_USD_USDVOL_PARTICLEFIELD_H
+
+#include "UsdVol/particleField.h"
+
+#endif

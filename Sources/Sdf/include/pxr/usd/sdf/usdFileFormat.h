@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_SDF_USDFILEFORMAT_H
+#define PXR_VANILLA_PXR_USD_SDF_USDFILEFORMAT_H
+
+#include "Sdf/usdFileFormat.h"
+
+#endif

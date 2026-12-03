@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_PXRDOUBLECONVERSION_FAST_DTOA_H
+#define PXR_VANILLA_PXR_BASE_TF_PXRDOUBLECONVERSION_FAST_DTOA_H
+
+#include "Tf/pxrDoubleConversion/fast-dtoa.h"
+
+#endif

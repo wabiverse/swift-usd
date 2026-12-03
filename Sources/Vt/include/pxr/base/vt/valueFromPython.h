@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_VT_VALUEFROMPYTHON_H
+#define PXR_VANILLA_PXR_BASE_VT_VALUEFROMPYTHON_H
+
+#include "Vt/valueFromPython.h"
+
+#endif

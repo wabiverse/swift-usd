@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDPMC_USDPMCENCODER_H
+#define PXR_VANILLA_PXR_USD_USDPMC_USDPMCENCODER_H
+
+#include "UsdPmc/usdPmcEncoder.h"
+
+#endif

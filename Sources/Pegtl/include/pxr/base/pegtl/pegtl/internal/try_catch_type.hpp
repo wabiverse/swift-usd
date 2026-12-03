@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_TRY_CATCH_TYPE_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_TRY_CATCH_TYPE_HPP
+
+#include "Pegtl/internal/try_catch_type.hpp"
+
+#endif

@@ -987,11 +987,11 @@ private:
 
 PXR_NAMESPACE_CLOSE_SCOPE
 
-inline void UsdImagingGLEngineRetain(Pixar::UsdImagingGLEngine* _Nonnull x) {
-    Pixar::Tf_SharedPtrRetainReleaseHelper<Pixar::UsdImagingGLEngine>::Retain(x);
+inline void UsdImagingGLEngineRetain(PXR_NS::UsdImagingGLEngine* _Nonnull x) {
+    PXR_NS::Tf_SharedPtrRetainReleaseHelper<PXR_NS::UsdImagingGLEngine>::Retain(x);
 }
-inline void UsdImagingGLEngineRelease(Pixar::UsdImagingGLEngine* _Nonnull x) {
-    Pixar::Tf_SharedPtrRetainReleaseHelper<Pixar::UsdImagingGLEngine>::Release(x);
+inline void UsdImagingGLEngineRelease(PXR_NS::UsdImagingGLEngine* _Nonnull x) {
+    PXR_NS::Tf_SharedPtrRetainReleaseHelper<PXR_NS::UsdImagingGLEngine>::Release(x);
 }
 
 #endif // PXR_USD_IMAGING_USD_IMAGING_GL_ENGINE_H

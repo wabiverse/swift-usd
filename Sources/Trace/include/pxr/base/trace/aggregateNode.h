@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TRACE_AGGREGATENODE_H
+#define PXR_VANILLA_PXR_BASE_TRACE_AGGREGATENODE_H
+
+#include "Trace/aggregateNode.h"
+
+#endif

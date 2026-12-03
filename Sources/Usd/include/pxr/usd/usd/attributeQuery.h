@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USD_ATTRIBUTEQUERY_H
+#define PXR_VANILLA_PXR_USD_USD_ATTRIBUTEQUERY_H
+
+#include "Usd/attributeQuery.h"
+
+#endif

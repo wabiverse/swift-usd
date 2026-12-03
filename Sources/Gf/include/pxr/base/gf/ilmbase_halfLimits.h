@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_GF_ILMBASE_HALFLIMITS_H
+#define PXR_VANILLA_PXR_BASE_GF_ILMBASE_HALFLIMITS_H
+
+#include "Gf/ilmbase_halfLimits.h"
+
+#endif

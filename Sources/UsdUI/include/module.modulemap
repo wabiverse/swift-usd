@@ -1,0 +1,4 @@
+module UsdUI {
+  umbrella header "UsdUI/UsdUI.h"
+  export *
+}

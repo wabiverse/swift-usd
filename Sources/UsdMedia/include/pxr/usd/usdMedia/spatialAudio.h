@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_USDMEDIA_SPATIALAUDIO_H
+#define PXR_VANILLA_PXR_USD_USDMEDIA_SPATIALAUDIO_H
+
+#include "UsdMedia/spatialAudio.h"
+
+#endif

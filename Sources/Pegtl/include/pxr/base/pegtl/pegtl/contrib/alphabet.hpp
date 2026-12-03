@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_ALPHABET_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_ALPHABET_HPP
+
+#include "Pegtl/contrib/alphabet.hpp"
+
+#endif

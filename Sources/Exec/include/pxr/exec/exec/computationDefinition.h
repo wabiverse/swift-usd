@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_EXEC_EXEC_COMPUTATIONDEFINITION_H
+#define PXR_VANILLA_PXR_EXEC_EXEC_COMPUTATIONDEFINITION_H
+
+#include "Exec/computationDefinition.h"
+
+#endif

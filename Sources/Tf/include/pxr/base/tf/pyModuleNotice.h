@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_PYMODULENOTICE_H
+#define PXR_VANILLA_PXR_BASE_TF_PYMODULENOTICE_H
+
+#include "Tf/pyModuleNotice.h"
+
+#endif

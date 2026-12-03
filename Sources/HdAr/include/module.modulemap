@@ -1,0 +1,4 @@
+module HdAr {
+  umbrella header "HdAr/HdAr.h"
+  export *
+}

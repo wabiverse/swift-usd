@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_INTERNAL_DIYFP_H
+#define PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_INTERNAL_DIYFP_H
+
+#include "Js/rapidjson/internal/diyfp.h"
+
+#endif

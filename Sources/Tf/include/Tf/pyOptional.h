@@ -13,16 +13,16 @@
 
 #include "Tf/pyUtils.h"
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/converter/from_python.hpp"
+#include "pxr/external/boost/python/converter/from_python.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/extract.hpp"
+#include "pxr/external/boost/python/extract.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/to_python_converter.hpp"
+#include "pxr/external/boost/python/to_python_converter.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 #if PXR_PYTHON_SUPPORT_ENABLED
-#include "boost/python/to_python_value.hpp"
+#include "pxr/external/boost/python/to_python_value.hpp"
 #endif // PXR_PYTHON_SUPPORT_ENABLED
 
 #include <optional>

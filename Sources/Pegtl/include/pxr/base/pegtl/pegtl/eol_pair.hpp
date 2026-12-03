@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_EOL_PAIR_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_EOL_PAIR_HPP
+
+#include "Pegtl/eol_pair.hpp"
+
+#endif

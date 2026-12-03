@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_WORK_WORKTBB_IMPL_H
+#define PXR_VANILLA_PXR_BASE_WORK_WORKTBB_IMPL_H
+
+#include "Work/implTBB.h"
+
+#endif

@@ -23,7 +23,7 @@
 //
 // GENERATED FILE.  DO NOT EDIT.
 #include "{{ libraryPath }}/tokens.h"
-#include <boost/python/class.hpp>
+#include <pxr/external/boost/python/class.hpp>
 
 {
   % if useExportAPI %

@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_PARSE_HPP
+#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_PARSE_HPP
+
+#include "Pegtl/parse.hpp"
+
+#endif

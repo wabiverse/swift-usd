@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HGIMETAL_CAPABILITIES_H
+#define PXR_VANILLA_PXR_IMAGING_HGIMETAL_CAPABILITIES_H
+
+#include "HgiMetal/capabilities.h"
+
+#endif

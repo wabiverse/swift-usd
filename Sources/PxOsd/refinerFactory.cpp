@@ -12,7 +12,7 @@
 #include "PxOsd/tokens.h"
 #include "Tf/diagnostic.h"
 
-#include <OpenSubdiv/OSDAdaptiveTopologyRefinerFactory.h>
+#include <opensubdiv/far/topologyRefinerFactory.h>
 
 PXR_NAMESPACE_OPEN_SCOPE
 

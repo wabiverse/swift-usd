@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_TF_INSTANTIATESINGLETON_H
+#define PXR_VANILLA_PXR_BASE_TF_INSTANTIATESINGLETON_H
+
+#include "Tf/instantiateSingleton.h"
+
+#endif

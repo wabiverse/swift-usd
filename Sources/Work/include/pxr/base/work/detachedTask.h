@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_BASE_WORK_DETACHEDTASK_H
+#define PXR_VANILLA_PXR_BASE_WORK_DETACHEDTASK_H
+
+#include "Work/detachedTask.h"
+
+#endif

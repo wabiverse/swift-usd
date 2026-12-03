@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_IMAGING_HDST_FIELD_H
+#define PXR_VANILLA_PXR_IMAGING_HDST_FIELD_H
+
+#include "HdSt/field.h"
+
+#endif

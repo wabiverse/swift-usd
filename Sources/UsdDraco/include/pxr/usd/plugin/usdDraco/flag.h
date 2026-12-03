@@ -1,0 +1,6 @@
+#ifndef PXR_VANILLA_PXR_USD_PLUGIN_USDDRACO_FLAG_H
+#define PXR_VANILLA_PXR_USD_PLUGIN_USDDRACO_FLAG_H
+
+#include "UsdDraco/flag.h"
+
+#endif
