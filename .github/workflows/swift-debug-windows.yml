@@ -1,13 +1,14 @@
 name: Run Tests (Microsoft Windows)
 
-on: [push]
+on: [push, workflow_dispatch]
 
 jobs:
   build:
     name: Swift ${{ matrix.swift }} on ${{ matrix.os }}
     strategy:
       matrix:
-        os: [windows-latest]
+        # windows-latest has visual studio 2026, whose c++ library needs clang 22 and swift 6.4 still has 21
+        os: [windows-2022]
         swift: ["6.3.2"]
     runs-on: ${{ matrix.os }}
     steps:
