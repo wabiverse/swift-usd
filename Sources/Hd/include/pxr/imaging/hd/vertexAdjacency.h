@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HD_VERTEXADJACENCY_H
-#define PXR_VANILLA_PXR_IMAGING_HD_VERTEXADJACENCY_H
-
-#include "Hd/vertexAdjacency.h"
-
-#endif

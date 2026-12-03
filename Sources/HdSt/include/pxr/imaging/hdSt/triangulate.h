@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDST_TRIANGULATE_H
-#define PXR_VANILLA_PXR_IMAGING_HDST_TRIANGULATE_H
-
-#include "HdSt/triangulate.h"
-
-#endif

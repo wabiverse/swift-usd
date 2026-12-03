@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TF_PYCALLCONTEXT_H
-#define PXR_VANILLA_PXR_BASE_TF_PYCALLCONTEXT_H
-
-#include "Tf/pyCallContext.h"
-
-#endif

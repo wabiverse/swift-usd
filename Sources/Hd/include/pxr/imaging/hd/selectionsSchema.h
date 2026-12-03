@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HD_SELECTIONSSCHEMA_H
-#define PXR_VANILLA_PXR_IMAGING_HD_SELECTIONSSCHEMA_H
-
-#include "Hd/selectionsSchema.h"
-
-#endif

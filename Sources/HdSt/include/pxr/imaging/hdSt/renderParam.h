@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDST_RENDERPARAM_H
-#define PXR_VANILLA_PXR_IMAGING_HDST_RENDERPARAM_H
-
-#include "HdSt/renderParam.h"
-
-#endif

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDST_GLCONVERSIONS_H
-#define PXR_VANILLA_PXR_IMAGING_HDST_GLCONVERSIONS_H
-
-#include "HdSt/glConversions.h"
-
-#endif

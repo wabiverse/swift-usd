@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HIO_DICTIONARY_H
-#define PXR_VANILLA_PXR_IMAGING_HIO_DICTIONARY_H
-
-#include "Hio/dictionary.h"
-
-#endif

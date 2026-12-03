@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_EXEC_INPUTRECOMPILATIONTASK_H
-#define PXR_VANILLA_PXR_EXEC_EXEC_INPUTRECOMPILATIONTASK_H
-
-#include "Exec/inputRecompilationTask.h"
-
-#endif

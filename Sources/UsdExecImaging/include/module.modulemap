@@ -1,4 +1,0 @@
-module UsdExecImaging {
-  umbrella header "UsdExecImaging/UsdExecImaging.h"
-  export *
-}

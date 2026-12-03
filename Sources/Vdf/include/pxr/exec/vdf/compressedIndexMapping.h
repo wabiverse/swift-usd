@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_VDF_COMPRESSEDINDEXMAPPING_H
-#define PXR_VANILLA_PXR_EXEC_VDF_COMPRESSEDINDEXMAPPING_H
-
-#include "Vdf/compressedIndexMapping.h"
-
-#endif

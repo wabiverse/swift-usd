@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDX_SELECTIONTASK_H
-#define PXR_VANILLA_PXR_IMAGING_HDX_SELECTIONTASK_H
-
-#include "Hdx/selectionTask.h"
-
-#endif

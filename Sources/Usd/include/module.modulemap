@@ -1,4 +1,0 @@
-module Usd {
-  umbrella header "Usd/Usd.h"
-  export *
-}

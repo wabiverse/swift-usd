@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_PCP_STRENGTHORDERING_H
-#define PXR_VANILLA_PXR_USD_PCP_STRENGTHORDERING_H
-
-#include "Pcp/strengthOrdering.h"
-
-#endif

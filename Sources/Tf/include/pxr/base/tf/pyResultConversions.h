@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TF_PYRESULTCONVERSIONS_H
-#define PXR_VANILLA_PXR_BASE_TF_PYRESULTCONVERSIONS_H
-
-#include "Tf/pyResultConversions.h"
-
-#endif

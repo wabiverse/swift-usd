@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDSKEL_BINDINGAPI_H
-#define PXR_VANILLA_PXR_USD_USDSKEL_BINDINGAPI_H
-
-#include "UsdSkel/bindingAPI.h"
-
-#endif

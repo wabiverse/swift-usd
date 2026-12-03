@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HGI_ATTACHMENTDESC_H
-#define PXR_VANILLA_PXR_IMAGING_HGI_ATTACHMENTDESC_H
-
-#include "Hgi/attachmentDesc.h"
-
-#endif

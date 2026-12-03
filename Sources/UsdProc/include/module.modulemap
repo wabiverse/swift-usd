@@ -1,4 +1,0 @@
-module UsdProc {
-  umbrella header "UsdProc/UsdProc.h"
-  export *
-}

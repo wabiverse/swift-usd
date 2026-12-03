@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TF_PXRDOUBLECONVERSION_BIGNUM_H
-#define PXR_VANILLA_PXR_BASE_TF_PXRDOUBLECONVERSION_BIGNUM_H
-
-#include "Tf/pxrDoubleConversion/bignum.h"
-
-#endif

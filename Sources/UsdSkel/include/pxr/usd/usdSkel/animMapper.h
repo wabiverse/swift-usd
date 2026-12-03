@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDSKEL_ANIMMAPPER_H
-#define PXR_VANILLA_PXR_USD_USDSKEL_ANIMMAPPER_H
-
-#include "UsdSkel/animMapper.h"
-
-#endif

@@ -1,4 +1,0 @@
-module CameraUtil {
-  umbrella header "CameraUtil/CameraUtil.h"
-  export *
-}

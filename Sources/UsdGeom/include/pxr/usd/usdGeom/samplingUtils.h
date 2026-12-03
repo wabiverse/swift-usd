@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDGEOM_SAMPLINGUTILS_H
-#define PXR_VANILLA_PXR_USD_USDGEOM_SAMPLINGUTILS_H
-
-#include "UsdGeom/samplingUtils.h"
-
-#endif

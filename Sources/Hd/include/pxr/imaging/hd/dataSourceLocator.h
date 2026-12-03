@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HD_DATASOURCELOCATOR_H
-#define PXR_VANILLA_PXR_IMAGING_HD_DATASOURCELOCATOR_H
-
-#include "Hd/dataSourceLocator.h"
-
-#endif

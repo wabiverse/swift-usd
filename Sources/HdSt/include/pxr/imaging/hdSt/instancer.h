@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDST_INSTANCER_H
-#define PXR_VANILLA_PXR_IMAGING_HDST_INSTANCER_H
-
-#include "HdSt/instancer.h"
-
-#endif

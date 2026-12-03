@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_PLUGIN_USDABC_API_H
-#define PXR_VANILLA_PXR_USD_PLUGIN_USDABC_API_H
-
-#include "UsdAbc/api.h"
-
-#endif

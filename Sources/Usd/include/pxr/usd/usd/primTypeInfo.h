@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USD_PRIMTYPEINFO_H
-#define PXR_VANILLA_PXR_USD_USD_PRIMTYPEINFO_H
-
-#include "Usd/primTypeInfo.h"
-
-#endif

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HD_CAMERASCHEMA_H
-#define PXR_VANILLA_PXR_IMAGING_HD_CAMERASCHEMA_H
-
-#include "Hd/cameraSchema.h"
-
-#endif

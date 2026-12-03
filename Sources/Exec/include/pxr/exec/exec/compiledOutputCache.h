@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_EXEC_COMPILEDOUTPUTCACHE_H
-#define PXR_VANILLA_PXR_EXEC_EXEC_COMPILEDOUTPUTCACHE_H
-
-#include "Exec/compiledOutputCache.h"
-
-#endif

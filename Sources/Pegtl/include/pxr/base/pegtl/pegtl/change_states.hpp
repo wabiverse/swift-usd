@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CHANGE_STATES_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CHANGE_STATES_HPP
-
-#include "Pegtl/change_states.hpp"
-
-#endif

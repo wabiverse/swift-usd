@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_SDF_PYMAPEDITPROXY_H
-#define PXR_VANILLA_PXR_USD_SDF_PYMAPEDITPROXY_H
-
-#include "Sdf/pyMapEditProxy.h"
-
-#endif

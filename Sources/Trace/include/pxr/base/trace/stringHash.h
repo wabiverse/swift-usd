@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TRACE_STRINGHASH_H
-#define PXR_VANILLA_PXR_BASE_TRACE_STRINGHASH_H
-
-#include "Trace/stringHash.h"
-
-#endif

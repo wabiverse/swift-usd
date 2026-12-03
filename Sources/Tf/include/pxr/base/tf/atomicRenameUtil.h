@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TF_ATOMICRENAMEUTIL_H
-#define PXR_VANILLA_PXR_BASE_TF_ATOMICRENAMEUTIL_H
-
-#include "Tf/atomicRenameUtil.h"
-
-#endif

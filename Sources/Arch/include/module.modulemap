@@ -1,4 +1,0 @@
-module Arch {
-  umbrella header "Arch/Arch.h"
-  export *
-}

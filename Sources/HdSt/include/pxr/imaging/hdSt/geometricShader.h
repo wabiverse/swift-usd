@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDST_GEOMETRICSHADER_H
-#define PXR_VANILLA_PXR_IMAGING_HDST_GEOMETRICSHADER_H
-
-#include "HdSt/geometricShader.h"
-
-#endif

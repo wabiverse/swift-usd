@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_VDF_MASKREGISTRY_H
-#define PXR_VANILLA_PXR_EXEC_VDF_MASKREGISTRY_H
-
-#include "Vdf/maskRegistry.h"
-
-#endif

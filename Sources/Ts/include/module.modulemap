@@ -1,4 +1,0 @@
-module Ts {
-  umbrella header "Ts/Ts.h"
-  export *
-}

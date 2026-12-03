@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TF_PYANNOTATEDBOOLRESULT_H
-#define PXR_VANILLA_PXR_BASE_TF_PYANNOTATEDBOOLRESULT_H
-
-#include "Tf/pyAnnotatedBoolResult.h"
-
-#endif

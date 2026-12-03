@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_CAMERAUTIL_FRAMING_H
-#define PXR_VANILLA_PXR_IMAGING_CAMERAUTIL_FRAMING_H
-
-#include "CameraUtil/framing.h"
-
-#endif

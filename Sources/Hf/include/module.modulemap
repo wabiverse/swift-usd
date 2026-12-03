@@ -1,4 +1,0 @@
-module Hf {
-  umbrella header "Hf/Hf.h"
-  export *
-}

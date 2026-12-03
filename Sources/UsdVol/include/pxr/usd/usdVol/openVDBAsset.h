@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDVOL_OPENVDBASSET_H
-#define PXR_VANILLA_PXR_USD_USDVOL_OPENVDBASSET_H
-
-#include "UsdVol/openVDBAsset.h"
-
-#endif

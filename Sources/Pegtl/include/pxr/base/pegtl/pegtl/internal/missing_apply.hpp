@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_MISSING_APPLY_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_MISSING_APPLY_HPP
-
-#include "Pegtl/internal/missing_apply.hpp"
-
-#endif

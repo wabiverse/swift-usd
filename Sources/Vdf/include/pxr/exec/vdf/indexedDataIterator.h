@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_VDF_INDEXEDDATAITERATOR_H
-#define PXR_VANILLA_PXR_EXEC_VDF_INDEXEDDATAITERATOR_H
-
-#include "Vdf/indexedDataIterator.h"
-
-#endif

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDLUX_DISKLIGHT_H
-#define PXR_VANILLA_PXR_USD_USDLUX_DISKLIGHT_H
-
-#include "UsdLux/diskLight.h"
-
-#endif

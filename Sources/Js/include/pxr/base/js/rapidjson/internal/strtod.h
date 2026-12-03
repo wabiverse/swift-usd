@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_INTERNAL_STRTOD_H
-#define PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_INTERNAL_STRTOD_H
-
-#include "Js/rapidjson/internal/strtod.h"
-
-#endif

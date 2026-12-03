@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HGI_SHADERGENERATOR_H
-#define PXR_VANILLA_PXR_IMAGING_HGI_SHADERGENERATOR_H
-
-#include "Hgi/shaderGenerator.h"
-
-#endif

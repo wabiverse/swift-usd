@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HD_SCENEINDEXUTIL_H
-#define PXR_VANILLA_PXR_IMAGING_HD_SCENEINDEXUTIL_H
-
-#include "Hd/sceneIndexUtil.h"
-
-#endif

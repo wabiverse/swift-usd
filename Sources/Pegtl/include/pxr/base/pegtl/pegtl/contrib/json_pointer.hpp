@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_JSON_POINTER_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_JSON_POINTER_HPP
-
-#include "Pegtl/contrib/json_pointer.hpp"
-
-#endif

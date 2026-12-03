@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_EXEC_SYSTEMDIAGNOSTICS_H
-#define PXR_VANILLA_PXR_EXEC_EXEC_SYSTEMDIAGNOSTICS_H
-
-#include "Exec/systemDiagnostics.h"
-
-#endif

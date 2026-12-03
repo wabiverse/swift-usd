@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_VDF_INDEXEDWEIGHTS_H
-#define PXR_VANILLA_PXR_EXEC_VDF_INDEXEDWEIGHTS_H
-
-#include "Vdf/indexedWeights.h"
-
-#endif

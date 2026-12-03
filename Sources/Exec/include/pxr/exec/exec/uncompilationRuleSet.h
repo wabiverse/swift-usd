@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_EXEC_UNCOMPILATIONRULESET_H
-#define PXR_VANILLA_PXR_EXEC_EXEC_UNCOMPILATIONRULESET_H
-
-#include "Exec/uncompilationRuleSet.h"
-
-#endif

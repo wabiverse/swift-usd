@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_EXEC_CALLBACKNODE_H
-#define PXR_VANILLA_PXR_EXEC_EXEC_CALLBACKNODE_H
-
-#include "Exec/callbackNode.h"
-
-#endif

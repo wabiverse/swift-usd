@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_ARGV_INPUT_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_ARGV_INPUT_HPP
-
-#include "Pegtl/argv_input.hpp"
-
-#endif

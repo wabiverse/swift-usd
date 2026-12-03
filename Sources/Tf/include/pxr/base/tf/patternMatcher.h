@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TF_PATTERNMATCHER_H
-#define PXR_VANILLA_PXR_BASE_TF_PATTERNMATCHER_H
-
-#include "Tf/patternMatcher.h"
-
-#endif

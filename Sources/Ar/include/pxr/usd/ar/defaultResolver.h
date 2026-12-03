@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_AR_DEFAULTRESOLVER_H
-#define PXR_VANILLA_PXR_USD_AR_DEFAULTRESOLVER_H
-
-#include "Ar/defaultResolver.h"
-
-#endif

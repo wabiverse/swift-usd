@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDLUX_MESHLIGHTAPI_H
-#define PXR_VANILLA_PXR_USD_USDLUX_MESHLIGHTAPI_H
-
-#include "UsdLux/meshLightAPI.h"
-
-#endif

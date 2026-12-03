@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USDIMAGING_USDIMAGING_TOKENS_H
-#define PXR_VANILLA_PXR_USDIMAGING_USDIMAGING_TOKENS_H
-
-#include "UsdImaging/tokens.h"
-
-#endif

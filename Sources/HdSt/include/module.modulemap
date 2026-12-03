@@ -1,4 +1,0 @@
-module HdSt {
-  umbrella header "HdSt/HdSt.h"
-  export *
-}

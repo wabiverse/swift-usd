@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDSEMANTICS_LABELSAPI_H
-#define PXR_VANILLA_PXR_USD_USDSEMANTICS_LABELSAPI_H
-
-#include "UsdSemantics/labelsAPI.h"
-
-#endif

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_EXEC_UNCOMPILATIONTABLE_H
-#define PXR_VANILLA_PXR_EXEC_EXEC_UNCOMPILATIONTABLE_H
-
-#include "Exec/uncompilationTable.h"
-
-#endif

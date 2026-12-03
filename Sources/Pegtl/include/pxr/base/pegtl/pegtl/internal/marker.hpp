@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_MARKER_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_MARKER_HPP
-
-#include "Pegtl/internal/marker.hpp"
-
-#endif

@@ -1,4 +1,0 @@
-module HgiMetal {
-  umbrella header "HgiMetal/HgiMetal.h"
-  export *
-}

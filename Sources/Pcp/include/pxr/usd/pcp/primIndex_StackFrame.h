@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_PCP_PRIMINDEX_STACKFRAME_H
-#define PXR_VANILLA_PXR_USD_PCP_PRIMINDEX_STACKFRAME_H
-
-#include "Pcp/primIndex_StackFrame.h"
-
-#endif

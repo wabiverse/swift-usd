@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDSHADE_UDIMUTILS_H
-#define PXR_VANILLA_PXR_USD_USDSHADE_UDIMUTILS_H
-
-#include "UsdShade/udimUtils.h"
-
-#endif

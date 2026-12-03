@@ -1,4 +1,0 @@
-module HdGp {
-  umbrella header "HdGp/HdGp.h"
-  export *
-}

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HIOOPENVDB_UTILS_H
-#define PXR_VANILLA_PXR_IMAGING_HIOOPENVDB_UTILS_H
-
-#include "HioOpenVDB/utils.h"
-
-#endif

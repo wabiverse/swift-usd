@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_CONTROL_ACTION_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_CONTROL_ACTION_HPP
-
-#include "Pegtl/contrib/control_action.hpp"
-
-#endif

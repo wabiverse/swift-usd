@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDSEMANTICS_LABELSQUERY_H
-#define PXR_VANILLA_PXR_USD_USDSEMANTICS_LABELSQUERY_H
-
-#include "UsdSemantics/labelsQuery.h"
-
-#endif

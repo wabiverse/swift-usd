@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDST_BASISCURVES_H
-#define PXR_VANILLA_PXR_IMAGING_HDST_BASISCURVES_H
-
-#include "HdSt/basisCurves.h"
-
-#endif

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HGI_GRAPHICSCMDSDESC_H
-#define PXR_VANILLA_PXR_IMAGING_HGI_GRAPHICSCMDSDESC_H
-
-#include "Hgi/graphicsCmdsDesc.h"
-
-#endif

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_SDF_PSEUDOROOTSPEC_H
-#define PXR_VANILLA_PXR_USD_SDF_PSEUDOROOTSPEC_H
-
-#include "Sdf/pseudoRootSpec.h"
-
-#endif

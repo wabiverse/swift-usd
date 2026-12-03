@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_UTF16_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_UTF16_HPP
-
-#include "Pegtl/contrib/utf16.hpp"
-
-#endif

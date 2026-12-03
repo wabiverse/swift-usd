@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_VDF_PARALLELTASKWAITLIST_H
-#define PXR_VANILLA_PXR_EXEC_VDF_PARALLELTASKWAITLIST_H
-
-#include "Vdf/parallelTaskWaitlist.h"
-
-#endif

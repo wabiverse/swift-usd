@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDLOD_DISTANCEHEURISTIC_H
-#define PXR_VANILLA_PXR_USD_USDLOD_DISTANCEHEURISTIC_H
-
-#include "UsdLod/distanceHeuristic.h"
-
-#endif

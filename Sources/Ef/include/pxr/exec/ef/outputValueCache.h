@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_EF_OUTPUTVALUECACHE_H
-#define PXR_VANILLA_PXR_EXEC_EF_OUTPUTVALUECACHE_H
-
-#include "Ef/outputValueCache.h"
-
-#endif

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_CURSORSTREAMWRAPPER_H
-#define PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_CURSORSTREAMWRAPPER_H
-
-#include "Js/rapidjson/cursorstreamwrapper.h"
-
-#endif

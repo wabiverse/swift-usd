@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_DISABLE_ACTION_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_DISABLE_ACTION_HPP
-
-#include "Pegtl/disable_action.hpp"
-
-#endif

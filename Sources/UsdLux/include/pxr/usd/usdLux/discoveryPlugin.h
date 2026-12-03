@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDLUX_DISCOVERYPLUGIN_H
-#define PXR_VANILLA_PXR_USD_USDLUX_DISCOVERYPLUGIN_H
-
-#include "UsdLux/discoveryPlugin.h"
-
-#endif

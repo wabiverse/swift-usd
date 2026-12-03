@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDGEOM_BBOXCACHE_H
-#define PXR_VANILLA_PXR_USD_USDGEOM_BBOXCACHE_H
-
-#include "UsdGeom/bboxCache.h"
-
-#endif

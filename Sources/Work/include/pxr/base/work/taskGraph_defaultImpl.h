@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_WORK_TASKGRAPH_DEFAULTIMPL_H
-#define PXR_VANILLA_PXR_BASE_WORK_TASKGRAPH_DEFAULTIMPL_H
-
-#include "Work/taskGraph_defaultImpl.h"
-
-#endif

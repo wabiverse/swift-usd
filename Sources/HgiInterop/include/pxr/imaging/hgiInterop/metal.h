@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HGIINTEROP_METAL_H
-#define PXR_VANILLA_PXR_IMAGING_HGIINTEROP_METAL_H
-
-#include "HgiInterop/metal.h"
-
-#endif

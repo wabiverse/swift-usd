@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_GARCH_KHRPLATFORM_H
-#define PXR_VANILLA_PXR_IMAGING_GARCH_KHRPLATFORM_H
-
-#include "Garch/khrplatform.h"
-
-#endif

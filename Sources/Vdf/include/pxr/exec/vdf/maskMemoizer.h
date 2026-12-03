@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_VDF_MASKMEMOIZER_H
-#define PXR_VANILLA_PXR_EXEC_VDF_MASKMEMOIZER_H
-
-#include "Vdf/maskMemoizer.h"
-
-#endif

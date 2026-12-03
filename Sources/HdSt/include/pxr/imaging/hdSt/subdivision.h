@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDST_SUBDIVISION_H
-#define PXR_VANILLA_PXR_IMAGING_HDST_SUBDIVISION_H
-
-#include "HdSt/subdivision.h"
-
-#endif

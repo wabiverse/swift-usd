@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HGIINTEROP_API_H
-#define PXR_VANILLA_PXR_IMAGING_HGIINTEROP_API_H
-
-#include "HgiInterop/api.h"
-
-#endif

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDPHYSICS_DISTANCEJOINT_H
-#define PXR_VANILLA_PXR_USD_USDPHYSICS_DISTANCEJOINT_H
-
-#include "UsdPhysics/distanceJoint.h"
-
-#endif

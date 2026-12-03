@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_ENABLE_CONTROL_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_ENABLE_CONTROL_HPP
-
-#include "Pegtl/internal/enable_control.hpp"
-
-#endif

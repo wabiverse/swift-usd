@@ -1,4 +1,0 @@
-module Vdf {
-  umbrella header "Vdf/Vdf.h"
-  export *
-}

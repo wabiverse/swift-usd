@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_SDF_RELATIONSHIPSPEC_H
-#define PXR_VANILLA_PXR_USD_SDF_RELATIONSHIPSPEC_H
-
-#include "Sdf/relationshipSpec.h"
-
-#endif

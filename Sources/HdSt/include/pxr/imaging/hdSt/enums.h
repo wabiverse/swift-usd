@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDST_ENUMS_H
-#define PXR_VANILLA_PXR_IMAGING_HDST_ENUMS_H
-
-#include "HdSt/enums.h"
-
-#endif

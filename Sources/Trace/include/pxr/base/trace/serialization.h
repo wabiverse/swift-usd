@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TRACE_SERIALIZATION_H
-#define PXR_VANILLA_PXR_BASE_TRACE_SERIALIZATION_H
-
-#include "Trace/serialization.h"
-
-#endif

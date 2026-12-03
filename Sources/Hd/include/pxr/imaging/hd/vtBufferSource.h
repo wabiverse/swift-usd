@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HD_VTBUFFERSOURCE_H
-#define PXR_VANILLA_PXR_IMAGING_HD_VTBUFFERSOURCE_H
-
-#include "Hd/vtBufferSource.h"
-
-#endif

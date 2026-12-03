@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_VDF_PARALLELEXECUTORENGINE_H
-#define PXR_VANILLA_PXR_EXEC_VDF_PARALLELEXECUTORENGINE_H
-
-#include "Vdf/parallelExecutorEngine.h"
-
-#endif

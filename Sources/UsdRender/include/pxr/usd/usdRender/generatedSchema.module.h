@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDRENDER_GENERATEDSCHEMA_MODULE_H
-#define PXR_VANILLA_PXR_USD_USDRENDER_GENERATEDSCHEMA_MODULE_H
-
-#include "UsdRender/generatedSchema.module.h"
-
-#endif

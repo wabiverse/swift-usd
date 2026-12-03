@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDMTLX_GENERATEDSCHEMA_MODULE_H
-#define PXR_VANILLA_PXR_USD_USDMTLX_GENERATEDSCHEMA_MODULE_H
-
-#include "UsdMtlx/generatedSchema.module.h"
-
-#endif

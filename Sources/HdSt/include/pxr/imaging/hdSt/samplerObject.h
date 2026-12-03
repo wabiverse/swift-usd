@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDST_SAMPLEROBJECT_H
-#define PXR_VANILLA_PXR_IMAGING_HDST_SAMPLEROBJECT_H
-
-#include "HdSt/samplerObject.h"
-
-#endif

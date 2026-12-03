@@ -1,4 +1,0 @@
-module UsdSkelImaging {
-  umbrella header "UsdSkelImaging/UsdSkelImaging.h"
-  export *
-}

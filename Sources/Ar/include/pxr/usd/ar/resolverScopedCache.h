@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_AR_RESOLVERSCOPEDCACHE_H
-#define PXR_VANILLA_PXR_USD_AR_RESOLVERSCOPEDCACHE_H
-
-#include "Ar/resolverScopedCache.h"
-
-#endif

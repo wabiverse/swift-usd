@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_WORK_WORKTBB_DISPATCHER_IMPL_H
-#define PXR_VANILLA_PXR_BASE_WORK_WORKTBB_DISPATCHER_IMPL_H
-
-#include "Work/dispatcher_impl.h"
-
-#endif

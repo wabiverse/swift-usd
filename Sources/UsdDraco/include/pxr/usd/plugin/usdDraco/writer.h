@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_PLUGIN_USDDRACO_WRITER_H
-#define PXR_VANILLA_PXR_USD_PLUGIN_USDDRACO_WRITER_H
-
-#include "UsdDraco/writer.h"
-
-#endif

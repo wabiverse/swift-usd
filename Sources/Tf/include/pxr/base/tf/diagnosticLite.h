@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TF_DIAGNOSTICLITE_H
-#define PXR_VANILLA_PXR_BASE_TF_DIAGNOSTICLITE_H
-
-#include "Tf/diagnosticLite.h"
-
-#endif

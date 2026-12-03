@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDST_BUFFERUTILS_H
-#define PXR_VANILLA_PXR_IMAGING_HDST_BUFFERUTILS_H
-
-#include "HdSt/bufferUtils.h"
-
-#endif

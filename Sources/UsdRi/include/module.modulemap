@@ -1,4 +1,0 @@
-module UsdRi {
-  umbrella header "UsdRi/UsdRi.h"
-  export *
-}

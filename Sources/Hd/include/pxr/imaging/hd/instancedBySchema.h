@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HD_INSTANCEDBYSCHEMA_H
-#define PXR_VANILLA_PXR_IMAGING_HD_INSTANCEDBYSCHEMA_H
-
-#include "Hd/instancedBySchema.h"
-
-#endif

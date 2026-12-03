@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HD_VOLUMESCHEMA_H
-#define PXR_VANILLA_PXR_IMAGING_HD_VOLUMESCHEMA_H
-
-#include "Hd/volumeSchema.h"
-
-#endif

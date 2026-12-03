@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_PARSE_TREE_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_PARSE_TREE_HPP
-
-#include "Pegtl/contrib/parse_tree.hpp"
-
-#endif

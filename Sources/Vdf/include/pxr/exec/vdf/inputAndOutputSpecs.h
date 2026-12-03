@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_VDF_INPUTANDOUTPUTSPECS_H
-#define PXR_VANILLA_PXR_EXEC_VDF_INPUTANDOUTPUTSPECS_H
-
-#include "Vdf/inputAndOutputSpecs.h"
-
-#endif

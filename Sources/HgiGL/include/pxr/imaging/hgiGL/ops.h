@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HGIGL_OPS_H
-#define PXR_VANILLA_PXR_IMAGING_HGIGL_OPS_H
-
-#include "HgiGL/ops.h"
-
-#endif

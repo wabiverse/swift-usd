@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDGEOM_BASISCURVES_H
-#define PXR_VANILLA_PXR_USD_USDGEOM_BASISCURVES_H
-
-#include "UsdGeom/basisCurves.h"
-
-#endif

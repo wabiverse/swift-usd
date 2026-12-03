@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_SDF_ASSETPATHRESOLVER_H
-#define PXR_VANILLA_PXR_USD_SDF_ASSETPATHRESOLVER_H
-
-#include "Sdf/assetPathResolver.h"
-
-#endif

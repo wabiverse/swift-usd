@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDHYDRA_DISCOVERYPLUGIN_H
-#define PXR_VANILLA_PXR_USD_USDHYDRA_DISCOVERYPLUGIN_H
-
-#include "UsdHydra/discoveryPlugin.h"
-
-#endif

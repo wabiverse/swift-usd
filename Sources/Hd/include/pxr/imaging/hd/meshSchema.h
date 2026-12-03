@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HD_MESHSCHEMA_H
-#define PXR_VANILLA_PXR_IMAGING_HD_MESHSCHEMA_H
-
-#include "Hd/meshSchema.h"
-
-#endif

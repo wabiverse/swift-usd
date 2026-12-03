@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDLUX_VOLUMELIGHTAPI_H
-#define PXR_VANILLA_PXR_USD_USDLUX_VOLUMELIGHTAPI_H
-
-#include "UsdLux/volumeLightAPI.h"
-
-#endif

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HD_SPHERESCHEMA_H
-#define PXR_VANILLA_PXR_IMAGING_HD_SPHERESCHEMA_H
-
-#include "Hd/sphereSchema.h"
-
-#endif

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_EXEC_VALUEOVERRIDE_H
-#define PXR_VANILLA_PXR_EXEC_EXEC_VALUEOVERRIDE_H
-
-#include "Exec/valueOverride.h"
-
-#endif

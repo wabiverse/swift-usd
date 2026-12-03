@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_GARCH_GLAPI_H
-#define PXR_VANILLA_PXR_IMAGING_GARCH_GLAPI_H
-
-#include "Garch/glApi.h"
-
-#endif

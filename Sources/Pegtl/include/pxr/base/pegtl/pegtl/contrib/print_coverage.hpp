@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_PRINT_COVERAGE_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_PRINT_COVERAGE_HPP
-
-#include "Pegtl/contrib/print_coverage.hpp"
-
-#endif

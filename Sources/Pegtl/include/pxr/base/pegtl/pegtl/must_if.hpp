@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_MUST_IF_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_MUST_IF_HPP
-
-#include "Pegtl/must_if.hpp"
-
-#endif

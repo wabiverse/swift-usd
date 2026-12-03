@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HGIGL_SHADERPROGRAM_H
-#define PXR_VANILLA_PXR_IMAGING_HGIGL_SHADERPROGRAM_H
-
-#include "HgiGL/shaderProgram.h"
-
-#endif

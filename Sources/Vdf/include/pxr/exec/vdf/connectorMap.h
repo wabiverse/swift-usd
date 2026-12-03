@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_VDF_CONNECTORMAP_H
-#define PXR_VANILLA_PXR_EXEC_VDF_CONNECTORMAP_H
-
-#include "Vdf/connectorMap.h"
-
-#endif

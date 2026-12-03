@@ -1,4 +1,0 @@
-module HgiInterop {
-  umbrella header "HgiInterop/HgiInterop.h"
-  export *
-}

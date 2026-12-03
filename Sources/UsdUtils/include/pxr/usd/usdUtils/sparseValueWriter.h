@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDUTILS_SPARSEVALUEWRITER_H
-#define PXR_VANILLA_PXR_USD_USDUTILS_SPARSEVALUEWRITER_H
-
-#include "UsdUtils/sparseValueWriter.h"
-
-#endif

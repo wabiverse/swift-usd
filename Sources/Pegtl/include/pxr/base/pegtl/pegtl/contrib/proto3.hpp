@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_PROTO3_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_PROTO3_HPP
-
-#include "Pegtl/contrib/proto3.hpp"
-
-#endif

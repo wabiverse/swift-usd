@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TF_PXRTSLROBINMAP_ROBIN_GROWTH_POLICY_H
-#define PXR_VANILLA_PXR_BASE_TF_PXRTSLROBINMAP_ROBIN_GROWTH_POLICY_H
-
-#include "Tf/pxrTslRobinMap/robin_growth_policy.h"
-
-#endif

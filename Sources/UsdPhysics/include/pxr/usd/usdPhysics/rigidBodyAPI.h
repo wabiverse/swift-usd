@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDPHYSICS_RIGIDBODYAPI_H
-#define PXR_VANILLA_PXR_USD_USDPHYSICS_RIGIDBODYAPI_H
-
-#include "UsdPhysics/rigidBodyAPI.h"
-
-#endif

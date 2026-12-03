@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_SDF_PATHPATTERNPARSER_H
-#define PXR_VANILLA_PXR_USD_SDF_PATHPATTERNPARSER_H
-
-#include "Sdf/pathPatternParser.h"
-
-#endif

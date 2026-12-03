@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDSKEL_GENERATEDSCHEMA_MODULE_H
-#define PXR_VANILLA_PXR_USD_USDSKEL_GENERATEDSCHEMA_MODULE_H
-
-#include "UsdSkel/generatedSchema.module.h"
-
-#endif

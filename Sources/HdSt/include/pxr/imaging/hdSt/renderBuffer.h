@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDST_RENDERBUFFER_H
-#define PXR_VANILLA_PXR_IMAGING_HDST_RENDERBUFFER_H
-
-#include "HdSt/renderBuffer.h"
-
-#endif

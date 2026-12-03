@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_INPUT_PAIR_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_INPUT_PAIR_HPP
-
-#include "Pegtl/internal/input_pair.hpp"
-
-#endif

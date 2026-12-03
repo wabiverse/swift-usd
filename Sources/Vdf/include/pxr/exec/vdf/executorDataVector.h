@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_VDF_EXECUTORDATAVECTOR_H
-#define PXR_VANILLA_PXR_EXEC_VDF_EXECUTORDATAVECTOR_H
-
-#include "Vdf/executorDataVector.h"
-
-#endif

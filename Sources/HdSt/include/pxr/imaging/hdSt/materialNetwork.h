@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDST_MATERIALNETWORK_H
-#define PXR_VANILLA_PXR_IMAGING_HDST_MATERIALNETWORK_H
-
-#include "HdSt/materialNetwork.h"
-
-#endif

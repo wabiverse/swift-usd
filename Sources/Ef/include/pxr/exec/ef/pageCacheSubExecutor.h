@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_EF_PAGECACHESUBEXECUTOR_H
-#define PXR_VANILLA_PXR_EXEC_EF_PAGECACHESUBEXECUTOR_H
-
-#include "Ef/pageCacheSubExecutor.h"
-
-#endif

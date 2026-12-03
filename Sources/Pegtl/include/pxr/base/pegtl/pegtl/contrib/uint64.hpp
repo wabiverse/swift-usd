@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_UINT64_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_UINT64_HPP
-
-#include "Pegtl/contrib/uint64.hpp"
-
-#endif

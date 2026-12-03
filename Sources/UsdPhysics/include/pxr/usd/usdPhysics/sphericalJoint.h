@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDPHYSICS_SPHERICALJOINT_H
-#define PXR_VANILLA_PXR_USD_USDPHYSICS_SPHERICALJOINT_H
-
-#include "UsdPhysics/sphericalJoint.h"
-
-#endif

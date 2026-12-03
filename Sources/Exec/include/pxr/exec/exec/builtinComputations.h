@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_EXEC_BUILTINCOMPUTATIONS_H
-#define PXR_VANILLA_PXR_EXEC_EXEC_BUILTINCOMPUTATIONS_H
-
-#include "Exec/builtinComputations.h"
-
-#endif

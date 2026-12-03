@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDX_COLORCHANNELTASK_H
-#define PXR_VANILLA_PXR_IMAGING_HDX_COLORCHANNELTASK_H
-
-#include "Hdx/colorChannelTask.h"
-
-#endif

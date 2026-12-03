@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_FUNCTION_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_FUNCTION_HPP
-
-#include "Pegtl/contrib/function.hpp"
-
-#endif

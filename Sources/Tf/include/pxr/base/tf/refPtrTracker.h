@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TF_REFPTRTRACKER_H
-#define PXR_VANILLA_PXR_BASE_TF_REFPTRTRACKER_H
-
-#include "Tf/refPtrTracker.h"
-
-#endif

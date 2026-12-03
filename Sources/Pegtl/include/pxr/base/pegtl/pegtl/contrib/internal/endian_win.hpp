@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_INTERNAL_ENDIAN_WIN_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_INTERNAL_ENDIAN_WIN_HPP
-
-#include "Pegtl/contrib/internal/endian_win.hpp"
-
-#endif

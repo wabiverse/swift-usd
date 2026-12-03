@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDX_SKYDOMETASK_H
-#define PXR_VANILLA_PXR_IMAGING_HDX_SKYDOMETASK_H
-
-#include "Hdx/skydomeTask.h"
-
-#endif

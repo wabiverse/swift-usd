@@ -1,4 +1,0 @@
-module UsdHydra {
-  umbrella header "UsdHydra/UsdHydra.h"
-  export *
-}

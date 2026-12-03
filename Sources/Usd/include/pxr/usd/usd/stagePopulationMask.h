@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USD_STAGEPOPULATIONMASK_H
-#define PXR_VANILLA_PXR_USD_USD_STAGEPOPULATIONMASK_H
-
-#include "Usd/stagePopulationMask.h"
-
-#endif

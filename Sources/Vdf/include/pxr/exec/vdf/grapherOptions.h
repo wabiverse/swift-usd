@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_VDF_GRAPHEROPTIONS_H
-#define PXR_VANILLA_PXR_EXEC_VDF_GRAPHEROPTIONS_H
-
-#include "Vdf/grapherOptions.h"
-
-#endif

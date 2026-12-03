@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDPMC_USDPMCFILEFORMAT_H
-#define PXR_VANILLA_PXR_USD_USDPMC_USDPMCFILEFORMAT_H
-
-#include "UsdPmc/usdPmcFileFormat.h"
-
-#endif

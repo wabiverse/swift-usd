@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_IF_APPLY_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_IF_APPLY_HPP
-
-#include "Pegtl/internal/if_apply.hpp"
-
-#endif

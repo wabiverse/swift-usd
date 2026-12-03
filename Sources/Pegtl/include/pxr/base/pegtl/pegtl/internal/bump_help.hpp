@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_BUMP_HELP_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_BUMP_HELP_HPP
-
-#include "Pegtl/internal/bump_help.hpp"
-
-#endif

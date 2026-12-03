@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_VDF_MASKEDITERATOR_H
-#define PXR_VANILLA_PXR_EXEC_VDF_MASKEDITERATOR_H
-
-#include "Vdf/maskedIterator.h"
-
-#endif

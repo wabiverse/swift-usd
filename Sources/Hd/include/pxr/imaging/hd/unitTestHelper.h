@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HD_UNITTESTHELPER_H
-#define PXR_VANILLA_PXR_IMAGING_HD_UNITTESTHELPER_H
-
-#include "Hd/unitTestHelper.h"
-
-#endif

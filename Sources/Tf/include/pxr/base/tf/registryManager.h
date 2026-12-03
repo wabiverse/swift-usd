@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TF_REGISTRYMANAGER_H
-#define PXR_VANILLA_PXR_BASE_TF_REGISTRYMANAGER_H
-
-#include "Tf/registryManager.h"
-
-#endif

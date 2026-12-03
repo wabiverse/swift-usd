@@ -1,4 +1,0 @@
-module Pcp {
-  umbrella header "Pcp/Pcp.h"
-  export *
-}

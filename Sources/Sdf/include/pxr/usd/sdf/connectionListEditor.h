@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_SDF_CONNECTIONLISTEDITOR_H
-#define PXR_VANILLA_PXR_USD_SDF_CONNECTIONLISTEDITOR_H
-
-#include "Sdf/connectionListEditor.h"
-
-#endif

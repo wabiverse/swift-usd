@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TRACE_COLLECTIONNOTICE_H
-#define PXR_VANILLA_PXR_BASE_TRACE_COLLECTIONNOTICE_H
-
-#include "Trace/collectionNotice.h"
-
-#endif

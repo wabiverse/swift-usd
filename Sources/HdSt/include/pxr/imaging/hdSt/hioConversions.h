@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDST_HIOCONVERSIONS_H
-#define PXR_VANILLA_PXR_IMAGING_HDST_HIOCONVERSIONS_H
-
-#include "HdSt/hioConversions.h"
-
-#endif

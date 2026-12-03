@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HD_CACHINGSCENEINDEX_H
-#define PXR_VANILLA_PXR_IMAGING_HD_CACHINGSCENEINDEX_H
-
-#include "Hd/cachingSceneIndex.h"
-
-#endif

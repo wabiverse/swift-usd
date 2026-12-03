@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_VDF_SPARSEINPUTPATHFINDER_H
-#define PXR_VANILLA_PXR_EXEC_VDF_SPARSEINPUTPATHFINDER_H
-
-#include "Vdf/sparseInputPathFinder.h"
-
-#endif

@@ -1,4 +1,0 @@
-module UsdImaging {
-  umbrella header "UsdImaging/UsdImaging.h"
-  export *
-}

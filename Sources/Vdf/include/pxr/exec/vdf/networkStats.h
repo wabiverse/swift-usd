@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_VDF_NETWORKSTATS_H
-#define PXR_VANILLA_PXR_EXEC_VDF_NETWORKSTATS_H
-
-#include "Vdf/networkStats.h"
-
-#endif

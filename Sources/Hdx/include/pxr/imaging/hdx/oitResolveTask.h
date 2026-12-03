@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDX_OITRESOLVETASK_H
-#define PXR_VANILLA_PXR_IMAGING_HDX_OITRESOLVETASK_H
-
-#include "Hdx/oitResolveTask.h"
-
-#endif

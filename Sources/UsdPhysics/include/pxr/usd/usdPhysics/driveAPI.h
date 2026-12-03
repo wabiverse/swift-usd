@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDPHYSICS_DRIVEAPI_H
-#define PXR_VANILLA_PXR_USD_USDPHYSICS_DRIVEAPI_H
-
-#include "UsdPhysics/driveAPI.h"
-
-#endif

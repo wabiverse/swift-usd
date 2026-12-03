@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_ENCODEDSTREAM_H
-#define PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_ENCODEDSTREAM_H
-
-#include "Js/rapidjson/encodedstream.h"
-
-#endif

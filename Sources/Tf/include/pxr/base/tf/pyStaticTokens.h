@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TF_PYSTATICTOKENS_H
-#define PXR_VANILLA_PXR_BASE_TF_PYSTATICTOKENS_H
-
-#include "Tf/pyStaticTokens.h"
-
-#endif

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDST_TEXTUREHANDLE_H
-#define PXR_VANILLA_PXR_IMAGING_HDST_TEXTUREHANDLE_H
-
-#include "HdSt/textureHandle.h"
-
-#endif

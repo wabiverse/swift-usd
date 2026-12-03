@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_PXOSD_REFINERFACTORY_H
-#define PXR_VANILLA_PXR_IMAGING_PXOSD_REFINERFACTORY_H
-
-#include "PxOsd/refinerFactory.h"
-
-#endif

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDX_SELECTIONTRACKER_H
-#define PXR_VANILLA_PXR_IMAGING_HDX_SELECTIONTRACKER_H
-
-#include "Hdx/selectionTracker.h"
-
-#endif

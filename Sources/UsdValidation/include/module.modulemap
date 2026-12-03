@@ -1,4 +1,0 @@
-module UsdValidation {
-  umbrella header "UsdValidation/UsdValidation.h"
-  export *
-}

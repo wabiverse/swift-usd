@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDX_PRESENTTASK_H
-#define PXR_VANILLA_PXR_IMAGING_HDX_PRESENTTASK_H
-
-#include "Hdx/presentTask.h"
-
-#endif

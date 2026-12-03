@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_ANALYZE_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_ANALYZE_HPP
-
-#include "Pegtl/contrib/analyze.hpp"
-
-#endif

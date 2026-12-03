@@ -1,4 +1,0 @@
-module UsdMtlx {
-  umbrella header "UsdMtlx/UsdMtlx.h"
-  export *
-}

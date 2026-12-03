@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TF_SPINRWMUTEX_H
-#define PXR_VANILLA_PXR_BASE_TF_SPINRWMUTEX_H
-
-#include "Tf/spinRWMutex.h"
-
-#endif

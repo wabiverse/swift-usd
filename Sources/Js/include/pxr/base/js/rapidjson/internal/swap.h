@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_INTERNAL_SWAP_H
-#define PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_INTERNAL_SWAP_H
-
-#include "Js/rapidjson/internal/swap.h"
-
-#endif

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDSHADE_COORDSYSAPI_H
-#define PXR_VANILLA_PXR_USD_USDSHADE_COORDSYSAPI_H
-
-#include "UsdShade/coordSysAPI.h"
-
-#endif

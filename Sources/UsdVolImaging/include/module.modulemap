@@ -1,4 +1,0 @@
-module UsdVolImaging {
-  umbrella header "UsdVolImaging/UsdVolImaging.h"
-  export *
-}

@@ -1,4 +1,0 @@
-module Kind {
-  umbrella header "Kind/Kind.h"
-  export *
-}

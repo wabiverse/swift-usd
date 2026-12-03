@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_VDF_READWRITEACCESSOR_H
-#define PXR_VANILLA_PXR_EXEC_VDF_READWRITEACCESSOR_H
-
-#include "Vdf/readWriteAccessor.h"
-
-#endif

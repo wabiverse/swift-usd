@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USD_PRIMTYPEINFOCACHE_H
-#define PXR_VANILLA_PXR_USD_USD_PRIMTYPEINFOCACHE_H
-
-#include "Usd/primTypeInfoCache.h"
-
-#endif

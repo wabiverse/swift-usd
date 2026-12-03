@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_SHUFFLE_STATES_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_SHUFFLE_STATES_HPP
-
-#include "Pegtl/contrib/shuffle_states.hpp"
-
-#endif

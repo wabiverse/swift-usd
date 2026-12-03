@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDLOD_ROOTAPI_H
-#define PXR_VANILLA_PXR_USD_USDLOD_ROOTAPI_H
-
-#include "UsdLod/rootAPI.h"
-
-#endif

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HGI_CAPABILITIES_H
-#define PXR_VANILLA_PXR_IMAGING_HGI_CAPABILITIES_H
-
-#include "Hgi/capabilities.h"
-
-#endif

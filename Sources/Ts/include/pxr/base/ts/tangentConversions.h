@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TS_TANGENTCONVERSIONS_H
-#define PXR_VANILLA_PXR_BASE_TS_TANGENTCONVERSIONS_H
-
-#include "Ts/tangentConversions.h"
-
-#endif

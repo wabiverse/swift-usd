@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HD_SKINNINGSETTINGS_H
-#define PXR_VANILLA_PXR_IMAGING_HD_SKINNINGSETTINGS_H
-
-#include "Hd/skinningSettings.h"
-
-#endif

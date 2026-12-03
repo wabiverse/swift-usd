@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDVOL_VOLUMEFIELDASSET_H
-#define PXR_VANILLA_PXR_USD_USDVOL_VOLUMEFIELDASSET_H
-
-#include "UsdVol/volumeFieldAsset.h"
-
-#endif

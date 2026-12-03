@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HD_RENDERINDEX_H
-#define PXR_VANILLA_PXR_IMAGING_HD_RENDERINDEX_H
-
-#include "Hd/renderIndex.h"
-
-#endif

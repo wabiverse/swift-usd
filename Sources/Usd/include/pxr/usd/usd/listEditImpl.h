@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USD_LISTEDITIMPL_H
-#define PXR_VANILLA_PXR_USD_USD_LISTEDITIMPL_H
-
-#include "Usd/listEditImpl.h"
-
-#endif

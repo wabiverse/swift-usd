@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDSKEL_BLENDSHAPEQUERY_H
-#define PXR_VANILLA_PXR_USD_USDSKEL_BLENDSHAPEQUERY_H
-
-#include "UsdSkel/blendShapeQuery.h"
-
-#endif

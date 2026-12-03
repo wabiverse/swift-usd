@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_AR_INMEMORYASSET_H
-#define PXR_VANILLA_PXR_USD_AR_INMEMORYASSET_H
-
-#include "Ar/inMemoryAsset.h"
-
-#endif

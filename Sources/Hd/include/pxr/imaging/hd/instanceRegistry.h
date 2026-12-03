@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HD_INSTANCEREGISTRY_H
-#define PXR_VANILLA_PXR_IMAGING_HD_INSTANCEREGISTRY_H
-
-#include "Hd/instanceRegistry.h"
-
-#endif

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDSHADE_SHADERDEFUTILS_H
-#define PXR_VANILLA_PXR_USD_USDSHADE_SHADERDEFUTILS_H
-
-#include "UsdShade/shaderDefUtils.h"
-
-#endif

@@ -1,4 +1,0 @@
-module Hd {
-  umbrella header "Hd/Hd.h"
-  export *
-}

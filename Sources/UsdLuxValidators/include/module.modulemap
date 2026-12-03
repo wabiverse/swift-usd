@@ -1,4 +1,0 @@
-module UsdLuxValidators {
-  umbrella header "UsdLuxValidators/UsdLuxValidators.h"
-  export *
-}

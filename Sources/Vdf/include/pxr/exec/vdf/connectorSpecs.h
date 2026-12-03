@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_VDF_CONNECTORSPECS_H
-#define PXR_VANILLA_PXR_EXEC_VDF_CONNECTORSPECS_H
-
-#include "Vdf/connectorSpecs.h"
-
-#endif

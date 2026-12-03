@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_LIMIT_DEPTH_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_LIMIT_DEPTH_HPP
-
-#include "Pegtl/contrib/limit_depth.hpp"
-
-#endif

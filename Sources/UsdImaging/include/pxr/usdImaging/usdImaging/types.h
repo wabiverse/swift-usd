@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USDIMAGING_USDIMAGING_TYPES_H
-#define PXR_VANILLA_PXR_USDIMAGING_USDIMAGING_TYPES_H
-
-#include "UsdImaging/types.h"
-
-#endif

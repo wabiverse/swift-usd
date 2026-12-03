@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USD_SCHEMAREGISTRY_H
-#define PXR_VANILLA_PXR_USD_USD_SCHEMAREGISTRY_H
-
-#include "Usd/schemaRegistry.h"
-
-#endif

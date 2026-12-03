@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HF_PLUGINENTRY_H
-#define PXR_VANILLA_PXR_IMAGING_HF_PLUGINENTRY_H
-
-#include "Hf/pluginEntry.h"
-
-#endif

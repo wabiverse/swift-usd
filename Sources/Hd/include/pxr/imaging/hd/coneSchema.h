@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HD_CONESCHEMA_H
-#define PXR_VANILLA_PXR_IMAGING_HD_CONESCHEMA_H
-
-#include "Hd/coneSchema.h"
-
-#endif

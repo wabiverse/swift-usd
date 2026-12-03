@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_EF_INPUTVALUEBLOCK_H
-#define PXR_VANILLA_PXR_EXEC_EF_INPUTVALUEBLOCK_H
-
-#include "Ef/inputValueBlock.h"
-
-#endif

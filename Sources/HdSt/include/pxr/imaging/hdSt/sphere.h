@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDST_SPHERE_H
-#define PXR_VANILLA_PXR_IMAGING_HDST_SPHERE_H
-
-#include "HdSt/sphere.h"
-
-#endif

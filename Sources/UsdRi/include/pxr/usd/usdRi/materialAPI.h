@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDRI_MATERIALAPI_H
-#define PXR_VANILLA_PXR_USD_USDRI_MATERIALAPI_H
-
-#include "UsdRi/materialAPI.h"
-
-#endif

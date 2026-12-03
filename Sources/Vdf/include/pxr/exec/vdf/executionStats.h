@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_VDF_EXECUTIONSTATS_H
-#define PXR_VANILLA_PXR_EXEC_VDF_EXECUTIONSTATS_H
-
-#include "Vdf/executionStats.h"
-
-#endif

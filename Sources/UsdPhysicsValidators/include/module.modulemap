@@ -1,4 +1,0 @@
-module UsdPhysicsValidators {
-  umbrella header "UsdPhysicsValidators/UsdPhysicsValidators.h"
-  export *
-}

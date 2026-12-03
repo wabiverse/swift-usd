@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_VT_VALUECOMPOSEOVER_H
-#define PXR_VANILLA_PXR_BASE_VT_VALUECOMPOSEOVER_H
-
-#include "Vt/valueComposeOver.h"
-
-#endif

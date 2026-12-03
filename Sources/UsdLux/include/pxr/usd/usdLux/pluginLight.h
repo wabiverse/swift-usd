@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDLUX_PLUGINLIGHT_H
-#define PXR_VANILLA_PXR_USD_USDLUX_PLUGINLIGHT_H
-
-#include "UsdLux/pluginLight.h"
-
-#endif

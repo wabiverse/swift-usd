@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_EXEC_LEAFCOMPILATIONTASK_H
-#define PXR_VANILLA_PXR_EXEC_EXEC_LEAFCOMPILATIONTASK_H
-
-#include "Exec/leafCompilationTask.h"
-
-#endif

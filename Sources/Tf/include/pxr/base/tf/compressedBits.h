@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TF_COMPRESSEDBITS_H
-#define PXR_VANILLA_PXR_BASE_TF_COMPRESSEDBITS_H
-
-#include "Tf/compressedBits.h"
-
-#endif

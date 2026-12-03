@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDX_TASKCONTROLLER_H
-#define PXR_VANILLA_PXR_IMAGING_HDX_TASKCONTROLLER_H
-
-#include "Hdx/taskController.h"
-
-#endif

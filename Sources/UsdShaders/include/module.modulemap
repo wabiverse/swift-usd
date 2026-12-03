@@ -1,4 +1,0 @@
-module UsdShaders {
-  umbrella header "UsdShaders/UsdShaders.h"
-  export *
-}

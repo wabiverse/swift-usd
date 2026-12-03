@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HD_INTEGRATORSCHEMA_H
-#define PXR_VANILLA_PXR_IMAGING_HD_INTEGRATORSCHEMA_H
-
-#include "Hd/integratorSchema.h"
-
-#endif

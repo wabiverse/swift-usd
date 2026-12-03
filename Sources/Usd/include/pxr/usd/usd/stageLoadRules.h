@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USD_STAGELOADRULES_H
-#define PXR_VANILLA_PXR_USD_USD_STAGELOADRULES_H
-
-#include "Usd/stageLoadRules.h"
-
-#endif

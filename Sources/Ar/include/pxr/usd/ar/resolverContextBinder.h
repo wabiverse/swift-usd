@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_AR_RESOLVERCONTEXTBINDER_H
-#define PXR_VANILLA_PXR_USD_AR_RESOLVERCONTEXTBINDER_H
-
-#include "Ar/resolverContextBinder.h"
-
-#endif

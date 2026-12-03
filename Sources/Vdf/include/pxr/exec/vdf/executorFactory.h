@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_VDF_EXECUTORFACTORY_H
-#define PXR_VANILLA_PXR_EXEC_VDF_EXECUTORFACTORY_H
-
-#include "Vdf/executorFactory.h"
-
-#endif

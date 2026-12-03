@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDPHYSICS_REVOLUTEJOINT_H
-#define PXR_VANILLA_PXR_USD_USDPHYSICS_REVOLUTEJOINT_H
-
-#include "UsdPhysics/revoluteJoint.h"
-
-#endif

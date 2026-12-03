@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_WORK_WITHSCOPEDPARALLELISM_H
-#define PXR_VANILLA_PXR_BASE_WORK_WITHSCOPEDPARALLELISM_H
-
-#include "Work/withScopedParallelism.h"
-
-#endif

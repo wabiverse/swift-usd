@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_EXEC_COMPILATIONTASK_H
-#define PXR_VANILLA_PXR_EXEC_EXEC_COMPILATIONTASK_H
-
-#include "Exec/compilationTask.h"
-
-#endif

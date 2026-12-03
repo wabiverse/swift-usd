@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HGI_COMPUTEPIPELINE_H
-#define PXR_VANILLA_PXR_IMAGING_HGI_COMPUTEPIPELINE_H
-
-#include "Hgi/computePipeline.h"
-
-#endif

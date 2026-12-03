@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_PEEK_UTF8_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_PEEK_UTF8_HPP
-
-#include "Pegtl/internal/peek_utf8.hpp"
-
-#endif

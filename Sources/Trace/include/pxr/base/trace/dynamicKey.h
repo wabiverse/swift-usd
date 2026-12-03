@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TRACE_DYNAMICKEY_H
-#define PXR_VANILLA_PXR_BASE_TRACE_DYNAMICKEY_H
-
-#include "Trace/dynamicKey.h"
-
-#endif

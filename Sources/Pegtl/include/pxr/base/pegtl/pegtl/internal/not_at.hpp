@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_NOT_AT_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_NOT_AT_HPP
-
-#include "Pegtl/internal/not_at.hpp"
-
-#endif

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_REP_OPT_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_REP_OPT_HPP
-
-#include "Pegtl/internal/rep_opt.hpp"
-
-#endif

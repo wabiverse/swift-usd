@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_SDR_SDFTYPEINDICATOR_H
-#define PXR_VANILLA_PXR_USD_SDR_SDFTYPEINDICATOR_H
-
-#include "Sdr/sdfTypeIndicator.h"
-
-#endif

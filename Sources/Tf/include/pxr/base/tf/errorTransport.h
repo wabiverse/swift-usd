@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TF_ERRORTRANSPORT_H
-#define PXR_VANILLA_PXR_BASE_TF_ERRORTRANSPORT_H
-
-#include "Tf/errorTransport.h"
-
-#endif

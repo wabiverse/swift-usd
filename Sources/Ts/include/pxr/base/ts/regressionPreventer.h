@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TS_REGRESSIONPREVENTER_H
-#define PXR_VANILLA_PXR_BASE_TS_REGRESSIONPREVENTER_H
-
-#include "Ts/regressionPreventer.h"
-
-#endif

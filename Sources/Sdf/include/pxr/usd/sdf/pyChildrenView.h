@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_SDF_PYCHILDRENVIEW_H
-#define PXR_VANILLA_PXR_USD_SDF_PYCHILDRENVIEW_H
-
-#include "Sdf/pyChildrenView.h"
-
-#endif

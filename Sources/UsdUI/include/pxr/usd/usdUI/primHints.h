@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDUI_PRIMHINTS_H
-#define PXR_VANILLA_PXR_USD_USDUI_PRIMHINTS_H
-
-#include "UsdUI/primHints.h"
-
-#endif

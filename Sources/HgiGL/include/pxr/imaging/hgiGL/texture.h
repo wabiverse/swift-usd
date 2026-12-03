@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HGIGL_TEXTURE_H
-#define PXR_VANILLA_PXR_IMAGING_HGIGL_TEXTURE_H
-
-#include "HgiGL/texture.h"
-
-#endif

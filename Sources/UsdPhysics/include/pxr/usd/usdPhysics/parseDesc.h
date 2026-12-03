@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDPHYSICS_PARSEDESC_H
-#define PXR_VANILLA_PXR_USD_USDPHYSICS_PARSEDESC_H
-
-#include "UsdPhysics/parseDesc.h"
-
-#endif

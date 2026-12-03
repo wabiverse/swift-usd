@@ -1,4 +1,0 @@
-module ExecIr {
-  umbrella header "ExecIr/ExecIr.h"
-  export *
-}

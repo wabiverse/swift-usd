@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDST_CODEGEN_H
-#define PXR_VANILLA_PXR_IMAGING_HDST_CODEGEN_H
-
-#include "HdSt/codeGen.h"
-
-#endif

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDSHADE_CONNECTABLEAPI_H
-#define PXR_VANILLA_PXR_USD_USDSHADE_CONNECTABLEAPI_H
-
-#include "UsdShade/connectableAPI.h"
-
-#endif

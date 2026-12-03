@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TRACE_REPORTERBASE_H
-#define PXR_VANILLA_PXR_BASE_TRACE_REPORTERBASE_H
-
-#include "Trace/reporterBase.h"
-
-#endif

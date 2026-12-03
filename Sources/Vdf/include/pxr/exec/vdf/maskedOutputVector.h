@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_VDF_MASKEDOUTPUTVECTOR_H
-#define PXR_VANILLA_PXR_EXEC_VDF_MASKEDOUTPUTVECTOR_H
-
-#include "Vdf/maskedOutputVector.h"
-
-#endif

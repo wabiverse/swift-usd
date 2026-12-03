@@ -1,4 +1,0 @@
-module Hio {
-  umbrella header "Hio/Hio.h"
-  export *
-}

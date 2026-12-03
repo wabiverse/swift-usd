@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_VDF_BOXEDCONTAINERTRAITS_H
-#define PXR_VANILLA_PXR_EXEC_VDF_BOXEDCONTAINERTRAITS_H
-
-#include "Vdf/boxedContainerTraits.h"
-
-#endif

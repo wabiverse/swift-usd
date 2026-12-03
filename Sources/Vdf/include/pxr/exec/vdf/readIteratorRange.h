@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_VDF_READITERATORRANGE_H
-#define PXR_VANILLA_PXR_EXEC_VDF_READITERATORRANGE_H
-
-#include "Vdf/readIteratorRange.h"
-
-#endif

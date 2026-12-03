@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDST_CAPSULE_H
-#define PXR_VANILLA_PXR_IMAGING_HDST_CAPSULE_H
-
-#include "HdSt/capsule.h"
-
-#endif

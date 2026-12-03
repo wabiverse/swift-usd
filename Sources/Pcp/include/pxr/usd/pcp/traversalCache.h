@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_PCP_TRAVERSALCACHE_H
-#define PXR_VANILLA_PXR_USD_PCP_TRAVERSALCACHE_H
-
-#include "Pcp/traversalCache.h"
-
-#endif

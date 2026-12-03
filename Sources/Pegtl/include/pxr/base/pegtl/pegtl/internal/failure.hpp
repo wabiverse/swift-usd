@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_FAILURE_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_FAILURE_HPP
-
-#include "Pegtl/internal/failure.hpp"
-
-#endif

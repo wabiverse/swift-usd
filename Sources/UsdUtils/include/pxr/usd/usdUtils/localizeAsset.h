@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDUTILS_LOCALIZEASSET_H
-#define PXR_VANILLA_PXR_USD_USDUTILS_LOCALIZEASSET_H
-
-#include "UsdUtils/localizeAsset.h"
-
-#endif

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_SDF_TEXTPARSERCONTEXT_H
-#define PXR_VANILLA_PXR_USD_SDF_TEXTPARSERCONTEXT_H
-
-#include "Sdf/textParserContext.h"
-
-#endif

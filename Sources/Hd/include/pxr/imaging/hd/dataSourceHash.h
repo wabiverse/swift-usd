@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HD_DATASOURCEHASH_H
-#define PXR_VANILLA_PXR_IMAGING_HD_DATASOURCEHASH_H
-
-#include "Hd/dataSourceHash.h"
-
-#endif

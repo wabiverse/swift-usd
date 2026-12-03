@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HGIGL_API_H
-#define PXR_VANILLA_PXR_IMAGING_HGIGL_API_H
-
-#include "HgiGL/api.h"
-
-#endif

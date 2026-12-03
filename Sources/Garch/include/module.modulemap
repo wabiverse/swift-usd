@@ -1,4 +1,0 @@
-module Garch {
-  umbrella header "Garch/Garch.h"
-  export *
-}

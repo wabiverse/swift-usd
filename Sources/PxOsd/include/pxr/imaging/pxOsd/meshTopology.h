@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_PXOSD_MESHTOPOLOGY_H
-#define PXR_VANILLA_PXR_IMAGING_PXOSD_MESHTOPOLOGY_H
-
-#include "PxOsd/meshTopology.h"
-
-#endif

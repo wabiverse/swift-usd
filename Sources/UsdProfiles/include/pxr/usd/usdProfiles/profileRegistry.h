@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDPROFILES_PROFILEREGISTRY_H
-#define PXR_VANILLA_PXR_USD_USDPROFILES_PROFILEREGISTRY_H
-
-#include "UsdProfiles/profileRegistry.h"
-
-#endif

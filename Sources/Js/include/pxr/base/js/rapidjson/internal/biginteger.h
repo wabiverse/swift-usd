@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_INTERNAL_BIGINTEGER_H
-#define PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_INTERNAL_BIGINTEGER_H
-
-#include "Js/rapidjson/internal/biginteger.h"
-
-#endif

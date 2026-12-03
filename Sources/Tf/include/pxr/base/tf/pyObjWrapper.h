@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TF_PYOBJWRAPPER_H
-#define PXR_VANILLA_PXR_BASE_TF_PYOBJWRAPPER_H
-
-#include "Tf/pyObjWrapper.h"
-
-#endif

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USD_STAGECACHECONTEXT_H
-#define PXR_VANILLA_PXR_USD_USD_STAGECACHECONTEXT_H
-
-#include "Usd/stageCacheContext.h"
-
-#endif

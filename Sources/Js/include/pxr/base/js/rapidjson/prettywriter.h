@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_PRETTYWRITER_H
-#define PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_PRETTYWRITER_H
-
-#include "Js/rapidjson/prettywriter.h"
-
-#endif

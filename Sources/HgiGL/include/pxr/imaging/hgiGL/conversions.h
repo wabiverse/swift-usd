@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HGIGL_CONVERSIONS_H
-#define PXR_VANILLA_PXR_IMAGING_HGIGL_CONVERSIONS_H
-
-#include "HgiGL/conversions.h"
-
-#endif

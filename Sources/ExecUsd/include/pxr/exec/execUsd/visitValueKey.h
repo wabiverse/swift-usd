@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_EXECUSD_VISITVALUEKEY_H
-#define PXR_VANILLA_PXR_EXEC_EXECUSD_VISITVALUEKEY_H
-
-#include "ExecUsd/visitValueKey.h"
-
-#endif

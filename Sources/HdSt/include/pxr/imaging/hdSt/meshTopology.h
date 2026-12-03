@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDST_MESHTOPOLOGY_H
-#define PXR_VANILLA_PXR_IMAGING_HDST_MESHTOPOLOGY_H
-
-#include "HdSt/meshTopology.h"
-
-#endif

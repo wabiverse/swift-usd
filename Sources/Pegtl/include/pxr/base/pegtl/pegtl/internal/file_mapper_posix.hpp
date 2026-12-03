@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_FILE_MAPPER_POSIX_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_FILE_MAPPER_POSIX_HPP
-
-#include "Pegtl/internal/file_mapper_posix.hpp"
-
-#endif

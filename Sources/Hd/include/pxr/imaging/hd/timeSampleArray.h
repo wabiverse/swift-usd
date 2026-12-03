@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HD_TIMESAMPLEARRAY_H
-#define PXR_VANILLA_PXR_IMAGING_HD_TIMESAMPLEARRAY_H
-
-#include "Hd/timeSampleArray.h"
-
-#endif

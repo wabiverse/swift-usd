@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HD_NURBSPATCHSCHEMA_H
-#define PXR_VANILLA_PXR_IMAGING_HD_NURBSPATCHSCHEMA_H
-
-#include "Hd/nurbsPatchSchema.h"
-
-#endif

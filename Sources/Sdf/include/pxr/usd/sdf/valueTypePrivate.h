@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_SDF_VALUETYPEPRIVATE_H
-#define PXR_VANILLA_PXR_USD_SDF_VALUETYPEPRIVATE_H
-
-#include "Sdf/valueTypePrivate.h"
-
-#endif

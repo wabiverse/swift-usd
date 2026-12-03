@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_EXEC_TYPEREGISTRY_H
-#define PXR_VANILLA_PXR_EXEC_EXEC_TYPEREGISTRY_H
-
-#include "Exec/typeRegistry.h"
-
-#endif

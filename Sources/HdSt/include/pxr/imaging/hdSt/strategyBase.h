@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDST_STRATEGYBASE_H
-#define PXR_VANILLA_PXR_IMAGING_HDST_STRATEGYBASE_H
-
-#include "HdSt/strategyBase.h"
-
-#endif

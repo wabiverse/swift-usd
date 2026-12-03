@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDRI_GENERATEDSCHEMA_MODULE_H
-#define PXR_VANILLA_PXR_USD_USDRI_GENERATEDSCHEMA_MODULE_H
-
-#include "UsdRi/generatedSchema.module.h"
-
-#endif

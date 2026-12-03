@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_EXEC_PROVIDERRESOLUTION_H
-#define PXR_VANILLA_PXR_EXEC_EXEC_PROVIDERRESOLUTION_H
-
-#include "Exec/providerResolution.h"
-
-#endif

@@ -1,4 +1,0 @@
-module UsdSemantics {
-  umbrella header "UsdSemantics/UsdSemantics.h"
-  export *
-}

@@ -1,4 +1,0 @@
-module Js {
-  umbrella header "Js/Js.h"
-  export *
-}

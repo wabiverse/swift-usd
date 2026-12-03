@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDSEMANTICS_TOKENS_H
-#define PXR_VANILLA_PXR_USD_USDSEMANTICS_TOKENS_H
-
-#include "UsdSemantics/tokens.h"
-
-#endif

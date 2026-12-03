@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_ESF_ATTRIBUTEQUERY_H
-#define PXR_VANILLA_PXR_EXEC_ESF_ATTRIBUTEQUERY_H
-
-#include "Esf/attributeQuery.h"
-
-#endif

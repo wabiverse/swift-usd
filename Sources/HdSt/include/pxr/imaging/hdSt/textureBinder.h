@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDST_TEXTUREBINDER_H
-#define PXR_VANILLA_PXR_IMAGING_HDST_TEXTUREBINDER_H
-
-#include "HdSt/textureBinder.h"
-
-#endif

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDGEOM_VISIBILITYAPI_H
-#define PXR_VANILLA_PXR_USD_USDGEOM_VISIBILITYAPI_H
-
-#include "UsdGeom/visibilityAPI.h"
-
-#endif

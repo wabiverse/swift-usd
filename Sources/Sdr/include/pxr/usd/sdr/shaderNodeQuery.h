@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_SDR_SHADERNODEQUERY_H
-#define PXR_VANILLA_PXR_USD_SDR_SHADERNODEQUERY_H
-
-#include "Sdr/shaderNodeQuery.h"
-
-#endif

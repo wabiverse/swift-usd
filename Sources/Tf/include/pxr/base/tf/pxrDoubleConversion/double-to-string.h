@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TF_PXRDOUBLECONVERSION_DOUBLE_TO_STRING_H
-#define PXR_VANILLA_PXR_BASE_TF_PXRDOUBLECONVERSION_DOUBLE_TO_STRING_H
-
-#include "Tf/pxrDoubleConversion/double-to-string.h"
-
-#endif

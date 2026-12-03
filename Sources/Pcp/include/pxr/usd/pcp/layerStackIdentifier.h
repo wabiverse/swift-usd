@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_PCP_LAYERSTACKIDENTIFIER_H
-#define PXR_VANILLA_PXR_USD_PCP_LAYERSTACKIDENTIFIER_H
-
-#include "Pcp/layerStackIdentifier.h"
-
-#endif

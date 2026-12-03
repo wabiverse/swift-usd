@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_SDF_DECLAREHANDLES_H
-#define PXR_VANILLA_PXR_USD_SDF_DECLAREHANDLES_H
-
-#include "Sdf/declareHandles.h"
-
-#endif

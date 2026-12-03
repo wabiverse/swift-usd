@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HF_PLUGINDESC_H
-#define PXR_VANILLA_PXR_IMAGING_HF_PLUGINDESC_H
-
-#include "Hf/pluginDesc.h"
-
-#endif

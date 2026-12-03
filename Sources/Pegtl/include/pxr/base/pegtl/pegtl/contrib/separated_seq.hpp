@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_SEPARATED_SEQ_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_SEPARATED_SEQ_HPP
-
-#include "Pegtl/contrib/separated_seq.hpp"
-
-#endif

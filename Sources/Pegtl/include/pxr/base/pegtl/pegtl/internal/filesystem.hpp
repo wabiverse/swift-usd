@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_FILESYSTEM_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_FILESYSTEM_HPP
-
-#include "Pegtl/internal/filesystem.hpp"
-
-#endif

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HF_PLUGINREGISTRY_H
-#define PXR_VANILLA_PXR_IMAGING_HF_PLUGINREGISTRY_H
-
-#include "Hf/pluginRegistry.h"
-
-#endif

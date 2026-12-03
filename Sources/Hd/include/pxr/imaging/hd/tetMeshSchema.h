@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HD_TETMESHSCHEMA_H
-#define PXR_VANILLA_PXR_IMAGING_HD_TETMESHSCHEMA_H
-
-#include "Hd/tetMeshSchema.h"
-
-#endif

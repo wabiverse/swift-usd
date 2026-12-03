@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDST_CONICALFRUSTUM_H
-#define PXR_VANILLA_PXR_IMAGING_HDST_CONICALFRUSTUM_H
-
-#include "HdSt/conicalFrustum.h"
-
-#endif

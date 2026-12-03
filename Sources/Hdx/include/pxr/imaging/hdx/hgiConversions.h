@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDX_HGICONVERSIONS_H
-#define PXR_VANILLA_PXR_IMAGING_HDX_HGICONVERSIONS_H
-
-#include "Hdx/hgiConversions.h"
-
-#endif

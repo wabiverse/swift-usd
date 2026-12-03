@@ -1,4 +1,0 @@
-module UsdProfiles {
-  umbrella header "UsdProfiles/UsdProfiles.h"
-  export *
-}

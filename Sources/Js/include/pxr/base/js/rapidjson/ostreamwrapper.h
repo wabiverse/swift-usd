@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_OSTREAMWRAPPER_H
-#define PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_OSTREAMWRAPPER_H
-
-#include "Js/rapidjson/ostreamwrapper.h"
-
-#endif

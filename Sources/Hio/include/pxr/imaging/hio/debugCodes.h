@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HIO_DEBUGCODES_H
-#define PXR_VANILLA_PXR_IMAGING_HIO_DEBUGCODES_H
-
-#include "Hio/debugCodes.h"
-
-#endif

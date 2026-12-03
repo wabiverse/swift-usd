@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_HAS_UNWIND_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_HAS_UNWIND_HPP
-
-#include "Pegtl/internal/has_unwind.hpp"
-
-#endif

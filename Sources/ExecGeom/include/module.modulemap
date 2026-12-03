@@ -1,4 +1,0 @@
-module ExecGeom {
-  umbrella header "ExecGeom/ExecGeom.h"
-  export *
-}

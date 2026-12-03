@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_ISTREAMWRAPPER_H
-#define PXR_VANILLA_PXR_BASE_JS_RAPIDJSON_ISTREAMWRAPPER_H
-
-#include "Js/rapidjson/istreamwrapper.h"
-
-#endif

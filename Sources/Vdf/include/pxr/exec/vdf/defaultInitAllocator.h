@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_VDF_DEFAULTINITALLOCATOR_H
-#define PXR_VANILLA_PXR_EXEC_VDF_DEFAULTINITALLOCATOR_H
-
-#include "Vdf/defaultInitAllocator.h"
-
-#endif

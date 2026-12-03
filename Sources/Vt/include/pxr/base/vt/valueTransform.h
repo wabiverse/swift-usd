@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_VT_VALUETRANSFORM_H
-#define PXR_VANILLA_PXR_BASE_VT_VALUETRANSFORM_H
-
-#include "Vt/valueTransform.h"
-
-#endif

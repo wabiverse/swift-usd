@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_PATH_TO_STRING_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_INTERNAL_PATH_TO_STRING_HPP
-
-#include "Pegtl/internal/path_to_string.hpp"
-
-#endif

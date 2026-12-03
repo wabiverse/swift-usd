@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDST_RENDERPASS_H
-#define PXR_VANILLA_PXR_IMAGING_HDST_RENDERPASS_H
-
-#include "HdSt/renderPass.h"
-
-#endif

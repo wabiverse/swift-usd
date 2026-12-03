@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TRACE_JSONSERIALIZATION_H
-#define PXR_VANILLA_PXR_BASE_TRACE_JSONSERIALIZATION_H
-
-#include "Trace/jsonSerialization.h"
-
-#endif

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDRI_SPLINEAPI_H
-#define PXR_VANILLA_PXR_USD_USDRI_SPLINEAPI_H
-
-#include "UsdRi/splineAPI.h"
-
-#endif

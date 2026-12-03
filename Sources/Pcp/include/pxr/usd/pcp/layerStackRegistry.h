@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_PCP_LAYERSTACKREGISTRY_H
-#define PXR_VANILLA_PXR_USD_PCP_LAYERSTACKREGISTRY_H
-
-#include "Pcp/layerStackRegistry.h"
-
-#endif

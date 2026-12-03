@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HGI_GRAPHICSPIPELINE_H
-#define PXR_VANILLA_PXR_IMAGING_HGI_GRAPHICSPIPELINE_H
-
-#include "Hgi/graphicsPipeline.h"
-
-#endif

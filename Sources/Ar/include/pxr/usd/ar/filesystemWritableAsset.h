@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_AR_FILESYSTEMWRITABLEASSET_H
-#define PXR_VANILLA_PXR_USD_AR_FILESYSTEMWRITABLEASSET_H
-
-#include "Ar/filesystemWritableAsset.h"
-
-#endif

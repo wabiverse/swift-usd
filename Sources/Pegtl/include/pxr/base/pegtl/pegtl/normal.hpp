@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_NORMAL_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_NORMAL_HPP
-
-#include "Pegtl/normal.hpp"
-
-#endif

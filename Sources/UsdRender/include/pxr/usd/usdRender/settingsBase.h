@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDRENDER_SETTINGSBASE_H
-#define PXR_VANILLA_PXR_USD_USDRENDER_SETTINGSBASE_H
-
-#include "UsdRender/settingsBase.h"
-
-#endif

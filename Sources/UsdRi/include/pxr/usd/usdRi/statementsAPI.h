@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDRI_STATEMENTSAPI_H
-#define PXR_VANILLA_PXR_USD_USDRI_STATEMENTSAPI_H
-
-#include "UsdRi/statementsAPI.h"
-
-#endif

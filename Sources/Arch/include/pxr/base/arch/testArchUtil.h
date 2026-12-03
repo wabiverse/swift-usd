@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_ARCH_TESTARCHUTIL_H
-#define PXR_VANILLA_PXR_BASE_ARCH_TESTARCHUTIL_H
-
-#include "Arch/testArchUtil.h"
-
-#endif

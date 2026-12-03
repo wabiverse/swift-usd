@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_PLUGIN_USDDRACO_FILEFORMAT_H
-#define PXR_VANILLA_PXR_USD_PLUGIN_USDDRACO_FILEFORMAT_H
-
-#include "UsdDraco/fileFormat.h"
-
-#endif

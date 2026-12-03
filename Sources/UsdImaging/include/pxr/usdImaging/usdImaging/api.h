@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USDIMAGING_USDIMAGING_API_H
-#define PXR_VANILLA_PXR_USDIMAGING_USDIMAGING_API_H
-
-#include "UsdImaging/api.h"
-
-#endif

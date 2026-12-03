@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_VDF_DATAMANAGERVECTOR_H
-#define PXR_VANILLA_PXR_EXEC_VDF_DATAMANAGERVECTOR_H
-
-#include "Vdf/dataManagerVector.h"
-
-#endif

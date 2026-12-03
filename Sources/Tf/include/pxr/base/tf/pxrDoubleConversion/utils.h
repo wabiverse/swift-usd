@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TF_PXRDOUBLECONVERSION_UTILS_H
-#define PXR_VANILLA_PXR_BASE_TF_PXRDOUBLECONVERSION_UTILS_H
-
-#include "Tf/pxrDoubleConversion/utils.h"
-
-#endif

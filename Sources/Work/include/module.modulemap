@@ -1,4 +1,0 @@
-module Work {
-  umbrella header "Work/Work.h"
-  export *
-}

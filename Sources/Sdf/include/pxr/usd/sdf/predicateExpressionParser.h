@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_SDF_PREDICATEEXPRESSIONPARSER_H
-#define PXR_VANILLA_PXR_USD_SDF_PREDICATEEXPRESSIONPARSER_H
-
-#include "Sdf/predicateExpressionParser.h"
-
-#endif

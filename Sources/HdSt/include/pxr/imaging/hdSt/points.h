@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDST_POINTS_H
-#define PXR_VANILLA_PXR_IMAGING_HDST_POINTS_H
-
-#include "HdSt/points.h"
-
-#endif

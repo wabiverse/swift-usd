@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HD_PERFLOG_H
-#define PXR_VANILLA_PXR_IMAGING_HD_PERFLOG_H
-
-#include "Hd/perfLog.h"
-
-#endif

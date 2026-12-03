@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HDST_SMOOTHNORMALS_H
-#define PXR_VANILLA_PXR_IMAGING_HDST_SMOOTHNORMALS_H
-
-#include "HdSt/smoothNormals.h"
-
-#endif

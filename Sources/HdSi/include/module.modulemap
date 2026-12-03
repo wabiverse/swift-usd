@@ -1,4 +1,0 @@
-module HdSi {
-  umbrella header "HdSi/HdSi.h"
-  export *
-}

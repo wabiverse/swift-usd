@@ -1,4 +1,0 @@
-module UsdSkelValidators {
-  umbrella header "UsdSkelValidators/UsdSkelValidators.h"
-  export *
-}

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDVOL_GENERATEDSCHEMA_MODULE_H
-#define PXR_VANILLA_PXR_USD_USDVOL_GENERATEDSCHEMA_MODULE_H
-
-#include "UsdVol/generatedSchema.module.h"
-
-#endif

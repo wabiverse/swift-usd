@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TF_OSTREAMMETHODS_H
-#define PXR_VANILLA_PXR_BASE_TF_OSTREAMMETHODS_H
-
-#include "Tf/ostreamMethods.h"
-
-#endif

@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_SDF_COMPOSETIMESAMPLESERIES_H
-#define PXR_VANILLA_PXR_USD_SDF_COMPOSETIMESAMPLESERIES_H
-
-#include "Sdf/composeTimeSampleSeries.h"
-
-#endif

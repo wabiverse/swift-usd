@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_REMOVE_LAST_STATES_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_REMOVE_LAST_STATES_HPP
-
-#include "Pegtl/contrib/remove_last_states.hpp"
-
-#endif

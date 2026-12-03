@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_TF_MAKEPYCONSTRUCTOR_H
-#define PXR_VANILLA_PXR_BASE_TF_MAKEPYCONSTRUCTOR_H
-
-#include "Tf/makePyConstructor.h"
-
-#endif

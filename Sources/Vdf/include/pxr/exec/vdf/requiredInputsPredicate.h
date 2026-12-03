@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_EXEC_VDF_REQUIREDINPUTSPREDICATE_H
-#define PXR_VANILLA_PXR_EXEC_VDF_REQUIREDINPUTSPREDICATE_H
-
-#include "Vdf/requiredInputsPredicate.h"
-
-#endif

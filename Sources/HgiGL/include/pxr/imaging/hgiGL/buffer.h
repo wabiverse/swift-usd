@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HGIGL_BUFFER_H
-#define PXR_VANILLA_PXR_IMAGING_HGIGL_BUFFER_H
-
-#include "HgiGL/buffer.h"
-
-#endif

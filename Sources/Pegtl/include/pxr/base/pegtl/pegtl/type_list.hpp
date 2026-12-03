@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_TYPE_LIST_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_TYPE_LIST_HPP
-
-#include "Pegtl/type_list.hpp"
-
-#endif

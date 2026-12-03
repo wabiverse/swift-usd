@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_USD_USDPHYSICS_MASSAPI_H
-#define PXR_VANILLA_PXR_USD_USDPHYSICS_MASSAPI_H
-
-#include "UsdPhysics/massAPI.h"
-
-#endif

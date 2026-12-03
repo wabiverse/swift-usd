@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_NOTHING_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_NOTHING_HPP
-
-#include "Pegtl/nothing.hpp"
-
-#endif

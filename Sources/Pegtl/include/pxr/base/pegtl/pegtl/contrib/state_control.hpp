@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_STATE_CONTROL_HPP
-#define PXR_VANILLA_PXR_BASE_PEGTL_PEGTL_CONTRIB_STATE_CONTROL_HPP
-
-#include "Pegtl/contrib/state_control.hpp"
-
-#endif

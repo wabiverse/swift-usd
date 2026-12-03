@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HD_PURPOSESCHEMA_H
-#define PXR_VANILLA_PXR_IMAGING_HD_PURPOSESCHEMA_H
-
-#include "Hd/purposeSchema.h"
-
-#endif

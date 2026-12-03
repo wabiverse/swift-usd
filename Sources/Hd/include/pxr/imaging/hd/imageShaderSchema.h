@@ -1,6 +1,0 @@
-#ifndef PXR_VANILLA_PXR_IMAGING_HD_IMAGESHADERSCHEMA_H
-#define PXR_VANILLA_PXR_IMAGING_HD_IMAGESHADERSCHEMA_H
-
-#include "Hd/imageShaderSchema.h"
-
-#endif
