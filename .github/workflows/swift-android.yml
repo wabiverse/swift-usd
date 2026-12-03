@@ -42,7 +42,7 @@ jobs:
       # Release and checksum retrieved from https://www.swift.org/api/v1/install/dev/6.3/android-sdk.json
       SWIFT_RELEASE: swift-6.3-DEVELOPMENT-SNAPSHOT-2026-05-01-a
       SWIFT_ANDROID_SDK_CHECKSUM: 27a0e63264d1b8512522d3a07407ae3d2774eb07d28279ef58e96d1dc2ab720d
-      SWIFT_BUNDLER_TAG: v3.1.0-furby.1
+      SWIFT_BUNDLER_TAG: v3.1.0-furby.2
       SWIFTUSD_ANDROID_SUPPORT_ENABLED: 1
     steps:
     - name: Setup Xcode 26.5 (Swift 6.3)

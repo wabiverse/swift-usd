@@ -17,7 +17,7 @@ jobs:
       - name: 🦦 Install Swift Bundler
         env:
           GH_TOKEN: ${{ github.token }}
-          SWIFT_BUNDLER_TAG: v3.1.0-furby.1
+          SWIFT_BUNDLER_TAG: v3.1.0-furby.2
         run: |
           gh release download "$SWIFT_BUNDLER_TAG" --repo furbytm/swift-bundler --pattern 'swift-bundler-*-macos-universal*'
           shasum -a 256 -c swift-bundler-*-macos-universal.sha256
@@ -39,7 +39,7 @@ jobs:
       #     done
       # - name: 📋 Generate Build Metadata
       #   run: |
-      #     USD_VER=$(grep 'define PXR_VERSION' Sources/pxr/include/pxr/pxrns.h | grep -o '[0-9]*')
+      #     USD_VER=$(grep 'define PXR_VERSION' .build/checkouts/usd_arch/Sources/pxr/include/pxr/pxrns.h | grep -o '[0-9]*')
       #     USD_MAJOR=$((USD_VER / 100))
       #     USD_MINOR=$(printf "%02d" $((USD_VER % 100)))
       #     USD_VERSION="$USD_MAJOR.$USD_MINOR"

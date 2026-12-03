@@ -82,7 +82,7 @@ jobs:
           done
       - name: 📋 Generate Build Metadata
         run: |
-          USD_VER=$(grep 'define PXR_VERSION' Sources/pxr/include/pxr/pxrns.h | grep -o '[0-9]*')
+          USD_VER=$(grep 'define PXR_VERSION' .build/checkouts/usd_arch/Sources/pxr/include/pxr/pxrns.h | grep -o '[0-9]*')
           USD_MAJOR=$((USD_VER / 100))
           USD_MINOR=$(printf "%02d" $((USD_VER % 100)))
           USD_VERSION="$USD_MAJOR.$USD_MINOR"

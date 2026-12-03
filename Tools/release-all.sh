@@ -39,7 +39,7 @@ RELEASES=(
   "MetaversePythonFramework|v3.11.9|Fix the Python product on Linux and Windows|Fix Linux and Windows"
   "MetaOneTBB|v2.0.1|Fix x86 builds|Fix x86 builds"
   "MetaTBB|v1.1.0|Use oneTBB 2021.12|oneTBB 2021.12"
-  "MetaOpenVDB|v1.1.0|Use oneTBB 2021.12|oneTBB 2021.12"
+  "MetaOpenVDB|v1.1.1|Fix the module map on Linux|Fix Linux builds"
   "MetaOpenImageIO|v1.1.0|Use oneTBB 2021.12|oneTBB 2021.12"
   "MetaMaterialX|v1.39.6|Keep Metal and X11 sources off Android|Fix Android builds from a Mac"
   "MetaOpenSubdiv|v2.0.3|Find oneTBB on Linux|Fix Linux builds"
