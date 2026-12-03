@@ -62,6 +62,14 @@ struct UsdView: App
     Msg.logger.log(level: .info, "UsdView launched | USD v\(Pixar.version).")
   }
 
+  #if os(Android)
+    /// the app's private files folder, read here since swift 6.3 refuses the pixar namespace in AppUtils
+    nonisolated static var filesDir: String
+    {
+      Pixar.Bundler.androidFilesDir
+    }
+  #endif
+
   @State private var selectedPath: String? = nil
   @State private var isReady = false
   /// the display name of the render delegate drawing the viewport.

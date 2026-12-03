@@ -24,8 +24,10 @@ jobs:
           $python = python -c "import sys; print(sys.base_prefix)"
           if (-not (Test-Path "$python\include\pyconfig.h")) { throw "no python headers in $python" }
           "PYTHON_ROOT=$python" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+      # modules stay off for c++ as they are on macos, microsoft's c++ headers do not build as modules
       - name: 🔨 Build
         run: >-
           swift build --build-system swiftbuild --product UsdView
+          -Xcxx -fno-modules
           -Xcc "-I$env:PYTHON_ROOT\include" -Xcxx "-I$env:PYTHON_ROOT\include"
           -Xlinker "/LIBPATH:$env:PYTHON_ROOT\libs"

@@ -69,7 +69,7 @@ public func documentsDirPath() -> String
     // On Android, the working directory is `/` (no write permission).
     // Use the app's private files directory, which is already set by
     // UsdView.init() before createOrOpenScene() is called.
-    let filesDir = Pixar.Bundler.androidFilesDir
+    let filesDir = UsdView.filesDir
     return filesDir.isEmpty ? "/data/local/tmp" : filesDir
   #else
     return "."
