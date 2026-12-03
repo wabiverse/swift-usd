@@ -11,8 +11,11 @@
 
 set -euo pipefail
 
+# swiftpm opens every openusd package at once, more files than the 256 a mac shell allows by default
+ulimit -Sn 10240 2>/dev/null || true
+
 WABI="${WABI:-$HOME/wabi}"
-USD_VERSION="26.11.4"
+USD_VERSION="26.11.5"
 ORG="wabiverse"
 
 dry=0
@@ -33,13 +36,13 @@ done
 RELEASES=(
   "arcify||Handle braceless ifs, headers, out-params|"
   "imgui|v1.92.2|Share one ImGui when built dynamic|ImGui shared linkage"
-  "MetaversePythonFramework|v3.11.8|Dynamic Python.framework, add CPython|Python 3.11.8"
+  "MetaversePythonFramework|v3.11.9|Fix the Python product on Linux and Windows|Fix Linux and Windows"
   "MetaOneTBB|v2.0.0|oneTBB 2021.12, named libtbb.12 like upstream|oneTBB 2021.12"
   "MetaTBB|v1.1.0|Use oneTBB 2021.12|oneTBB 2021.12"
   "MetaOpenVDB|v1.1.0|Use oneTBB 2021.12|oneTBB 2021.12"
   "MetaOpenImageIO|v1.1.0|Use oneTBB 2021.12|oneTBB 2021.12"
-  "MetaMaterialX|v1.39.5|MaterialX 1.39.5, upstream include paths|MaterialX 1.39.5"
-  "MetaOpenSubdiv|v2.0.0|OpenSubdiv 3.6.1, upstream include paths|OpenSubdiv 3.6.1"
+  "MetaMaterialX|v1.39.6|Keep Metal and X11 sources off Android|Fix Android builds from a Mac"
+  "MetaOpenSubdiv|v2.0.1|Keep Metal sources off Android|Fix Android builds from a Mac"
 )
 
 # each repo=version released so far, what every manifest after it is raised to
@@ -63,6 +66,7 @@ release() {
   branch="$(git rev-parse --abbrev-ref HEAD)"
   say "$repo ($branch)"
   [ ! -f Package.swift ] || require Package.swift
+  [ ! -f Package.swift ] || pin Package.swift
 
   local renamed
   renamed="$(recased)"
@@ -111,6 +115,15 @@ require() {
   done
 }
 
+# the usd_* packages ask for each other at one exact version, so they all move together
+pin() {
+  local manifest="$1"
+  grep -qE '/\\\(name\)\.git", exact: "' "$manifest" || return 0
+  grep -qE "/\\\\\(name\)\.git\", exact: \"$USD_VERSION\"" "$manifest" && return 0
+  [ "$dry" = 0 ] || { echo "  asks for the usd_* packages at $USD_VERSION"; return 0; }
+  sed -i '' -E "s#(/\\\\\(name\)\.git\", exact: \")[^\"]+\"#\1$USD_VERSION\"#" "$manifest"
+}
+
 # checks
 command -v gh >/dev/null || { echo "gh is needed, brew install gh" >&2; exit 1; }
 gh auth status >/dev/null 2>&1 || { echo "sign in to github first, gh auth login" >&2; exit 1; }
@@ -123,7 +136,7 @@ for entry in "${RELEASES[@]}"; do
   IFS='|' read -r repo tag _ _ <<< "$entry"
   echo "  $repo ${tag:-(commit only)}"
 done
-echo "  swift-usd, then usd_* $USD_VERSION as $ORG/usd_* repos, then swift-usd rewired onto them and tagged v$USD_VERSION"
+echo "  the usd_* packages and swift-usd v$USD_VERSION"
 echo "  akari only has its local manifest updated and kraken rebuilt, it is never committed or pushed"
 if [ "$dry" = 0 ] && [ "$yes" = 0 ]; then
   read -r -p "go ahead? [y/N] " answer
@@ -147,11 +160,12 @@ for entry in "${RELEASES[@]}"; do
   [ -z "$tag" ] || released+=("$repo=${tag#v}")
 done
 
-# swift-usd's manifest names the usd_* packages once it is rewired, which happens after all of them are pushed,
-# so a run that stopped after that only has the rewired swift-usd left to commit, tag and push
-rewired="Depend on the per library OpenUSD $USD_VERSION packages"
+# once swift-usd is rewired openusd itself lives in the usd_* repos, every one is tagged before swift-usd asks for it
 if grep -q 'usd("usd_tf")' "$WABI/swift-usd/Package.swift"; then
-  release swift-usd "v$USD_VERSION" "$rewired" "$rewired"
+  for dir in "$WABI"/swift-usd-packages/usd_*/; do
+    release "swift-usd-packages/$(basename "$dir")" "v$USD_VERSION" "OpenUSD $USD_VERSION" "OpenUSD $USD_VERSION"
+  done
+  release swift-usd "v$USD_VERSION" "OpenUSD $USD_VERSION" "OpenUSD $USD_VERSION"
 else
   release swift-usd "" "Vanilla OpenUSD compatibility" ""
   publish=(Tools/publish-packages.sh --version "$USD_VERSION" --org "$ORG" --out "$WABI/swift-usd-packages")

@@ -174,8 +174,8 @@ let package = Package(
     .package(url: "https://github.com/wabiverse/MetaAlembic.git", from: "1.0.0"),
     .package(url: "https://github.com/wabiverse/MetaDraco.git", from: "1.0.0"),
     .package(url: "https://github.com/wabiverse/MetaPMC.git", from: "1.0.0"),
-    .package(url: "https://github.com/wabiverse/MetaMaterialX.git", from: "1.39.5"),
-    .package(url: "https://github.com/wabiverse/MetaOpenSubdiv.git", from: "2.0.0"),
+    .package(url: "https://github.com/wabiverse/MetaMaterialX.git", from: "1.39.6"),
+    .package(url: "https://github.com/wabiverse/MetaOpenSubdiv.git", from: "2.0.1"),
     .package(url: "https://github.com/wabiverse/MetaOpenImageIO.git", from: "1.1.0"),
     .package(url: "https://github.com/wabiverse/MetaOpenVDB.git", from: "1.1.0"),
     .package(url: "https://github.com/wabiverse/MetaPtex.git", from: "1.0.0"),
@@ -184,7 +184,7 @@ let package = Package(
     .package(url: "https://github.com/wabiverse/MetaImath.git", from: "1.0.0"),
     .package(url: "https://github.com/wabiverse/MetaOneTBB.git", from: "2.0.0"),
     .package(url: "https://github.com/wabiverse/MetaHDF5.git", from: "1.0.0"),
-    .package(url: "https://github.com/wabiverse/MetaversePythonFramework.git", from: "3.11.8"),
+    .package(url: "https://github.com/wabiverse/MetaversePythonFramework.git", from: "3.11.9"),
     .package(url: "https://github.com/swiftlang/swift-syntax", "601.0.0"..<"604.0.0"),
     .package(url: "https://github.com/swiftlang/swift-docc-plugin", from: "1.5.0"),
     .package(url: "https://github.com/apple/swift-log.git", from: "1.17.2"),
@@ -743,5 +743,5 @@ func usd(_ name: String) -> Package.Dependency
   if let root = ProcessInfo.processInfo.environment["SWIFTUSD_PACKAGES"] {
     return .package(path: "\(root)/\(name)")
   }
-  return .package(url: "https://github.com/wabiverse/\(name).git", exact: "26.11.4")
+  return .package(url: "https://github.com/wabiverse/\(name).git", exact: "26.11.5")
 }

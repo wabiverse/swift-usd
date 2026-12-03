@@ -16,6 +16,9 @@
 
 set -euo pipefail
 
+# swiftpm opens every openusd package at once, more files than the 256 a mac shell allows by default
+ulimit -Sn 10240 2>/dev/null || true
+
 root="$(cd "$(dirname "$0")/.." && pwd)"
 WABI="${WABI:-$(dirname "$root")}"
 work="$WABI/swift-usd-split-build"

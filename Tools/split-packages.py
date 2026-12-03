@@ -182,6 +182,9 @@ def manifest_for(package, targets, blocks, externals, platforms, helper_code, tb
   product = product_for(targets[-1])
   rewritten = [rewrite_block(blocks[t], package) for t in targets]
   rewritten[-1] = link_closure(rewritten[-1], targets[-1], blocks, package)
+  # usd_python's sources need python's headers, android has none
+  python = 'package: "usd_python"'
+  rewritten = [b.replace(python + ")", python + ", condition: .when(platforms: Arch.OS.python.platform))") for b in rewritten]
   packages = set().union(*(used_packages(b) for b in rewritten)) - {package}
   usd = sorted(p for p in packages if p.startswith("usd_"))
   other = sorted(p for p in packages if not p.startswith("usd_"))
@@ -197,13 +200,21 @@ import Foundation
 import PackageDescription
 
 {tbb_code}
+/// every openusd library is its own dynamic library like upstream's
+/// swift before 6.4 plans a build by walking every path between dynamic libraries and never finishes with this many
+#if compiler(>=6.4)
+let libraryType: Product.Library.LibraryType? = .dynamic
+#else
+let libraryType: Product.Library.LibraryType? = nil
+#endif
+
 let package = Package(
   name: "{package}",
 {platforms}
   products: [
     .library(
       name: "{product}",
-      type: .dynamic,
+      type: libraryType,
       targets: [{targets_list}]
     ),
   ],
