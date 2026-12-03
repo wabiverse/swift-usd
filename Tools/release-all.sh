@@ -15,7 +15,7 @@ set -euo pipefail
 ulimit -Sn 10240 2>/dev/null || true
 
 WABI="${WABI:-$HOME/wabi}"
-USD_VERSION="26.11.5"
+USD_VERSION="26.11.6"
 ORG="wabiverse"
 
 dry=0
@@ -34,15 +34,30 @@ done
 # in dependency order, each one asks for every tag released before it
 # everything that reaches onetbb moves together, its library is now named tbb.12 like onetbb's own build
 RELEASES=(
-  "arcify||Handle braceless ifs, headers, out-params|"
-  "imgui|v1.92.2|Share one ImGui when built dynamic|ImGui shared linkage"
+  "imgui|v1.92.3|Name the Windows libraries glfw calls|Fix Windows builds"
   "MetaversePythonFramework|v3.11.9|Fix the Python product on Linux and Windows|Fix Linux and Windows"
-  "MetaOneTBB|v2.0.1|Fix x86 builds|Fix x86 builds"
-  "MetaTBB|v1.1.0|Use oneTBB 2021.12|oneTBB 2021.12"
-  "MetaOpenVDB|v1.1.1|Fix the module map on Linux|Fix Linux builds"
-  "MetaOpenImageIO|v1.1.0|Use oneTBB 2021.12|oneTBB 2021.12"
-  "MetaMaterialX|v1.39.6|Keep Metal and X11 sources off Android|Fix Android builds from a Mac"
-  "MetaOpenSubdiv|v2.0.3|Find oneTBB on Linux|Fix Linux builds"
+  "MetaMicrosoftSTL|v1.0.1|Link statically on Windows|Fix Windows builds"
+  "MetaDEFLATE|v1.0.1|Link statically on Windows|Fix Windows builds"
+  "MetaLZ4|v1.0.1|Link statically on Windows|Fix Windows builds"
+  "MetaLZMA2|v1.0.1|Link statically on Windows|Fix Windows builds"
+  "MetaZStandard|v1.0.1|Link statically on Windows|Fix Windows builds"
+  "MetaDraco|v1.0.1|Link statically on Windows|Fix Windows builds"
+  "MetaPMC|v1.0.1|Link statically on Windows|Fix Windows builds"
+  "MetaImath|v1.0.1|Link statically on Windows|Fix Windows builds"
+  "MetaOneTBB|v2.0.2|Export oneTBB's API from tbb12.dll|Fix Windows builds"
+  "MetaTBB|v1.1.1|Link statically on Windows|Fix Windows builds"
+  "MetaBlosc|v1.0.1|Link statically on Windows|Fix Windows builds"
+  "MetaTIFF|v1.0.2|Configure for Windows|Fix Windows builds"
+  "MetaOpenEXR|v1.0.1|Export OpenEXR's API on Windows|Fix Windows builds"
+  "MetaMiniZip|v1.0.1|Use zlib from a package on Windows|Fix Windows builds"
+  "MetaOpenTimelineIO|v1.0.1|Link statically on Windows|Fix Windows builds"
+  "MetaOpenImageIO_Util|v1.0.2|Link statically on Windows|Fix Windows builds"
+  "MetaAlembic|v1.0.1|Link statically on Windows|Fix Windows builds"
+  "MetaOpenVDB|v1.1.2|Export the assert function on Windows|Fix Windows builds"
+  "MetaOpenColorIO|v1.0.1|Name the Windows libraries it calls|Fix Windows builds"
+  "MetaOpenImageIO|v1.1.1|Name the Windows libraries it calls|Fix Windows builds"
+  "MetaMaterialX|v1.39.7|Link statically on Windows|Fix Windows builds"
+  "MetaOpenSubdiv|v2.0.4|Keep windows.h from defining min and max|Fix Windows builds"
 )
 
 # each repo=version released so far, what every manifest after it is raised to
