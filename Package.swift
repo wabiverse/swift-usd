@@ -542,14 +542,14 @@ enum Arch
       ] + winUIBackend + androidBackend
     }
 
-    // use apple's precompiled binaries on darwin platforms,
-    // build from source elsewhere or if SWIFTUSD_BUILD_FROM_SOURCE=1
+    // openusd is built from source, WITH_APPLE_SWIFTUSD=1 uses
+    // apple's precompiled binaries instead on darwin platforms
     public static var usesPrecompiledOpenUSD: Bool
     {
       let isOnAndroid = ProcessInfo.processInfo.environment["SWIFTUSD_ANDROID_SUPPORT_ENABLED"] == "1"
 
       #if os(macOS)
-        return !isOnAndroid && ProcessInfo.processInfo.environment["SWIFTUSD_BUILD_FROM_SOURCE"] != "1"
+        return !isOnAndroid && ProcessInfo.processInfo.environment["WITH_APPLE_SWIFTUSD"] == "1"
       #else
         // precompiled binaries aren't yet supported on
         // Linux, Android, Windows, or WebAssembly.

@@ -102,7 +102,8 @@ for manifest in "$akari/Package.swift" "$staged/Package.swift" "$packages"/*/Pac
 done
 
 cd "$akari"
-export SWIFTUSD_PACKAGES="$packages" SWIFT_COLLECTIVE_DYNAMIC_LIBRARIES=1 SWIFTUSD_BUILD_FROM_SOURCE=1
+export SWIFTUSD_PACKAGES="$packages" SWIFT_COLLECTIVE_DYNAMIC_LIBRARIES=1
+unset WITH_APPLE_SWIFTUSD
 
 say "resolving"
 swift package resolve
