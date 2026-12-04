@@ -15,7 +15,7 @@ set -euo pipefail
 ulimit -Sn 10240 2>/dev/null || true
 
 WABI="${WABI:-$HOME/wabi}"
-USD_VERSION="26.11.8"
+USD_VERSION="26.11.9"
 ORG="wabiverse"
 
 dry=0
@@ -34,16 +34,8 @@ done
 # in dependency order, each one asks for every tag released before it
 # a package whose dependency moves gets a new tag too, so every one asks for the latest
 RELEASES=(
-  "MetaOneTBB|v2.0.3|Add oneTBB's own include paths|tbb/tbb.h and oneapi/tbb.h work as they do in an oneTBB install"
-  "MetaTBB|v1.1.2|Ask for MetaOneTBB 2.0.3|Ask for MetaOneTBB 2.0.3"
-  "MetaOpenVDB|v1.1.3|Ask for MetaOneTBB 2.0.3|Ask for MetaOneTBB 2.0.3"
-  "MetaOpenImageIO|v1.1.2|Ask for MetaOneTBB 2.0.3|Ask for MetaOneTBB 2.0.3"
-  "MetaOpenImageIO_Util|v1.0.3|Ask for MetaOpenImageIO 1.1.2|Ask for MetaOpenImageIO 1.1.2"
-  "MetaMaterialX|v1.39.8|Ask for MetaOpenImageIO 1.1.2|Ask for MetaOpenImageIO 1.1.2"
-  "MetaOpenSubdiv|v2.0.5|Ask for MetaOneTBB 2.0.3|Ask for MetaOneTBB 2.0.3"
-  "MetaversePythonFramework|v3.11.10|Find the standard library inside a swift-bundler app|Find the standard library inside a swift-bundler app"
-  "MetaEmbree|v4.3.3|Embree 4.3.3|Embree 4.3.3"
-  "MetaPySide|v6.10.3|PySide 6.10.3|PySide 6.10.3"
+  "MetaOpenSubdiv|v2.0.6|Define M_PI when it is missing|Define M_PI when it is missing"
+  "MetaOneTBB|v2.0.5|Clear the interface macro for swift on windows|Clear the interface macro for swift on windows"
 )
 
 # each repo=version released so far, what every manifest after it is raised to

@@ -552,7 +552,12 @@ public extension Usd.Stage
   @discardableResult
   func getMetadata(_ key: String, _ value: inout Int) -> Bool
   {
-    GetMetadata(Tf.Token(key), &value)
+    // openusd stores int64, and passing an int here crashes the swift compiler on windows
+    var stored = Int64(value)
+    let found = GetMetadata(Tf.Token(key), &stored)
+    value = Int(stored)
+
+    return found
   }
 
   @discardableResult

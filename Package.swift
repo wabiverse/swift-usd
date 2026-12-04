@@ -839,5 +839,5 @@ func usd(_ name: String) -> Package.Dependency
   if let root = ProcessInfo.processInfo.environment["SWIFTUSD_PACKAGES"] {
     return .package(path: "\(root)/\(name)")
   }
-  return .package(url: "https://github.com/wabiverse/\(name).git", exact: "26.11.8")
+  return .package(url: "https://github.com/wabiverse/\(name).git", exact: "26.11.9")
 }

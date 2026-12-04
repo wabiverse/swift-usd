@@ -26,7 +26,8 @@ public extension Hydra
     private let isZUp: Bool
 
     /// The underlying camera this orbit controller drives.
-    public var gfCamera = Gf.Camera()
+    /// swift only finds openusd types through ``Gf`` after a file has used ``Pixar``.
+    public var gfCamera = Pixar.GfCamera()
 
     /// Orbit rotation around `focus`, in degrees (Z, then X, then Y).
     public var rotation = Pixar.GfVec3d(0.0)

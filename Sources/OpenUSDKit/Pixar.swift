@@ -23,6 +23,8 @@ import CxxStdlib
   @_exported import OpenUSD
 
   let SWIFTUSD_EVOLUTION: Int32 = 0
+
+  public typealias Pixar = pxr
 #endif
 
 /**
@@ -32,11 +34,8 @@ import CxxStdlib
  *
  * The **Pixar** namespace is the top level namespace for all **USD** types in swift.
  * It is the c++ **pxr** namespace, which openusd forwards to its versioned internal
- * namespace, so symbols match a vanilla openusd build and any usd plugin links against them. */
-public typealias Pixar = pxr
-
-/* --- xxx --- */
-
+ * namespace, so symbols match a vanilla openusd build and any usd plugin links against them.
+ * ``USDOverlays`` declares it. */
 public extension Pixar
 {
   /**
