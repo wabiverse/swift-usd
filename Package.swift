@@ -182,7 +182,7 @@ let package = Package(
     .package(url: "https://github.com/wabiverse/MetaOpenColorIO.git", from: "1.0.1"),
     .package(url: "https://github.com/wabiverse/MetaOpenEXR.git", from: "1.0.1"),
     .package(url: "https://github.com/wabiverse/MetaImath.git", from: "1.0.1"),
-    .package(url: "https://github.com/wabiverse/MetaOneTBB.git", from: "2.0.4"),
+    .package(url: "https://github.com/wabiverse/MetaOneTBB.git", from: "2.0.5"),
     .package(url: "https://github.com/wabiverse/MetaHDF5.git", from: "1.0.0"),
     .package(url: "https://github.com/wabiverse/MetaversePythonFramework.git", from: "3.11.10"),
     .package(url: "https://github.com/swiftlang/swift-syntax", "601.0.0"..<"604.0.0"),
@@ -220,7 +220,6 @@ let package = Package(
         .define("_ALLOW_KEYWORD_MACROS", to: "1", .when(platforms: [.windows])),
         .define("static_assert(_conditional, ...)", to: "", .when(platforms: [.windows])),
         .define("NOMINMAX", .when(platforms: [.windows])),
-        .define("WIN32_LEAN_AND_MEAN", .when(platforms: [.windows])),
         .define("_LIBCPP_ABI_NO_COMPRESSED_PAIR_PADDING"),
       ],
       swiftSettings: [
@@ -238,7 +237,6 @@ let package = Package(
         .define("_ALLOW_KEYWORD_MACROS", to: "1", .when(platforms: [.windows])),
         .define("static_assert(_conditional, ...)", to: "", .when(platforms: [.windows])),
         .define("NOMINMAX", .when(platforms: [.windows])),
-        .define("WIN32_LEAN_AND_MEAN", .when(platforms: [.windows])),
         .define("_LIBCPP_ABI_NO_COMPRESSED_PAIR_PADDING"),
       ],
       swiftSettings: [
@@ -258,7 +256,6 @@ let package = Package(
         .define("_ALLOW_KEYWORD_MACROS", to: "1", .when(platforms: [.windows])),
         .define("static_assert(_conditional, ...)", to: "", .when(platforms: [.windows])),
         .define("NOMINMAX", .when(platforms: [.windows])),
-        .define("WIN32_LEAN_AND_MEAN", .when(platforms: [.windows])),
         .define("_LIBCPP_ABI_NO_COMPRESSED_PAIR_PADDING"),
       ],
       swiftSettings: [
@@ -413,7 +410,6 @@ let package = Package(
         .define("_ALLOW_KEYWORD_MACROS", to: "1", .when(platforms: [.windows])),
         .define("static_assert(_conditional, ...)", to: "", .when(platforms: [.windows])),
         .define("NOMINMAX", .when(platforms: [.windows])),
-        .define("WIN32_LEAN_AND_MEAN", .when(platforms: [.windows])),
         .define("_LIBCPP_ABI_NO_COMPRESSED_PAIR_PADDING"),
       ],
       swiftSettings: [
@@ -432,7 +428,6 @@ let package = Package(
         .define("_ALLOW_KEYWORD_MACROS", to: "1", .when(platforms: [.windows])),
         .define("static_assert(_conditional, ...)", to: "", .when(platforms: [.windows])),
         .define("NOMINMAX", .when(platforms: [.windows])),
-        .define("WIN32_LEAN_AND_MEAN", .when(platforms: [.windows])),
         .define("_LIBCPP_ABI_NO_COMPRESSED_PAIR_PADDING"),
       ],
       swiftSettings: [
@@ -450,7 +445,6 @@ let package = Package(
         .define("_ALLOW_KEYWORD_MACROS", to: "1", .when(platforms: [.windows])),
         .define("static_assert(_conditional, ...)", to: "", .when(platforms: [.windows])),
         .define("NOMINMAX", .when(platforms: [.windows])),
-        .define("WIN32_LEAN_AND_MEAN", .when(platforms: [.windows])),
         .define("_LIBCPP_ABI_NO_COMPRESSED_PAIR_PADDING"),
       ],
       swiftSettings: [
