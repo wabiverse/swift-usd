@@ -10,24 +10,8 @@
  *  . x x x . o o o . x x x . : : : .    o  x  o    . : : : .
  * ---------------------------------------------------------------- */
 
-#if canImport(UsdLux)
-  import UsdLux
-#else
-  import OpenUSD
-#endif
-
-public typealias UsdLuxLightAPI = Pixar.UsdLuxLightAPI
-
 public extension UsdLux
 {
-  typealias LuxLightAPI = UsdLuxLightAPI
-}
-
-public extension UsdLux.LuxLightAPI
-{
-  @discardableResult
-  static func apply(_ prim: Usd.Prim) -> UsdLux.LuxLightAPI
-  {
-    UsdLux.LuxLightAPI.Apply(prim)
-  }
+  @available(*, deprecated, renamed: "LightAPI")
+  typealias LuxLightAPI = LightAPI
 }

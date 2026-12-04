@@ -17,14 +17,88 @@
   import OpenUSD
 #endif
 
-public typealias VtVec3fArray = Pixar.VtVec3fArray
-public typealias VtFloatArray = Pixar.VtFloatArray
+#if canImport(Vt)
+  public extension Vt
+  {
+    /// What lets openusd's arrays be used as swift collections, and written as literals.
+    protocol ArrayValue: RandomAccessCollection, ExpressibleByArrayLiteral where Index == Int, ArrayLiteralElement == Element
+    {
+      func size() -> Int
 
-public extension Vt
-{
-  typealias Vec3fArray = VtVec3fArray
-  typealias FloatArray = VtFloatArray
-}
+      /// Read only access to the shared storage.
+      static func pointer(_ array: Self) -> UnsafePointer<Element>?
+
+      /// One copy from a contiguous buffer.
+      static func copy(_ elements: UnsafePointer<Element>?, _ count: Int) -> Self
+    }
+  }
+
+  public extension Vt.ArrayValue
+  {
+    init<S: Sequence>(_ elements: S) where S.Element == Element
+    {
+      self = ContiguousArray(elements).withUnsafeBufferPointer { Self.copy($0.baseAddress, $0.count) }
+    }
+
+    init(arrayLiteral elements: Element...)
+    {
+      self.init(elements)
+    }
+
+    var startIndex: Int
+    {
+      0
+    }
+
+    var endIndex: Int
+    {
+      size()
+    }
+
+    subscript(position: Int) -> Element
+    {
+      precondition(position >= 0 && position < size(), "index out of range")
+
+      return Self.pointer(self)![position]
+    }
+
+    func withContiguousStorageIfAvailable<R>(_ body: (UnsafeBufferPointer<Element>) throws -> R) rethrows -> R?
+    {
+      try body(UnsafeBufferPointer(start: Self.pointer(self), count: size()))
+    }
+  }
+#endif
+
+#if canImport(Vt)
+  public extension Vt.ArrayValue where Self: Equatable, Element: Equatable
+  {
+    static func == (lhs: Self, rhs: Self) -> Bool
+    {
+      lhs.elementsEqual(rhs)
+    }
+  }
+
+  public extension Vt.ArrayValue where Self: Hashable, Element: Hashable
+  {
+    func hash(into hasher: inout Hasher)
+    {
+      hasher.combine(count)
+
+      for element in self
+      {
+        hasher.combine(element)
+      }
+    }
+  }
+
+  public extension Vt.ArrayValue where Self: CustomStringConvertible
+  {
+    var description: String
+    {
+      "[" + map { "\($0)" }.joined(separator: ", ") + "]"
+    }
+  }
+#endif
 
 #if !canImport(Gf)
   public extension Overlay

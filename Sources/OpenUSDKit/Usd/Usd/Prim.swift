@@ -91,20 +91,22 @@ public extension Usd
 }
 
 #if canImport(Usd)
-extension Usd.Prim: Hashable
-{
-  public func hash(into hasher: inout Hasher) {
-    hasher.combine(name)
-  }
-  
-  public static func == (lhs: Pixar.UsdPrim, rhs: Pixar.UsdPrim) -> Bool
+  /// Two prims are equal when they are the same one, on the same stage.
+  extension Usd.Prim: Hashable
   {
-    lhs.name == rhs.name
+    public func hash(into hasher: inout Hasher)
+    {
+      hasher.combine(Overlay.GetHash(self))
+    }
+
+    public static func == (lhs: Pixar.UsdPrim, rhs: Pixar.UsdPrim) -> Bool
+    {
+      Overlay.IsSame(lhs, rhs)
+    }
   }
-}
 #endif
 
-extension Usd.Prim: Prim
+extension Usd.Prim
 {
   /**
    * Sets the documentation string for this layer. */
@@ -167,17 +169,15 @@ extension Usd.Prim: Prim
     set { SetTypeName(newValue) }
   }
 
-  public var children: [any Prim]
+  /// The prims right below this one.
+  public var children: [Usd.Prim]
   {
     IteratorSequence(GetChildren()).map { $0 }
   }
 
-  /// The prim's direct children as concrete `Usd.Prim`s. Unlike `children`,
-  /// which erases them to `any Prim`, these can be passed straight to APIs that
-  /// take a `Usd.Prim` (e.g. `UsdGeomBBoxCache.computeWorldBound`).
   public var childPrims: [Usd.Prim]
   {
-    IteratorSequence(GetChildren()).map { $0 }
+    children
   }
   
   public var isActive: Bool
@@ -376,12 +376,6 @@ extension Usd.Prim: Prim
                               variability: Sdf.Variability = .varying) -> Usd.Attribute?
   {
     CreateAttribute(nameComponents, Sdf.getValueType(for: typeName), variability).validOrNil
-  }
-  
-  /// Like GetProperties(), but exclude all relationships from the result.
-  public var attributes: Pixar.UsdAttributeVector
-  {
-    GetAttributes()
   }
   
   /// Like `attributes`, but exclude attributes without authored scene

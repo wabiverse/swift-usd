@@ -65,6 +65,23 @@ A Swift-native, cross-platform framework for building OpenUSD applications - bri
 Linux, Windows, and Apple platforms through syntactically pleasing Swift OpenUSD APIs, a composable Hydra viewport,
 native UI, and real-time workflows. Unbound from any single vendor's GPU or platform.
 
+### **How is this different from [apple/SwiftUsd](https://github.com/apple/SwiftUsd)?**
+
+swift-usd builds OpenUSD from Pixar's source, with the same symbols as a `build_usd.py` build of the same version, so:
+
+- Your Swift app can load existing C++ plugins, like render delegates.
+- Plugins built with swift-usd load in `usdview` and other OpenUSD apps.
+
+swift-usd also has:
+
+- A Swift API for every schema, `light.inputs.intensity = 500`.
+- HydraKit, a Metal Hydra viewport for SwiftCrossUI apps.
+- The OpenUSD Python bindings on macOS, which you can try yourself by downloading and launching the [usdview app bundle](https://github.com/wabiverse/Akari/releases/download/v0.0.8/usdview-macOS-arm64.zip).
+- Linux and Android support, with Windows in progress.
+
+apple/SwiftUsd is precompiled and maintained by Apple. Set `WITH_APPLE_SWIFTUSD=1` to build
+against it instead, the Swift API in this package stays the same.
+
 ##### Example of creating a new USD stage with a transform and a sphere in Swift.
 ```swift
 import Foundation
@@ -95,15 +112,69 @@ enum Creator
 
 ##### Example of creating the same USD stage above, declaratively.
 ```swift
-USDStage("HelloWorldExample", ext: .usd)
+Usd.Stage.createNew("HelloWorldExample.usd")
 {
-  USDPrim("Hello", type: .xform)
+  UsdGeom.Xform.define("Hello")
   {
-    USDPrim("World", type: .sphere)
+    UsdGeom.Sphere.define("World")
+      .set(\.radius, to: 2)
+      .set(\.primvars.displayColor, to: [[1, 0.2, 0.1]])
+      .translate(0, 1, 0)
   }
+
+  UsdLux.SphereLight.define("Light")
+    .set(\.inputs.intensity, to: 500)
+    .apply(UsdLux.ShapingAPI.self) { $0.inputs.shaping.focus = 2 }
 }
 .set(doc: "Hello World Example (Swift)!")
 .save()
+```
+
+##### Example of reading and writing properties.
+`inputs:shaping:focus` in a USD file is `inputs.shaping.focus` in Swift.
+```swift
+let light = UsdLux.SphereLight.define(stage, path: "/Light")
+
+light.inputs.radius = 0.5                              // float inputs:radius = 0.5
+light.at(24).inputs.intensity = 900                    // a time sample
+light.timeSamples.inputs.intensity = [1: 0, 24: 900]   // every time sample
+light.attributes.inputs.intensity.hasAuthoredValue     // the attribute itself
+light.names.inputs.intensity                           // "inputs:intensity"
+
+let mesh = UsdGeom.Mesh.define(stage, path: "/Mesh")
+
+mesh.points = [[0, 0, 0], [1, 0, 0], [0, 1, 0]]
+mesh.subdivisionScheme = .none
+mesh.points = nil                                      // clears what is authored
+
+for attribute in mesh.attributes where attribute.hasAuthoredValue
+{
+  print(attribute.name, attribute.timeSamples)
+}
+```
+
+##### Example of adding your own properties, without a schema.
+```swift
+struct Studio: Usd.Namespace
+{
+  let film = Film()
+
+  struct Film: Usd.Namespace
+  {
+    let grain = Usd.Property<Float>(0.1)
+    let tint = Usd.Property(Gf.Vec3f(1, 1, 1), type: .color3f)
+  }
+}
+
+extension Usd.Properties
+{
+  var studio: Studio { .shared }
+}
+
+let camera = UsdGeom.Camera.define(stage, path: "/Camera")
+
+camera.studio.film.grain = 0.5                         // custom float studio:film:grain = 0.5
+camera.at(24).studio.film.grain = 1
 ```
 
 ##### Example of composing a Hydra viewport with [**SwiftCrossUI**](https://github.com/moreSwift/swift-cross-ui)
@@ -111,6 +182,7 @@ USDStage("HelloWorldExample", ext: .usd)
 import Foundation
 import OpenUSDKit
 import HydraKit
+import HydraKitUI
 import SwiftCrossUI
 
 @main
@@ -204,6 +276,7 @@ let package = Package(
         .product(name: "OpenUSDKit", package: "swift-usd"),
         // (optional) compose Hydra.Viewport with SwiftCrossUI apps.
         .product(name: "HydraKit", package: "swift-usd"),
+        .product(name: "HydraKitUI", package: "swift-usd"),
       ],
       cxxSettings: [
         // forces swift's internal clang header parser to use a

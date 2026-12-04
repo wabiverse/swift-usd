@@ -33,6 +33,47 @@ public extension Sdf.AssetPath
   }
 }
 
+extension Sdf.AssetPath: ExpressibleByStringLiteral
+{
+  public init(stringLiteral path: String)
+  {
+    self.init(path)
+  }
+}
+
+#if canImport(Sdf)
+  public extension Sdf.AssetPath
+  {
+    /// The path as it was written.
+    var path: String
+    {
+      String(cString: Overlay.GetAssetPathText(self))
+    }
+
+    /// Where the path was found, or empty when it was not resolved.
+    var resolvedPath: String
+    {
+      String(cString: Overlay.GetAssetPathResolvedText(self))
+    }
+  }
+
+  extension SdfAssetPath: Comparable, Hashable
+  {
+    public func hash(into hasher: inout Hasher)
+    {
+      hasher.combine(path)
+    }
+  }
+
+  extension SdfAssetPath: CustomStringConvertible
+  {
+    public var description: String
+    {
+      path
+    }
+  }
+#endif
+
 #if !canImport(Ar)
 extension Overlay
 {

@@ -15,7 +15,7 @@ set -euo pipefail
 ulimit -Sn 10240 2>/dev/null || true
 
 WABI="${WABI:-$HOME/wabi}"
-USD_VERSION="26.11.9"
+USD_VERSION="26.11.10"
 ORG="wabiverse"
 
 dry=0
@@ -34,8 +34,7 @@ done
 # in dependency order, each one asks for every tag released before it
 # a package whose dependency moves gets a new tag too, so every one asks for the latest
 RELEASES=(
-  "MetaOpenSubdiv|v2.0.6|Define M_PI when it is missing|Define M_PI when it is missing"
-  "MetaOneTBB|v2.0.5|Clear the interface macro for swift on windows|Clear the interface macro for swift on windows"
+  "MetaMaterialX|v1.39.9|Build for iOS and visionOS|Build for iOS and visionOS"
 )
 
 # each repo=version released so far, what every manifest after it is raised to
@@ -143,12 +142,12 @@ pin() {
 # checks
 command -v gh >/dev/null || { echo "gh is needed, brew install gh" >&2; exit 1; }
 gh auth status >/dev/null 2>&1 || { echo "sign in to github first, gh auth login" >&2; exit 1; }
-for entry in "${RELEASES[@]}"; do
+for entry in ${RELEASES[@]+"${RELEASES[@]}"}; do
   [ -f "$WABI/${entry%%|*}/Package.swift" ] || { echo "$WABI/${entry%%|*} has no package" >&2; exit 1; }
 done
 
 say "this will commit, tag and push"
-for entry in "${RELEASES[@]}"; do
+for entry in ${RELEASES[@]+"${RELEASES[@]}"}; do
   IFS='|' read -r repo tag _ _ <<< "$entry"
   echo "  $repo ${tag:-(commit only)}"
 done
@@ -170,7 +169,7 @@ if [ "$verify" = 1 ]; then
 fi
 
 # the packages swift-usd depends on
-for entry in "${RELEASES[@]}"; do
+for entry in ${RELEASES[@]+"${RELEASES[@]}"}; do
   IFS='|' read -r repo tag message tag_message <<< "$entry"
   release "$repo" "$tag" "$message" "$tag_message"
   [ -z "$tag" ] || released+=("$repo=${tag#v}")

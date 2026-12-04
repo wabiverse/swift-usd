@@ -21,11 +21,12 @@ struct OpenUSD: AsyncParsableCommand
 
   static let configuration = CommandConfiguration(
     commandName: "openusd",
-    abstract: "A tool for updating the version of USD in the current package.",
+    abstract: "A tool for updating the version of USD in the current package, and its Swift API.",
     version: "v" + version.description,
     shouldDisplay: true,
     subcommands: [
-      UpdateCommand.self
+      UpdateCommand.self,
+      SchemasCommand.self
     ]
   )
 

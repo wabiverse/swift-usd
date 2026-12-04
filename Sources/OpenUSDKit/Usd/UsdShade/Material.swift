@@ -16,27 +16,8 @@
   import OpenUSD
 #endif
 
-public typealias UsdShadeMaterial = Pixar.UsdShadeMaterial
-
-public extension UsdShade
-{
-  typealias Material = UsdShadeMaterial
-}
-
 public extension UsdShade.Material
 {
-  @discardableResult
-  static func define(_ stage: UsdStage, path: Sdf.Path) -> UsdShade.Material
-  {
-    UsdShade.Material.Define(Overlay.TfWeakPtr(stage), path)
-  }
-
-  @discardableResult
-  static func define(_ stage: UsdStage, path: String) -> UsdShade.Material
-  {
-    UsdShade.Material.define(stage, path: .init(path))
-  }
-
   @discardableResult
   func createSurfaceOutput(renderContext: Tf.Token) -> UsdShade.Output
   {

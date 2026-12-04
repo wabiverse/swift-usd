@@ -127,6 +127,21 @@ public extension Usd.Attribute
   }
 }
 
+#if canImport(Usd)
+  extension UsdAttribute: Hashable
+  {
+    public static func == (lhs: Self, rhs: Self) -> Bool
+    {
+      Overlay.IsSame(lhs, rhs)
+    }
+
+    public func hash(into hasher: inout Hasher)
+    {
+      hasher.combine(Overlay.GetHash(self))
+    }
+  }
+#endif
+
 #if !canImport(Usd)
 extension Overlay
 {

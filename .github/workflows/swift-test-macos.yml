@@ -1,0 +1,21 @@
+name: Run Tests (macOS arm64)
+
+on: [push]
+
+jobs:
+  test:
+    name: Swift ${{ matrix.swift }} on ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [macos-26]
+        swift: ["6.3.2"]
+    runs-on: ${{ matrix.os }}
+    env:
+      SWIFT_COLLECTIVE_DYNAMIC_LIBRARIES: 1
+    steps:
+      - uses: actions/checkout@v4
+      - name: 🧪 Test
+        run: |
+          # swiftpm opens every openusd package at once, more files than a mac shell allows by default
+          ulimit -Sn 10240
+          swift test

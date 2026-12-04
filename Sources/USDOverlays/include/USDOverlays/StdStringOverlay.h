@@ -15,6 +15,7 @@
 
 #include "Ar/resolvedPath.h"
 #include "Arch/systemInfo.h"
+#include "Gf/half.h"
 #include "Plug/registry.h"
 #include "Sdf/assetPath.h"
 #include "Sdf/layer.h"
@@ -28,6 +29,7 @@
 #include "Usd/object.h"
 #include "Usd/prim.h"
 #include "Usd/references.h"
+#include "Usd/relationship.h"
 #include "Usd/stage.h"
 #include "Usd/timeCode.h"
 #include "UsdShade/shader.h"
@@ -70,6 +72,18 @@ namespace Overlay
   PXR_NS::UsdAttribute CreateIdAttr(const PXR_NS::UsdShadeShader &shader, const char *defaultValue, bool writeSparsely);
     
   typedef std::vector<std::string> String_Vector;
+  typedef std::vector<double> Double_Vector;
+
+  /// swift does not see the operator that turns a half into a float.
+  inline float GetFloat(const PXR_NS::GfHalf &value) { return value; }
+
+  /// the same comparison and hash openusd uses, neither one throws when the stage is gone.
+  inline bool IsSame(const PXR_NS::UsdPrim &a, const PXR_NS::UsdPrim &b) { return a == b; }
+  inline size_t GetHash(const PXR_NS::UsdPrim &object) { return hash_value(object); }
+  inline bool IsSame(const PXR_NS::UsdAttribute &a, const PXR_NS::UsdAttribute &b) { return a == b; }
+  inline size_t GetHash(const PXR_NS::UsdAttribute &object) { return hash_value(object); }
+  inline bool IsSame(const PXR_NS::UsdRelationship &a, const PXR_NS::UsdRelationship &b) { return a == b; }
+  inline size_t GetHash(const PXR_NS::UsdRelationship &object) { return hash_value(object); }
 
   std::vector<std::string> MakeStringVector();
   std::vector<std::string> PushBackPath(std::vector<std::string> paths, const char *path);
@@ -93,6 +107,8 @@ namespace Overlay
   /// via `String(cString:)` (a plain Swift API, not `CxxStdlib`).
   const char *GetPathText(const PXR_NS::SdfPath &path);
   const char *GetPathNameText(const PXR_NS::SdfPath &path);
+  inline const char *GetAssetPathText(const PXR_NS::SdfAssetPath &path) { return path.GetAssetPath().c_str(); }
+  inline const char *GetAssetPathResolvedText(const PXR_NS::SdfAssetPath &path) { return path.GetResolvedPath().c_str(); }
   const char *GetTokenText(const PXR_NS::TfToken &token);
   const char *GetResolvedPathText(const PXR_NS::ArResolvedPath &path);
   const char *ExportStageToString(const PXR_NS::UsdStage &stage, bool addSourceFileComment);

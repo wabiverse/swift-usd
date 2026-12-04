@@ -16,78 +16,59 @@
   import OpenUSD
 #endif
 
-public typealias UsdGeomCurves = Pixar.UsdGeomCurves
-
-public extension UsdGeom
+public extension UsdGeom.Curves
 {
-  typealias Curves = UsdGeomCurves
-}
-
-@Xformable
-extension UsdGeom.Curves: GeomXformable
-{
-  public static func get(_ stage: UsdStage, path: Sdf.Path) -> UsdGeom.Curves
-  {
-    UsdGeom.Curves.Get(Overlay.TfWeakPtr(stage), path)
-  }
-
-  public static func get(_ stage: UsdStage, path: String) -> UsdGeom.Curves
-  {
-    UsdGeom.Curves.get(stage, path: .init(path))
-  }
-
-  public func getCurveVertexCountsAttr() -> Usd.Attribute
+  func getCurveVertexCountsAttr() -> Usd.Attribute
   {
     GetCurveVertexCountsAttr()
   }
 
   @discardableResult
-  public func createCurveVertexCountsAttr(_ defaultValue: Vt.Value = Vt.Value(),
-                                          writeSparsely: Bool = false) -> Usd.Attribute
+  func createCurveVertexCountsAttr(_ defaultValue: Vt.Value = Vt.Value(),
+                                   writeSparsely: Bool = false) -> Usd.Attribute
   {
     CreateCurveVertexCountsAttr(defaultValue, writeSparsely)
   }
 
-  public func getWidthsAttr() -> Usd.Attribute
+  func getWidthsAttr() -> Usd.Attribute
   {
     GetWidthsAttr()
   }
 
   @discardableResult
-  public func createWidthsAttr(_ defaultValue: Vt.Value = Vt.Value(),
+  func createWidthsAttr(_ defaultValue: Vt.Value = Vt.Value(),
                                writeSparsely: Bool = false) -> Usd.Attribute
   {
     CreateWidthsAttr(defaultValue, writeSparsely)
   }
 
-  public func getWidthsInterpolation() -> Tf.Token
+  func getWidthsInterpolation() -> Tf.Token
   {
     GetWidthsInterpolation()
   }
 
   @discardableResult
-  public mutating func setWidthsInterpolation(_ interpolation: Tf.Token) -> Bool
+  mutating func setWidthsInterpolation(_ interpolation: Tf.Token) -> Bool
   {
     SetWidthsInterpolation(interpolation)
   }
 
-  public static func computeExtent(points: Vt.Vec3fArray,
-                                   widths: Vt.FloatArray,
-                                   extent: inout Vt.Vec3fArray) -> Bool
+  static func computeExtent(points: Vt.Vec3fArray,
+                            widths: Vt.FloatArray,
+                            extent: inout Vt.Vec3fArray) -> Bool
   {
     UsdGeom.Curves.ComputeExtent(points, widths, &extent)
   }
 
-  public static func computeExtent(points: Vt.Vec3fArray,
-                                   widths: Vt.FloatArray,
-                                   transform: Gf.Matrix4d,
-                                   extent: inout Vt.Vec3fArray) -> Bool
+  static func computeExtent(points: Vt.Vec3fArray,
+                            widths: Vt.FloatArray,
+                            transform: Gf.Matrix4d,
+                            extent: inout Vt.Vec3fArray) -> Bool
   {
     UsdGeom.Curves.ComputeExtent(points, widths, transform, &extent)
   }
 
-  public func getCurveCount(timeCode: Usd.TimeCode = Usd.TimeCode.Default()) -> Int
-
+  func getCurveCount(timeCode: Usd.TimeCode = Usd.TimeCode.Default()) -> Int
   {
     Int(GetCurveCount(timeCode))
   }

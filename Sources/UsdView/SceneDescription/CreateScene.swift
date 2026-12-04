@@ -34,8 +34,7 @@ extension UsdView
       let tex = "\(hdxResources)/textures/StinsonBeach.hdr"
 
       if FileManager.default.fileExists(atPath: tex) {
-        let hdrAsset = Sdf.AssetPath(tex)
-        domeLight.createTextureFileAttr().set(hdrAsset)
+        domeLight.inputs.texture.file = Sdf.AssetPath(tex)
       }
     }
 

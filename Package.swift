@@ -1,5 +1,4 @@
 // swift-tools-version: 6.1
-import CompilerPluginSupport
 import Foundation
 import PackageDescription
 
@@ -185,7 +184,6 @@ let package = Package(
     .package(url: "https://github.com/wabiverse/MetaOneTBB.git", from: "2.0.5"),
     .package(url: "https://github.com/wabiverse/MetaHDF5.git", from: "1.0.0"),
     .package(url: "https://github.com/wabiverse/MetaversePythonFramework.git", from: "3.11.10"),
-    .package(url: "https://github.com/swiftlang/swift-syntax", "601.0.0"..<"604.0.0"),
     .package(url: "https://github.com/swiftlang/swift-docc-plugin", from: "1.5.0"),
     .package(url: "https://github.com/apple/swift-log.git", from: "1.17.2"),
     .package(url: "https://github.com/apple/swift-argument-parser", from: "1.8.2"),
@@ -347,14 +345,6 @@ let package = Package(
           ),
         ]
       )
-    ),
-
-    .macro(
-      name: "PixarMacros",
-      dependencies: [
-        .product(name: "SwiftSyntaxMacros", package: "swift-syntax"),
-        .product(name: "SwiftCompilerPlugin", package: "swift-syntax"),
-      ]
     ),
 
     // .target(
@@ -672,9 +662,6 @@ enum Arch
           // --- console logging. ---
           .product(name: "Logging", package: "swift-log"),
           .product(name: "Rainbow", package: "Rainbow", condition: .when(platforms: Arch.OS.noandroid.platform)),
-          // -------- macros. ------
-          .target(name: "PixarMacros"),
-          // -----------------------
           .target(name: "USDOverlays"),
         ]
       } else {
@@ -683,7 +670,6 @@ enum Arch
           .product(name: "OpenUSD", package: "SwiftUsd", condition: .when(platforms: Arch.OS.apple.platform)),
           .product(name: "Logging", package: "swift-log"),
           .product(name: "Rainbow", package: "Rainbow", condition: .when(platforms: Arch.OS.noandroid.platform)),
-          .target(name: "PixarMacros"),
         ]
       }
     }

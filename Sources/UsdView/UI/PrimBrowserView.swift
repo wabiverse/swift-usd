@@ -36,7 +36,7 @@ public struct PrimEntry: Identifiable, Hashable, Sendable
   /// Whether the prim is visible or not.
   public let isVisible: Bool
 
-  init(prim: any Prim, depth: Int)
+  init(prim: Usd.Prim, depth: Int)
   {
     path = prim.path.string
     name = prim.name.string

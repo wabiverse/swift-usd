@@ -16,34 +16,14 @@
   import OpenUSD
 #endif
 
-public typealias UsdLuxDomeLight = Pixar.UsdLuxDomeLight
-
-public extension UsdLux
+public extension UsdLux.DomeLight
 {
-  typealias DomeLight = UsdLuxDomeLight
-}
-
-@Xformable
-extension UsdLux.DomeLight: GeomXformable
-{
-  @discardableResult
-  public static func define(_ stage: UsdStage, path: Sdf.Path) -> UsdLux.DomeLight
-  {
-    UsdLux.DomeLight.Define(Overlay.TfWeakPtr(stage), path)
-  }
-
-  @discardableResult
-  public static func define(_ stage: UsdStage, path: String) -> UsdLux.DomeLight
-  {
-    UsdLux.DomeLight.define(stage, path: .init(path))
-  }
-
-  public func getTextureFileAttr() -> Usd.Attribute
+  func getTextureFileAttr() -> Usd.Attribute
   {
     GetTextureFileAttr()
   }
 
-  public func createTextureFileAttr(defaultValue: Vt.Value = Vt.Value(), writeSparsely: Bool = false) -> Usd.Attribute
+  func createTextureFileAttr(defaultValue: Vt.Value = Vt.Value(), writeSparsely: Bool = false) -> Usd.Attribute
   {
     CreateTextureFileAttr(defaultValue, writeSparsely)
   }

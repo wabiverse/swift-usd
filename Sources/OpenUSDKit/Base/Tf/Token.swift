@@ -67,6 +67,22 @@ extension TfToken: Hashable
     hasher.combine(Hash())
   }
 }
+
+extension TfToken: CustomStringConvertible
+{
+  public var description: String
+  {
+    string
+  }
+}
+
+extension TfToken: ExpressibleByStringLiteral
+{
+  public init(stringLiteral value: String)
+  {
+    self.init(value)
+  }
+}
 #endif
 
 public extension TfToken

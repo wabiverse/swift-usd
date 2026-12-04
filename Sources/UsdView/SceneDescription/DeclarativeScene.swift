@@ -9,23 +9,28 @@ extension UsdView
    * APIs such as SwiftUI, and save the stage to disk. */
   func declareScene()
   {
-    USDStage("\(documentsDirPath())/DeclarativeOpenUSDKit", ext: .usda)
-    {
-      USDPrim("DeclarativeScene")
+    Usd.Stage.createNew("\(documentsDirPath())/DeclarativeOpenUSDKit", ext: .usda)
+      .define
       {
-        USDPrim("Sun", type: .distantLight)
+        UsdGeom.Xform.define("Hello")
         {
-          USDPrim("Hello", type: .xform)
-          {
-            USDPrim("World", type: .sphere)
-            USDPrim("Box", type: .cube)
-          }
+          UsdGeom.Sphere.define("World")
+            .set(\.radius, to: 0.5)
 
-          USDPrim("RandomCone", type: .cone)
+          UsdGeom.Cube.define("Box")
+            .set(\.size, to: 1)
+            .translate(2, 0, 0)
+
+          UsdGeom.Cone.define("Cone")
+            .set(\.primvars.displayColor, to: [Gf.Vec3f(1, 0.2, 0.1)])
+            .translate(-2, 0, 0)
         }
+
+        UsdLux.DistantLight.define("Sun")
+          .set(\.inputs.intensity, to: 5000)
+          .rotate(-45, 30, 0)
       }
-    }
-    .set(doc: "SwiftUSD v\(Pixar.version) | Declarative API")
-    .save()
+      .set(doc: "SwiftUSD v\(Pixar.version) | Declarative API")
+      .save()
   }
 }

@@ -93,6 +93,19 @@ public extension Usd
 
 public extension Usd.Stage
 {
+  /// The kinds of file a stage can be written to.
+  enum FileExt: String, CaseIterable, Sendable
+  {
+    /// Text or binary, whichever the file is already in.
+    case usd
+    /// Text.
+    case usda
+    /// Binary, and the fastest to open.
+    case usdc
+    /// A package with the textures inside.
+    case usdz
+  }
+
   /**
    * ``InitialLoadingSet``
    *
@@ -139,7 +152,7 @@ public extension Usd.Stage
    * layer's repository path if the layer has one, otherwise its resolved
    * path. */
   @discardableResult
-  static func createNew(_ identifier: String, ext: USDStage.FileExt, load: InitialLoadingSet = .all) -> UsdStage
+  static func createNew(_ identifier: String, ext: FileExt, load: InitialLoadingSet = .all) -> UsdStage
   {
     Overlay.Dereference(
       "\(identifier).\(ext.rawValue)".withCString { Overlay.CreateNewStage($0, load.rawValue) }
@@ -274,7 +287,7 @@ public extension Usd.Stage
    * ``ArResolver.CreateDefaultContextForAsset()`` with the layer's repository
    * path if the layer has one, otherwise its resolved path. */
   @discardableResult
-  static func open(_ filePath: String, ext: USDStage.FileExt, load: InitialLoadingSet = .all) -> UsdStage
+  static func open(_ filePath: String, ext: FileExt, load: InitialLoadingSet = .all) -> UsdStage
   {
     Overlay.Dereference(
       "\(filePath).\(ext.rawValue)".withCString { Overlay.OpenStage($0, load.rawValue) }

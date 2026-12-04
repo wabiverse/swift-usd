@@ -89,6 +89,35 @@ public extension Sdf.Path
   }
 }
 
+#if canImport(Sdf)
+  extension SdfPath: Comparable, Hashable
+  {
+    public func hash(into hasher: inout Hasher)
+    {
+      hasher.combine(GetHash())
+    }
+  }
+
+  extension SdfPath: CustomStringConvertible
+  {
+    public var description: String
+    {
+      string
+    }
+  }
+
+  extension SdfPath: ExpressibleByStringLiteral
+  {
+    public init(stringLiteral path: String)
+    {
+      self.init(path)
+    }
+  }
+
+  /// Paths are immutable handles into a thread safe table, so they're free to cross threads.
+  extension SdfPath: @unchecked Sendable {}
+#endif
+
 #if !canImport(Sdf)
 extension Overlay
 {

@@ -19,27 +19,8 @@
   import simd
 #endif
 
-public typealias UsdVolParticleField3DGaussianSplat = Pixar.UsdVolParticleField3DGaussianSplat
-
-public extension UsdVol
-{
-  typealias ParticleField3DGaussianSplat = UsdVolParticleField3DGaussianSplat
-}
-
 public extension UsdVol.ParticleField3DGaussianSplat
 {
-  @discardableResult
-  static func define(_ stage: UsdStage, path: Sdf.Path) -> UsdVol.ParticleField3DGaussianSplat
-  {
-    UsdVol.ParticleField3DGaussianSplat.Define(Overlay.TfWeakPtr(stage), path)
-  }
-
-  @discardableResult
-  static func define(_ stage: UsdStage, path: String) -> UsdVol.ParticleField3DGaussianSplat
-  {
-    UsdVol.ParticleField3DGaussianSplat.define(stage, path: .init(path))
-  }
-
   #if canImport(simd)
     /// Writes a whole splat cloud, colors are linear
     /// rgb written as degree zero spherical harmonics.
