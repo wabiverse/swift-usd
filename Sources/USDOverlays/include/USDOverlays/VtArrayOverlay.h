@@ -47,7 +47,9 @@ namespace Overlay
   /// The returned pointer is null for empty arrays.
   template <typename ScalarType, class T>
   inline const ScalarType* cdata(const T &array) {
-      return array.cdata();
+      // swift's Int64 is a long long on 64 bit linux and android, where int64_t is a long of the same size
+      static_assert(sizeof(ScalarType) == sizeof(typename T::value_type), "cdata reads the array as another type");
+      return reinterpret_cast<const ScalarType *>(array.cdata());
   }
 
   /// Single-copy `VtArray` construction from a contiguous buffer - the

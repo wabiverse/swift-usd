@@ -212,14 +212,24 @@ extension Int64: UsdValue
 
   public static func read(_ attribute: Usd.Attribute, at time: Usd.TimeCode) -> Int64?
   {
-    var value = Int64()
+    #if (os(Linux) || os(Android)) && _pointerBitWidth(_64)
+      var value = Int()
 
-    return attribute.Get(&value, time) ? value : nil
+      return attribute.Get(&value, time) ? Int64(value) : nil
+    #else
+      var value = Int64()
+
+      return attribute.Get(&value, time) ? value : nil
+    #endif
   }
 
   public func write(_ attribute: Usd.Attribute, at time: Usd.TimeCode) -> Bool
   {
-    attribute.Set(self, time)
+    #if (os(Linux) || os(Android)) && _pointerBitWidth(_64)
+      attribute.Set(Int(self), time)
+    #else
+      attribute.Set(self, time)
+    #endif
   }
 }
 
@@ -232,14 +242,24 @@ extension UInt64: UsdValue
 
   public static func read(_ attribute: Usd.Attribute, at time: Usd.TimeCode) -> UInt64?
   {
-    var value = UInt64()
+    #if (os(Linux) || os(Android)) && _pointerBitWidth(_64)
+      var value = UInt()
 
-    return attribute.Get(&value, time) ? value : nil
+      return attribute.Get(&value, time) ? UInt64(value) : nil
+    #else
+      var value = UInt64()
+
+      return attribute.Get(&value, time) ? value : nil
+    #endif
   }
 
   public func write(_ attribute: Usd.Attribute, at time: Usd.TimeCode) -> Bool
   {
-    attribute.Set(self, time)
+    #if (os(Linux) || os(Android)) && _pointerBitWidth(_64)
+      attribute.Set(UInt(self), time)
+    #else
+      attribute.Set(self, time)
+    #endif
   }
 }
 

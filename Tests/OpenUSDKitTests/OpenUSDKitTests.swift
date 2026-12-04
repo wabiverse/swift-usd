@@ -121,6 +121,11 @@ final class GfTests: XCTestCase
 
 final class ArTests: XCTestCase
 {
+  override func setUp()
+  {
+    _ = TestPlugins.ready
+  }
+
   func testGetAllResolvers()
   {
     let resolvers = Ar.getAllResolvers()

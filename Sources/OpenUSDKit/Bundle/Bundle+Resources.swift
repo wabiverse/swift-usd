@@ -20,10 +20,14 @@ public extension Bundle
    * nesting inside app bundles. */
   static func pxrBundle(_ name: String) -> Bundle?
   {
-    let pxrRoot = Bundle.main.resourcePath ?? ""
-    let base = [name, splitBundleName(name)].compactMap(\.self)
-      .flatMap { ["\(pxrRoot)/\($0).bundle", "\(pxrRoot)/\($0).resources"] }
-      .first { FileManager.default.fileExists(atPath: $0) }
+    // under xctest the main bundle is xcode's test runner, swiftpm puts the resource bundles beside the .xctest bundle
+    let roots = [Bundle.main.resourcePath].compactMap(\.self)
+      + Bundle.allBundles.filter { $0.bundlePath.hasSuffix(".xctest") }.map { $0.bundleURL.deletingLastPathComponent().path }
+    let base = roots.flatMap
+    { root in
+      [name, splitBundleName(name)].compactMap(\.self).flatMap { ["\(root)/\($0).bundle", "\(root)/\($0).resources"] }
+    }
+    .first { FileManager.default.fileExists(atPath: $0) }
     guard let base else { return nil }
 
     return Bundle(path: "\(base)/Contents/Resources") ?? Bundle(path: base)

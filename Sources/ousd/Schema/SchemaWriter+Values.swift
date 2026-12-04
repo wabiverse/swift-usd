@@ -83,6 +83,45 @@ extension SchemaWriter
     {
       let name = names[element]! + (type == element ? "" : "Array")
 
+      // int64_t is a long on 64 bit linux and android, which swift's Int matches and its Int64, a long long there, does not
+      if let native = ["Int64": "Int", "UInt64": "UInt"][type]
+      {
+        text += """
+
+        extension \(type): UsdValue
+        {
+          public static var valueType: Sdf.ValueTypeNameType
+          {
+            .\(name)
+          }
+
+          public static func read(_ attribute: Usd.Attribute, at time: Usd.TimeCode) -> \(type)?
+          {
+            #if (os(Linux) || os(Android)) && _pointerBitWidth(_64)
+              var value = \(native)()
+
+              return attribute.Get(&value, time) ? \(type)(value) : nil
+            #else
+              var value = \(type)()
+
+              return attribute.Get(&value, time) ? value : nil
+            #endif
+          }
+
+          public func write(_ attribute: Usd.Attribute, at time: Usd.TimeCode) -> Bool
+          {
+            #if (os(Linux) || os(Android)) && _pointerBitWidth(_64)
+              attribute.Set(\(native)(self), time)
+            #else
+              attribute.Set(self, time)
+            #endif
+          }
+        }
+
+        """
+        continue
+      }
+
       text += """
 
       extension \(type.replacingOccurrences(of: ".", with: "")): UsdValue
