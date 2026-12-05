@@ -127,6 +127,10 @@ public extension Bundle
   static let usdRi = pxrBundle("swift-usd_UsdRi")
 
   /**
+   * Where ``UsdSemantics`` application bundle resources are located. */
+  static let usdSemantics = pxrBundle("swift-usd_UsdSemantics")
+
+  /**
    * Where ``UsdSkel`` application bundle resources are located. */
   static let usdSkel = pxrBundle("swift-usd_UsdSkel")
 
@@ -209,7 +213,11 @@ public extension Bundle
   /**
    * Where ``UsdImagingGL`` application bundle resources are located. */
   static let usdImagingGL = pxrBundle("swift-usd_UsdImagingGL")
-  
+
+  /**
+   * Where ``UsdProcImaging`` application bundle resources are located. */
+  static let usdProcImaging = pxrBundle("swift-usd_UsdProcImaging")
+
   /**
    * Where ``UsdSkelImaging`` application bundle resources are located. */
   static let usdSkelImaging = pxrBundle("swift-usd_UsdSkelImaging")

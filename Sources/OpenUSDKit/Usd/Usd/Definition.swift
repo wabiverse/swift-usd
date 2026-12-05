@@ -51,15 +51,24 @@ public extension Usd
    * ``` */
   struct Definition<Holder: Usd.PropertyHolder>: PrimContent
   {
+    /// Where the prim is made. The closure takes this one Swift struct instead of the stage and the path, because
+    /// a closure over C++ types stored in a generic type crashes the debug info of Swift 6.3 and later on Windows
+    /// and Android.
+    struct Site
+    {
+      let stage: UsdStage
+      let path: Sdf.Path
+    }
+
     let name: String
-    let make: (UsdStage, Sdf.Path) -> Holder
+    let make: (Site) -> Holder
     var edits: [(Holder) -> Void] = []
     let content: [any Usd.PrimContent]
 
     public func author(on stage: UsdStage, in parent: Sdf.Path)
     {
       let path = parent.AppendPath(Sdf.Path(name))
-      let holder = make(stage, path)
+      let holder = make(Site(stage: stage, path: path))
 
       edits.forEach { $0(holder) }
       content.forEach { $0.author(on: stage, in: path) }
@@ -191,7 +200,7 @@ public extension Usd.ConcreteSchema
   /// Describes a prim of this type, for a stage or a prim to define.
   static func define(_ name: String, @Usd.PrimBuilder _ content: () -> [any Usd.PrimContent] = { [] }) -> Usd.Definition<Self>
   {
-    Usd.Definition(name: name, make: { define($0, path: $1) }, content: content())
+    Usd.Definition(name: name, make: { define($0.stage, path: $0.path) }, content: content())
   }
 }
 
@@ -202,7 +211,7 @@ public extension Usd.Prim
                      type: Tf.Token = Tf.Token(),
                      @Usd.PrimBuilder _ content: () -> [any Usd.PrimContent] = { [] }) -> Usd.Definition<Usd.Prim>
   {
-    Usd.Definition(name: name, make: { $0.definePrim($1, type: type) }, content: content())
+    Usd.Definition(name: name, make: { $0.stage.definePrim($0.path, type: type) }, content: content())
   }
 }
 

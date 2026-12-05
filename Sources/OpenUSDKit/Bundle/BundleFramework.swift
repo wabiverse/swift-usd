@@ -34,6 +34,7 @@ public enum BundleFramework: CaseIterable
   case usdProc
   case usdRender
   case usdRi
+  case usdSemantics
   case usdSkel
   case usdUI
   case usdVol
@@ -55,6 +56,7 @@ public enum BundleFramework: CaseIterable
   case glf
   case usdImaging
   case usdImagingGL
+  case usdProcImaging
   case usdSkelImaging
   case usdVolImaging
 
@@ -82,6 +84,7 @@ public enum BundleFramework: CaseIterable
       case .usdProc: Bundle.usdProc?.resourcePath
       case .usdRender: Bundle.usdRender?.resourcePath
       case .usdRi: Bundle.usdRi?.resourcePath
+      case .usdSemantics: Bundle.usdSemantics?.resourcePath
       case .usdSkel: Bundle.usdSkel?.resourcePath
       case .usdUI: Bundle.usdUI?.resourcePath
       case .usdVol: Bundle.usdVol?.resourcePath
@@ -103,6 +106,7 @@ public enum BundleFramework: CaseIterable
       case .glf: Bundle.glf?.resourcePath
       case .usdImaging: Bundle.usdImaging?.resourcePath
       case .usdImagingGL: Bundle.usdImagingGL?.resourcePath
+      case .usdProcImaging: Bundle.usdProcImaging?.resourcePath
       case .usdSkelImaging: Bundle.usdSkelImaging?.resourcePath
       case .usdVolImaging: Bundle.usdVolImaging?.resourcePath
     }
