@@ -1073,6 +1073,7 @@ public enum Pxr: String, CaseIterable
       
       Patch.materialXShaderGen(to: &pxrSrc, fileBaseName: fileURL.lastPathComponent)
       Patch.glslfxToolsPaths(to: &pxrSrc)
+      Patch.packageParity(to: &pxrSrc, fileBaseName: fileURL.lastPathComponent, target: target)
 
       let changed = priorContent.map { $0 != pxrSrc } ?? true
       try pxrSrc.write(to: fileURL, atomically: true, encoding: .utf8)
@@ -2484,6 +2485,210 @@ public enum Pxr: String, CaseIterable
       for (upstream, patched) in pairs where !source.contains(patched)
       {
         source = source.replacingOccurrences(of: upstream, with: patched)
+      }
+    }
+
+    /**
+     * Edits the released usd_* packages took after the split, so a conversion keeps them too.
+     * Runs after every other patch, so each one matches the converted text. */
+    static func packageParity(to source: inout String, fileBaseName: String, target: String)
+    {
+      // code compiled with python off hands python its values through Tf_PyObjWrapperFromHeldObject
+      let pythonOff: [String: [String: [(String, String)]]] = [
+        "Tf": [
+          "pyObjWrapper.h": [
+            (#"#include "Arch/pragmas.h"\#n"#, #"#include "Arch/pragmas.h"\#n\#n#include <typeinfo>\#n"#),
+            (#"""
+              class TfPyObjWrapper : TfPyObjWrapperStub
+              {
+              };
+
+              #endif // PXR_PYTHON_SUPPORT_ENABLED
+
+              """#, #"""
+                class TfPyObjWrapper : TfPyObjWrapperStub
+                {
+                public:
+                    // the one with python on is returned through memory the caller owns, and this has to be too
+                    // a copy constructor of its own makes it so, the one it names is the one with python on
+                    TfPyObjWrapper() = default;
+                    TF_API TfPyObjWrapper(TfPyObjWrapper const &);
+                };
+
+                #endif // PXR_PYTHON_SUPPORT_ENABLED
+
+                /// Returns the python object for the object of type \a type at \a obj.
+                ///
+                /// Code compiled with python off still makes values that python reads, from
+                /// swift for one. It can't convert them itself, so it has this library do it.
+                TF_API TfPyObjWrapper
+                Tf_PyObjWrapperFromHeldObject(std::type_info const &type, void const *obj);
+
+                """#),
+          ],
+          "pyObjWrapper.cpp": [
+            (#"#include "pxr/external/boost/python/object.hpp"\#n"#, #"""
+              #include "pxr/external/boost/python/converter/registry.hpp"
+              #include "pxr/external/boost/python/converter/registrations.hpp"
+              #include "pxr/external/boost/python/handle.hpp"
+              #include "pxr/external/boost/python/object.hpp"
+              #include "pxr/external/boost/python/type_id.hpp"
+
+              #include <string>
+
+              """#),
+            (#"""
+                  return !(*this == other);
+              }
+
+              PXR_NAMESPACE_CLOSE_SCOPE
+
+              #endif // PXR_PYTHON_SUPPORT_ENABLED
+              """#, #"""
+                    return !(*this == other);
+                }
+
+                namespace {
+
+                // python's own types are converted by overload and are not in the registry
+                template <class... T>
+                struct _Builtins {
+                    static bool Convert(std::type_info const &type, void const *obj,
+                                        pxr_boost::python::object *result) {
+                        return ((type == typeid(T) &&
+                                 (*result = pxr_boost::python::object(
+                                     *static_cast<T const *>(obj)), true)) || ...);
+                    }
+                };
+
+                using _PythonBuiltins = _Builtins<
+                    bool, char, signed char, unsigned char, short, unsigned short,
+                    int, unsigned int, long, unsigned long, long long, unsigned long long,
+                    float, double, char const *, std::string, std::wstring>;
+
+                }
+
+                TfPyObjWrapper
+                Tf_PyObjWrapperFromHeldObject(std::type_info const &type, void const *obj)
+                {
+                    namespace bp = pxr_boost::python;
+
+                    TfPyLock lock;
+
+                    bp::object result;
+                    if (_PythonBuiltins::Convert(type, obj, &result)) {
+                        return result;
+                    }
+
+                    // a type nobody wrapped raises the same error it does with python on
+                    return bp::object(bp::handle<>(
+                        bp::converter::registry::lookup(bp::type_info(type)).to_python(obj)));
+                }
+
+                PXR_NAMESPACE_CLOSE_SCOPE
+
+                #else
+
+                PXR_NAMESPACE_OPEN_SCOPE
+
+                TfPyObjWrapper
+                Tf_PyObjWrapperFromHeldObject(std::type_info const &, void const *)
+                {
+                    return {};
+                }
+
+                PXR_NAMESPACE_CLOSE_SCOPE
+
+                #endif // PXR_PYTHON_SUPPORT_ENABLED
+                """#),
+          ],
+          "anyWeakPtr.h": [
+            ("    return TfPyObject(_ptr);\n#else\n    return {};\n",
+             "    return TfPyObject(_ptr);\n#else\n    return Tf_PyObjWrapperFromHeldObject(typeid(_ptr), &_ptr);\n"),
+          ],
+        ],
+        "Vt": [
+          "value.h": [
+            ("            return pxr_boost::python::api::object(p);\n#else\n            return {};\n",
+             "            return pxr_boost::python::api::object(p);\n#else\n            ProxiedType const &p = VtGetProxiedObject(obj);\n            return Tf_PyObjWrapperFromHeldObject(typeid(ProxiedType), &p);\n"),
+            ("            return pxr_boost::python::api::object(*val);\n#else\n            return {};\n",
+             "            return pxr_boost::python::api::object(*val);\n#else\n            VtValue const *val = VtGetErasedProxiedVtValue(obj);\n            return Tf_PyObjWrapperFromHeldObject(typeid(VtValue), val);\n"),
+          ],
+          "valueRef.h": [
+            ("            return pxr_boost::python::api::object(GetObj(storage));\n#else\n            return {};\n",
+             "            return pxr_boost::python::api::object(GetObj(storage));\n#else\n            // a pointer comes back by value\n            auto &&obj = GetObj(storage);\n            return Tf_PyObjWrapperFromHeldObject(typeid(obj), &obj);\n"),
+          ],
+        ],
+        "Ar": [
+          "resolverContext.h": [
+            ("            return pxr_boost::python::object(_context);\n#else\n            return {};\n",
+             "            return pxr_boost::python::object(_context);\n#else\n            return Tf_PyObjWrapperFromHeldObject(typeid(_context), &_context);\n"),
+          ],
+        ],
+        // clang on windows follows msvc, swift imports types the windows standard library needs complete
+        "Arch": [
+          "defines.h": [
+            ("#if defined(__clang__)\n#define ARCH_COMPILER_CLANG\n",
+             "// clang on windows follows msvc, its abi, headers and runtime are the same\n#if defined(__clang__) && !defined(_MSC_VER)\n#define ARCH_COMPILER_CLANG\n"),
+            ("    #if !defined(_MSVC_TRADITIONAL) || _MSVC_TRADITIONAL\n",
+             "    #if !defined(__clang__) && (!defined(_MSVC_TRADITIONAL) || _MSVC_TRADITIONAL)\n"),
+          ],
+          "attributes.h": [
+            ("#include \"pxr/pxrns.h\"\n#include \"Arch/export.h\"\n",
+             "#include \"pxr/pxrns.h\"\n#include \"Arch/api.h\"\n#include \"Arch/export.h\"\n"),
+            ("#elif defined(ARCH_OS_WINDOWS)\n    \n#    include \"Arch/api.h\"\n    \n",
+             "#elif defined(ARCH_OS_WINDOWS)\n    \n"),
+          ],
+        ],
+        "HioOpenEXR": [
+          "internal_zip.c": [
+            ("#if defined __SSE4_1__ || (_MSC_VER >= 1300 && (_M_IX86 || _M_X64) && !defined(_M_ARM64EC))",
+             "#if defined __SSE4_1__ || (_MSC_VER >= 1300 && !defined(__clang__) && (_M_IX86 || _M_X64) && !defined(_M_ARM64EC))"),
+          ],
+        ],
+        "Trace": [
+          "eventContainer.h": [
+            ("        using reference = const TraceEvent&;\n\n        reference operator*() {",
+             "        using reference = const TraceEvent&;\n\n        // microsoft's reverse_iterator needs this, and swift makes one when it imports the type\n        const_iterator() = default;\n\n        reference operator*() {"),
+          ],
+        ],
+      ]
+
+      // an insertion keeps its upstream text so it is done once patched shows up, a removal is done once upstream is gone
+      for (upstream, patched) in pythonOff[target]?[fileBaseName] ?? []
+      {
+        let done = patched.contains(upstream) ? source.contains(patched) : !source.contains(upstream)
+        if !done { source = source.replacingOccurrences(of: upstream, with: patched) }
+      }
+
+      // lz4's second stdint include sits inside a c++ check, swift's module map already has it
+      if target == "Tf", fileBaseName == "lz4.h"
+      {
+        source = source.replacingOccurrences(
+          of: "(__STDC_VERSION__ >= 199901L) /* C99 */)\n#include <stdint.h>\n\ntypedef struct LZ4_stream_t_internal",
+          with: "(__STDC_VERSION__ >= 199901L) /* C99 */)\n\ntypedef struct LZ4_stream_t_internal"
+        )
+      }
+
+      // headers swift imports more than once need a guard of their own
+      let guards: [String: [String: String]] = [
+        "Vt": ["debugCodes.h": "PXR_BASE_VT_DEBUG_CODES_H"],
+        "Tf": [
+          "atomicRenameUtil.h": "PXR_BASE_TF_ATOMIC_RENAME_UTIL_H",
+          "pyExceptionState.h": "PXR_BASE_TF_PY_EXCEPTION_STATE_H",
+        ],
+        "Arch": ["testArchAbi.h": "PXR_BASE_ARCH_TEST_ARCH_ABI_H"],
+      ]
+      if let guardName = guards[target]?[fileBaseName],
+         !source.contains("#ifndef \(guardName)"),
+         let include = source.range(of: "#include \"pxr/pxrns.h\"")
+      {
+        source.replaceSubrange(include, with: "#ifndef \(guardName)\n#define \(guardName)\n\n#include \"pxr/pxrns.h\"")
+        while source.last?.isWhitespace == true
+        {
+          source.removeLast()
+        }
+        source += "\n\n#endif // \(guardName)\n"
       }
     }
 
