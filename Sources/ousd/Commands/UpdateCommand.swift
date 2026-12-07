@@ -645,8 +645,30 @@ public enum Pxr: String, CaseIterable
     }
 
     try restoreResourceOnlyFiles(packagePath: packagePath)
+    removeStalePythonFiles(written: updatedFiles)
 
     return updatedFiles
+  }
+
+  // A python module this run wrote keeps only the wraps upstream still has, ones it never wrote are left alone.
+  private func removeStalePythonFiles(written: [URL])
+  {
+    let pythonFiles = written.filter { $0.deletingLastPathComponent().deletingLastPathComponent().lastPathComponent == "Python" }
+    let kept = Set(pythonFiles.map(\.standardizedFileURL.path))
+
+    for module in Set(pythonFiles.map { $0.deletingLastPathComponent() })
+    {
+      guard let items = try? FileManager.default.contentsOfDirectory(atPath: module.path) else { continue }
+
+      for item in items where item.hasPrefix("wrap") || item == "module.cpp"
+      {
+        let file = module.appendingPathComponent(item)
+        guard !kept.contains(file.standardizedFileURL.path) else { continue }
+
+        try? FileManager.default.removeItem(at: file)
+        log.info("removing python wrap upstream no longer has: \(file.path)")
+      }
+    }
   }
 
   // Sets pxr/pxrns.h's version macros.
@@ -765,12 +787,16 @@ public enum Pxr: String, CaseIterable
         try? FileManager.default.removeItem(atPath: "\(targetDir)/\(item)")
       }
 
-      // Tf vendor subdirs (pxrLZ4/, pxrDoubleConversion/) previously held
-      // source files that are now flattened to top-level. Nuke any stale
-      // subdirectory sources to prevent duplicate-symbol link errors.
-      if target == "Tf"
+      // Tf vendor subdirs (pxrLZ4/, pxrDoubleConversion/) and HdEmbree's pxrIES/
+      // previously held source files that are now flattened to top-level. Nuke any
+      // stale subdirectory sources to prevent duplicate-symbol link errors.
+      let vendorDirs: [String: [String]] = [
+        "Tf": ["pxrLZ4", "pxrDoubleConversion"],
+        "HdEmbree": ["pxrIES"],
+      ]
+      if let dirs = vendorDirs[target]
       {
-        for vendorDir in ["pxrLZ4", "pxrDoubleConversion"]
+        for vendorDir in dirs
         {
           let vendorPath = "\(targetDir)/\(vendorDir)"
           guard let vendorContents = try? FileManager.default.contentsOfDirectory(atPath: vendorPath)
@@ -973,6 +999,7 @@ public enum Pxr: String, CaseIterable
       Patch.usdCommon(to: &pxrSrc, fileBaseName: fileURL.lastPathComponent)
       Patch.xformOp(to: &pxrSrc, fileBaseName: fileURL.lastPathComponent)
       Patch.swiftConsumingGetters(to: &pxrSrc, fileBaseName: fileURL.lastPathComponent, target: target)
+      Patch.swiftConsumingGettersPython(to: &pxrSrc, fileBaseName: fileURL.lastPathComponent, target: target)
       Patch.xformCommonAPI(to: &pxrSrc, fileBaseName: fileURL.lastPathComponent)
       
       Patch.predicateExpressionParserHeader(to: &pxrSrc, fileBaseName: fileURL.lastPathComponent)
@@ -2460,6 +2487,71 @@ public enum Pxr: String, CaseIterable
       }
     }
 
+    /**
+     * The `const &&` overloads swiftConsumingGetters adds make `&Class::Getter` ambiguous for python,
+     * so each wrap takes the `const &` getter through a helper instead. */
+    public static func swiftConsumingGettersPython(to source: inout String, fileBaseName: String, target: String)
+    {
+      let rewrites: [String: [String: (wrap: String, helpers: String, uses: [(String, String)])]] = [
+        "UsdShade": [
+          "wrapInput.cpp": (
+            "void wrapUsdShadeInput()",
+            """
+            // swift-usd's GetFullName and GetAttr also have rvalue overloads, python takes the others
+            static const TfToken &_GetFullName(const UsdShadeInput &self) { return self.GetFullName(); }
+            static const UsdAttribute &_GetAttr(const UsdShadeInput &self) { return self.GetAttr(); }
+            """,
+            [
+              (".def(\"GetFullName\", &Input::GetFullName,", ".def(\"GetFullName\", &_GetFullName,"),
+              (".def(\"GetAttr\", &Input::GetAttr,", ".def(\"GetAttr\", &_GetAttr,"),
+            ]
+          ),
+        ],
+        "UsdGeom": [
+          "wrapPrimvar.cpp": (
+            "void wrapUsdGeomPrimvar()",
+            """
+            // swift-usd's GetAttr also has an rvalue overload, python takes the other one
+            static const UsdAttribute &_GetAttr(const UsdGeomPrimvar &self) { return self.GetAttr(); }
+            """,
+            [(".def(\"GetAttr\", &Primvar::GetAttr,", ".def(\"GetAttr\", &_GetAttr,")]
+          ),
+          "wrapXformOp.cpp": (
+            "void wrapUsdGeomXformOp()",
+            """
+            // swift-usd's GetName also has an rvalue overload, python takes the other one
+            static const TfToken &_GetName(const UsdGeomXformOp &self) { return self.GetName(); }
+            """,
+            [(".def(\"GetName\", &XformOp::GetName,", ".def(\"GetName\", &_GetName,")]
+          ),
+        ],
+        "Gf": [
+          "wrapRange3d.cpp": (
+            "void wrapRange3d()",
+            """
+            // swift-usd's GetMin and GetMax also have an rvalue overload, python takes the other one
+            static const GfVec3d &_GetMin(GfRange3d const &r) { return r.GetMin(); }
+            static const GfVec3d &_GetMax(GfRange3d const &r) { return r.GetMax(); }
+            """,
+            [
+              ("make_function(&GfRange3d::GetMin,", "make_function(&_GetMin,"),
+              ("make_function(&GfRange3d::GetMax,", "make_function(&_GetMax,"),
+            ]
+          ),
+        ],
+      ]
+      guard let rewrite = rewrites[target]?[fileBaseName],
+            rewrite.uses.contains(where: { source.contains($0.0) }),
+            source.contains(rewrite.wrap)
+      else { return }
+
+      for (upstream, patched) in rewrite.uses
+      {
+        source = source.replacingOccurrences(of: upstream, with: patched)
+      }
+      source = source.replacingOccurrences(of: rewrite.wrap, with: rewrite.helpers + "\n" + rewrite.wrap)
+    }
+
     public static func xformCommonAPI(to source: inout String, fileBaseName: String)
     {
       guard fileBaseName == "xformCommonAPI.cpp" else { return }
@@ -3302,6 +3394,9 @@ public enum Pxr: String, CaseIterable
     {
       // pxr/external/boost stays, PxrBoost and PxrPython keep their headers at the vanilla paths
       source = source.replacingOccurrences(of: "pxr/pxr.h",    with: "pxr/pxrns.h")
+
+      // ts keeps its test helpers in the python module, the wraps that use them include them from there
+      source = source.replacingOccurrences(of: "#include \"Ts/tsTest_", with: "#include \"PyTs/tsTest_")
 
       // the python framework keeps these headers under Python/, a plain python install does not
       for header in ["frameobject.h", "patchlevel.h"] where !source.contains("<Python/\(header)>")
