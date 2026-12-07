@@ -1124,6 +1124,7 @@ public enum Pxr: String, CaseIterable
     "execusd": "ExecUsd",
     "geomutil": "GeomUtil",
     "hdar": "HdAr",
+    "hdembree": "HdEmbree",
     "hdgp": "HdGp",
     "hdmtlx": "HdMtlx",
     "hdsi": "HdSi",
@@ -3301,6 +3302,15 @@ public enum Pxr: String, CaseIterable
     {
       // pxr/external/boost stays, PxrBoost and PxrPython keep their headers at the vanilla paths
       source = source.replacingOccurrences(of: "pxr/pxr.h",    with: "pxr/pxrns.h")
+
+      // the python framework keeps these headers under Python/, a plain python install does not
+      for header in ["frameobject.h", "patchlevel.h"] where !source.contains("<Python/\(header)>")
+      {
+        source = source.replacingOccurrences(
+          of: "#include <\(header)>",
+          with: "#if defined(__has_include) && __has_include(<Python/\(header)>)\n#include <Python/\(header)>\n#else\n#include <\(header)>\n#endif"
+        )
+      }
 
       // Impl-renamed umbrella headers (see collidingUmbrellaInclude).
       source = source.replacingOccurrences(of: "tf/tf.h",      with: "Tf/tfImpl.h")
