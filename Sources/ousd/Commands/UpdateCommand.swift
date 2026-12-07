@@ -1039,6 +1039,9 @@ public enum Pxr: String, CaseIterable
         pxrSrc = pxrSrc.replacingOccurrences(of: include, with: newInclude)
       }
 
+      // ts keeps its test helpers in the python module, the wraps that use them include them from there
+      pxrSrc = pxrSrc.replacingOccurrences(of: "#include \"Ts/tsTest_", with: "#include \"PyTs/tsTest_")
+
       // collapse vendored library include paths that end up doubled after
       // the capitalization above (ex. "Pegtl/pegtl/config.hpp" -> "Pegtl/config.hpp").
       Patch.vendoredIncludes(to: &pxrSrc, target: target)
@@ -3599,9 +3602,6 @@ public enum Pxr: String, CaseIterable
     {
       // pxr/external/boost stays, PxrBoost and PxrPython keep their headers at the vanilla paths
       source = source.replacingOccurrences(of: "pxr/pxr.h",    with: "pxr/pxrns.h")
-
-      // ts keeps its test helpers in the python module, the wraps that use them include them from there
-      source = source.replacingOccurrences(of: "#include \"Ts/tsTest_", with: "#include \"PyTs/tsTest_")
 
       // the python framework keeps these headers under Python/, a plain python install does not
       for header in ["frameobject.h", "patchlevel.h"] where !source.contains("<Python/\(header)>")
