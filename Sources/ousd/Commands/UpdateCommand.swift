@@ -3299,8 +3299,8 @@ public enum Pxr: String, CaseIterable
     /** Global source patches: namespace, include paths, ABI fixes. */
     public static func headers(to source: inout String)
     {
+      // pxr/external/boost stays, PxrBoost and PxrPython keep their headers at the vanilla paths
       source = source.replacingOccurrences(of: "pxr/pxr.h",    with: "pxr/pxrns.h")
-      source = source.replacingOccurrences(of: "pxr/external/", with: "")
 
       // Impl-renamed umbrella headers (see collidingUmbrellaInclude).
       source = source.replacingOccurrences(of: "tf/tf.h",      with: "Tf/tfImpl.h")
