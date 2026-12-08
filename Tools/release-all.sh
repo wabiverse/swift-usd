@@ -15,7 +15,7 @@ set -euo pipefail
 ulimit -Sn 10240 2>/dev/null || true
 
 WABI="${WABI:-$HOME/wabi}"
-USD_VERSION="26.11.10"
+USD_VERSION="26.11.14"
 ORG="wabiverse"
 
 dry=0

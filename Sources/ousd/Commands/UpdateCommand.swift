@@ -744,13 +744,21 @@ public enum Pxr: String, CaseIterable
     return result
   }
 
+  /// the folders a target ships as resources, libraries holds the materialx definitions usdMtlx finds beside its plugInfo.json
+  private static let resourceSubdirectories = [
+    "Resources",
+    "shaders",
+    "textures",
+    "libraries",
+  ]
+
   private func resourceDirectories(packagePath: String) -> Set<String>
   {
     var result: Set<String> = []
 
     for target in targets(packagePath: packagePath)
     {
-      for subdir in ["Resources", "shaders", "textures"]
+      for subdir in Self.resourceSubdirectories
       {
         if FileManager.default.fileExists(atPath: "\(packagePath)/Sources/\(target)/\(subdir)")
         {
@@ -774,7 +782,7 @@ public enum Pxr: String, CaseIterable
 
       try? FileManager.default.removeItem(atPath: "\(targetDir)/include/\(target)")
 
-      for subdir in ["Resources", "shaders", "textures"] where resourceDirectories.contains("\(target)/\(subdir)")
+      for subdir in Self.resourceSubdirectories where resourceDirectories.contains("\(target)/\(subdir)")
       {
         try? FileManager.default.removeItem(atPath: "\(targetDir)/\(subdir)")
       }
@@ -852,7 +860,7 @@ public enum Pxr: String, CaseIterable
 
       // restore resource files (ex. "shaders/widgetShader.glslfx") with no
       // upstream counterpart -- nothing for enumerate() to copy.
-      for subdir in ["Resources", "shaders", "textures"]
+      for subdir in Self.resourceSubdirectories
       {
         let subdirURL = resourceDir.appendingPathComponent(subdir)
         guard let enumerator = FileManager.default.enumerator(atPath: subdirURL.path)
