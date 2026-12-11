@@ -141,9 +141,18 @@ public extension Hydra
       isStopped = true
 
       hydra?.frameQueue.sync {}
+
+      // each wait takes the slot a frame in flight held. the slots go back once
+      // the frames are done, since nothing draws after this, and a semaphore
+      // released below its starting value aborts in libdispatch.
+      var taken = 0
       for _ in 0 ..< Self.maxFramesInFlight
       {
-        _ = inFlightSemaphore.wait(timeout: .now() + 1)
+        if inFlightSemaphore.wait(timeout: .now() + 1) == .success { taken += 1 }
+      }
+      for _ in 0 ..< taken
+      {
+        inFlightSemaphore.signal()
       }
     }
 
