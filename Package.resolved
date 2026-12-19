@@ -312,7 +312,7 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/wabiverse/swift-cross-ui.git",
       "state" : {
-        "revision" : "c97e093723e3825f22a76b307b7bb9ed63a6b840",
+        "revision" : "83791dd7dcdbd682b26eb322c74b55b998de1d26",
         "version" : "0.11.0-wabi"
       }
     },
