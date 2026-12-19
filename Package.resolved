@@ -310,10 +310,10 @@
     {
       "identity" : "swift-cross-ui",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/moreSwift/swift-cross-ui.git",
+      "location" : "https://github.com/wabiverse/swift-cross-ui.git",
       "state" : {
-        "revision" : "f673fcd5201ae8f94bd0a6bf8c3aaa6882084740",
-        "version" : "0.11.0"
+        "revision" : "c97e093723e3825f22a76b307b7bb9ed63a6b840",
+        "version" : "0.11.0-wabi"
       }
     },
     {
