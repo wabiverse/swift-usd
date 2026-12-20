@@ -168,7 +168,7 @@ let package = Package(
     usd("usd_vdf"),
     usd("usd_vt"),
     usd("usd_work"),
-    .package(url: "https://github.com/wabiverse/swift-cross-ui.git", exact: "0.11.0-wabi.1"),
+    .package(url: "https://github.com/wabiverse/swift-cross-ui.git", exact: "0.11.0-wabi.2"),
     .package(url: "https://github.com/wabiverse/MetaTBB.git", from: "1.1.2"),
     .package(url: "https://github.com/wabiverse/MetaAlembic.git", from: "1.0.1"),
     .package(url: "https://github.com/wabiverse/MetaDraco.git", from: "1.0.1"),
@@ -825,5 +825,5 @@ func usd(_ name: String) -> Package.Dependency
   if let root = ProcessInfo.processInfo.environment["SWIFTUSD_PACKAGES"] {
     return .package(path: "\(root)/\(name)")
   }
-  return .package(url: "https://github.com/wabiverse/\(name).git", exact: "26.11.14")
+  return .package(url: "https://github.com/wabiverse/\(name).git", exact: "26.11.20")
 }
