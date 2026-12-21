@@ -890,6 +890,19 @@ public enum Hydra
         let hFOVInRadians = 2.0 * atan(0.5 * Double(gfCamera.horizontalAperture) / Double(gfCamera.focalLength))
         let fov = (180.0 * hFOVInRadians) / Double.pi
         frustum.SetPerspective(fov, targetAspect, near, far)
+
+        // the aperture offsets shift the window like a shift lens, in the units of the focal length,
+        // on the reference plane one unit in front of the camera.
+        let focal = max(Double(gfCamera.focalLength), 1e-6)
+        let shiftX = Double(gfCamera.horizontalApertureOffset) / focal
+        let shiftY = Double(gfCamera.verticalApertureOffset) / focal
+        if shiftX != 0 || shiftY != 0
+        {
+          let halfHeight = tan(0.5 * hFOVInRadians)
+          let halfWidth = halfHeight * targetAspect
+          frustum.setWindow(Pixar.GfRange2d(Pixar.GfVec2d(shiftX - halfWidth, shiftY - halfHeight),
+                                            Pixar.GfVec2d(shiftX + halfWidth, shiftY + halfHeight)))
+        }
       }
       else if !camera.hasOrthographicWindow
       {
